@@ -24,6 +24,7 @@ import {
   Terminal,
   ArrowLeftRight,
   Scan,
+  Clapperboard,
   Globe,
   type LucideProps,
 } from 'lucide-react'
@@ -76,6 +77,7 @@ const ICONS: Record<string, ComponentType<LucideProps>> = {
   'paimonchan-term': Terminal,
   'paimon-transfer': ArrowLeftRight,
   'paimon-scan': Scan,
+  'short-draft': Clapperboard,
   paimonitor: Activity,
 }
 

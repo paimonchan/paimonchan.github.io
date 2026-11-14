@@ -109,6 +109,20 @@ export const SITES = [
     slug: 'paimon-board',
   },
   {
+    id: 'short-draft',
+    name: 'Short Draft',
+    category: 'Apps',
+    tagline: 'Board of short video drafts, ready to copy',
+    description:
+      'A read-only board of short video drafts: each draft is a handful of beats plus its production status (draft / ongoing / done). Per-beat copy buttons, per-draft copy, search, status filters and a metadata panel. Content is maintained from chat - the site only renders what is in the repo.',
+    url: 'https://paimonchan.github.io/short-draft/',
+    repo: 'https://github.com/paimonchan/short-draft',
+    status: 'live',
+    keywords: ['draft', 'short', 'video', 'ai', 'beats', 'storyboard', 'prompt', 'minimax', 'anime', 'shot', 'catalog', 'status'],
+    features: ['Beat per draft', 'Copy per beat', 'Production status'],
+    slug: 'short-draft',
+  },
+  {
     id: 'paimon-office',
     name: 'Paimon Office',
     category: 'Ongoing',
