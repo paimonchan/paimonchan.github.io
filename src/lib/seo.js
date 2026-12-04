@@ -192,6 +192,20 @@ export const SITES = [
     features: ['Reverse image search', 'Title lookup', 'Panel matching'],
     slug: 'paimon-scan*',
   },
+  {
+    id: 'cinematic-bible',
+    name: 'Cinematic Bible',
+    category: 'Apps',
+    tagline: 'Reference for 424 cinematography techniques',
+    description:
+      'A fast, static reference for 424 cinematography techniques: camera movement, framing, lighting, composition, colour, editing and look presets. Each entry names the narrative job, how it works, when to use it, the mistakes it gets confused with, a ready prompt, and a motion demo, with search, categories and bookmarks. No backend, 100% client-side.',
+    url: 'https://paimonchan.github.io/cinematic-bible/',
+    repo: 'https://github.com/paimonchan/cinematic-bible',
+    status: 'live',
+    keywords: ['cinematography', 'film', 'camera', 'movement', 'framing', 'lighting', 'composition', 'colour', 'editing', 'shot', 'prompt', 'reference'],
+    features: ['424 techniques', 'Motion demos', 'Ready prompts'],
+    slug: 'cinematic-bible',
+  },
 ]
 
 /* --- Home page meta --- */
