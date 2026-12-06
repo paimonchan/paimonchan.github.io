@@ -82,7 +82,7 @@ function Chip({
       role="tab"
       aria-selected={active}
       onClick={onClick}
-      className="flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-500 transition-colors"
+      className="flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-2 text-xs font-500 transition-colors sm:py-1.5"
       style={
         active
           ? {
@@ -525,7 +525,7 @@ export default function RecapApp() {
                     type="button"
                     onClick={() => setMode(m)}
                     aria-selected={mode === m}
-                    className={`rounded-md px-3 py-1.5 text-[12px] font-500 transition-colors ${
+                    className={`rounded-md px-3 py-2 text-[12px] font-500 transition-colors sm:py-1.5 ${
                       mode === m ? 'bg-ink-800 text-ink-50' : 'text-ink-400 hover:text-ink-200'
                     }`}
                   >
