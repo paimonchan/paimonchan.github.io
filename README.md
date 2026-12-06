@@ -73,6 +73,49 @@ Push to `main` triggers the `Deploy to GitHub Pages` workflow automatically.
 > Existing project sites (`/paimon-tools/`, `/paimon-board/`) keep working —
 > the user-site repo only owns the root path, not the subpaths.
 
+## Daily recap (`/recap.html`)
+
+A second real page (its own HTML entry, not a hash route) that answers "what
+happened today". `tools/recap_ingest.py` pulls from public APIs and RSS feeds,
+groups the result into eight sections, and writes one JSON file per day.
+
+| group | sources |
+|---|---|
+| Dunia | BBC World, Al Jazeera, NYT World, NPR World |
+| Indonesia | Antara, CNN Indonesia, Tempo |
+| Bisnis & Pasar | Bloomberg, CNBC Markets |
+| Tech | Hacker News, The Verge, Ars Technica, TechCrunch |
+| AI & Riset | arXiv, HF Daily Papers, HF Trending, HF Blog, Import AI |
+| Sains & Antariksa | Nature, Phys.org, ScienceDaily, NASA, SpaceNews |
+| Repo & Tools | GitHub search (repos created in the last day, by stars) |
+| Tulisan | Simon Willison, Krebs on Security, Jim Nielsen, Astral Codex Ten |
+
+Data contract:
+
+```
+public/data/recap/index.json        { updated, dates[], entries[] }
+public/data/recap/YYYY-MM-DD.json   { date, generated_at, total, sources[],
+                                      groups[{id,label,note,count,items[]}],
+                                      narrative[], highlights[] }
+```
+
+Two things worth knowing before editing the generator:
+
+- **Headlines are clustered.** The same story from several outlets is merged
+  into one row that carries a `sources` array, so "2 sumber" is a coverage
+  signal rather than a duplicate list. The rule is token overlap on the
+  headline (shared >= 3 tokens and either Jaccard >= 0.5 or overlap >= 0.55).
+- **`narrative` is a slot, not a constant.** The generator fills it with a
+  heuristic (most covered story, busiest group, highest metric). A model can
+  overwrite it later without touching the page: emit the key, keep the shape.
+
+Update loop: a Hermes cron job on the server runs the generator at 23:30 WIB,
+then commits and pushes; the page fetches the JSON at runtime with
+`cache: 'no-store'`, so a fresh day is live as soon as the deploy finishes.
+Run it by hand with `python3 tools/recap_ingest.py [--days N] [--date YYYY-MM-DD]`.
+No API keys are needed; only GitHub search uses the `gh` CLI, and it is skipped
+when `gh` is unavailable.
+
 ## Project layout
 
 ```
@@ -84,7 +127,10 @@ paimon-io/
 │   ├── favicon.svg                # portal glyph
 │   ├── og-image.svg               # social share image
 │   └── robots.txt
+├── recap.html                     # second page: the daily recap
+├── tools/recap_ingest.py          # generator for the recap data (stdlib only)
 └── src/
+    ├── recap/                     # daily recap page (data layer + components)
     ├── lib/seo.js                 # ← single source of truth (data)
     ├── sites.config.tsx           # ← React view-model (data + icons)
     ├── stores/theme-store.ts      # Zustand dark/light

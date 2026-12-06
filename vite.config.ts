@@ -1,3 +1,4 @@
+import { fileURLToPath } from 'node:url'
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
@@ -11,7 +12,14 @@ export default defineConfig({
   base: '/',
   plugins: [tailwindcss(), react()],
   build: {
+    // Two real pages: the gateway hub at /, and the daily recap at /recap.html.
+    // Multi-page (not a hash route) so each page keeps its own title, canonical
+    // and structured data.
     rollupOptions: {
+      input: {
+        main: fileURLToPath(new URL('./index.html', import.meta.url)),
+        recap: fileURLToPath(new URL('./recap.html', import.meta.url)),
+      },
       output: {
         manualChunks(id) {
           if (id.includes('node_modules/react') || id.includes('node_modules/react-dom'))

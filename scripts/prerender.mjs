@@ -122,6 +122,12 @@ async function writeSitemap() {
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
+  <url>
+    <loc>${SITE_URL}/recap.html</loc>
+    <lastmod>${today}</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
 </urlset>`
   await writeFile(join(DIST, 'sitemap.xml'), sitemap, 'utf8')
 }

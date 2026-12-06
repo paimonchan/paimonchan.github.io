@@ -25,6 +25,7 @@ import {
   ArrowLeftRight,
   Scan,
   Clapperboard,
+  CalendarDays,
   Globe,
   type LucideProps,
 } from 'lucide-react'
@@ -78,6 +79,7 @@ const ICONS: Record<string, ComponentType<LucideProps>> = {
   'paimon-transfer': ArrowLeftRight,
   'paimon-scan': Scan,
   'short-draft': Clapperboard,
+  'daily-recap': CalendarDays,
   paimonitor: Activity,
 }
 

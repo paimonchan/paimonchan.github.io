@@ -18,7 +18,15 @@ export default function Header() {
             <div className="mt-0.5 text-[10px] text-ink-500">a hub of io projects</div>
           </div>
         </a>
-        <ThemeToggle />
+        <div className="flex items-center gap-2">
+          <a
+            href="/recap.html"
+            className="rounded-lg border border-ink-700 px-2.5 py-1.5 text-xs font-500 text-ink-300 transition-colors hover:border-ink-500 hover:text-ink-100"
+          >
+            Rekap harian
+          </a>
+          <ThemeToggle />
+        </div>
       </div>
     </header>
   )

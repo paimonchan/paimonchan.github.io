@@ -95,6 +95,20 @@ export const SITES = [
     slug: 'paimonitor',
   },
   {
+    id: 'daily-recap',
+    name: 'Daily Recap',
+    category: 'Apps',
+    tagline: 'Semua kejadian hari ini, satu halaman',
+    description:
+      'Rekap otomatis tiap hari: berita dunia, Indonesia, pasar, tech, AI, sains, repo, dan tulisan. Judul yang sama dari beberapa penerbit digabung, lalu dikelompokkan supaya murah dibaca. Arsip tersimpan per tanggal.',
+    url: 'https://paimonchan.github.io/recap.html',
+    repo: 'https://github.com/paimonchan/paimonchan.github.io',
+    status: 'live',
+    keywords: ['rekap', 'harian', 'recap', 'berita', 'ringkasan', 'harian', 'daily', 'digest', 'agregator'],
+    features: ['8 kelompok', 'Judul digabung', 'Arsip harian'],
+    slug: 'recap',
+  },
+  {
     id: 'paimon-board',
     name: 'Paimon Board',
     category: 'Apps',
