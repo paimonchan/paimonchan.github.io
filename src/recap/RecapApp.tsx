@@ -1,13 +1,18 @@
 /**
  * Rekap harian — halaman terpisah di gateway, satu halaman per hari.
  *
- * Susunan: pagehead (tanggal + navigasi hari), lalu dua kolom. Rail ada lebih
- * dulu di DOM supaya di ponsel ringkasan + sorotan muncul sebelum daftar
- * panjang; di desktop rail dipindah ke kanan lewat `lg:order-2` (bukan dengan
- * menukar urutan markup).
+ * Tiga kolom di layar lebar:
+ *   kiri   panel kontrol: tanggal, arsip, pencarian, daftar kelompok dengan hitungan
+ *   tengah isi hari itu, dikelompokkan
+ *   kanan  ringkasan dan sorotan
+ *
+ * Urutan DOM: kontrol, ringkasan, isi. Di layar sempit kolomnya jadi satu dan
+ * urutannya mengikuti DOM (kontrol dulu, ringkasan, baru daftar panjang); di
+ * layar lebar tiap bagian ditaruh ke kolomnya lewat grid, bukan dengan menukar
+ * markup.
  */
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { ArrowLeft, ArrowRight, CalendarDays, ExternalLink, Search } from 'lucide-react'
+import { ArrowLeft, ArrowRight, CalendarDays, ExternalLink, Search, X } from 'lucide-react'
 
 import ThemeToggle from '../components/ThemeToggle'
 import BrandMark from '../components/BrandMark'
@@ -33,7 +38,7 @@ const FILTERS_KEY = '/'
 function RecapHeader() {
   return (
     <header className="sticky top-0 z-30 border-b border-ink-800 bg-ink-950/95 backdrop-blur-sm">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-2.5 sm:px-5">
+      <div className="mx-auto flex max-w-[1560px] items-center justify-between gap-3 px-4 py-2.5 sm:px-5">
         <a href="/" className="flex items-center gap-2.5" aria-label="paimonchan.io">
           <BrandMark size={26} />
           <div className="leading-none">
@@ -53,7 +58,7 @@ function RecapHeader() {
           <a
             href="/recap.html"
             aria-current="page"
-            className="flex items-center gap-1.5 rounded-lg border border-honey-600/50 bg-honey-500/10 px-2.5 py-1.5 text-xs font-600 text-honey-200"
+            className="flex items-center gap-1.5 rounded-lg border border-honey-600/50 bg-honey-500/10 px-2.5 py-2 text-xs font-600 text-honey-200 sm:py-1.5"
           >
             <CalendarDays className="h-3.5 w-3.5" />
             Rekap
@@ -65,39 +70,24 @@ function RecapHeader() {
   )
 }
 
-function Chip({
-  active,
-  onClick,
-  color,
+/** Satu blok kecil di panel kontrol kiri. */
+function NavBlock({
+  title,
   children,
+  actions,
 }: {
-  active: boolean
-  onClick: () => void
-  color?: string
+  title: string
   children: React.ReactNode
+  actions?: React.ReactNode
 }) {
   return (
-    <button
-      type="button"
-      role="tab"
-      aria-selected={active}
-      onClick={onClick}
-      className="flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-2 text-xs font-500 transition-colors sm:py-1.5"
-      style={
-        active
-          ? {
-              borderColor: color ?? 'var(--color-honey-500)',
-              backgroundColor: color ? `color-mix(in srgb, ${color} 18%, transparent)` : 'rgba(231,172,52,0.14)',
-              color: 'var(--color-ink-50)',
-            }
-          : { borderColor: 'var(--color-ink-700)', color: 'var(--color-ink-300)' }
-      }
-    >
-      {color ? (
-        <span className="h-1.5 w-1.5 rounded-full" style={{ backgroundColor: color }} aria-hidden="true" />
-      ) : null}
+    <section className="border-b border-ink-800/80 px-3 py-3">
+      <div className="mb-2 flex items-center justify-between gap-2">
+        <h2 className="font-mono text-[10px] uppercase tracking-[0.14em] text-ink-500">{title}</h2>
+        {actions}
+      </div>
       {children}
-    </button>
+    </section>
   )
 }
 
@@ -175,11 +165,14 @@ function ItemRow({ item, date, showGroup }: { item: RecapItem; date: string; sho
                 terbit {shortDate(dayOf(item.time))}
               </span>
             ) : null}
-            {item.tags.filter(Boolean).slice(0, 2).map((t) => (
-              <span key={t} className="rounded-full border border-ink-800 px-2 py-0.5 text-ink-500">
-                {t}
-              </span>
-            ))}
+            {item.tags
+              .filter(Boolean)
+              .slice(0, 2)
+              .map((t) => (
+                <span key={t} className="rounded-full border border-ink-800 px-2 py-0.5 text-ink-500">
+                  {t}
+                </span>
+              ))}
             {showDomain ? <span className="text-ink-600">{item.domain}</span> : null}
           </div>
         </div>
@@ -228,7 +221,9 @@ export default function RecapApp() {
   const [filter, setFilter] = useState('all')
   const [query, setQuery] = useState('')
   const [mode, setMode] = useState<'kelompok' | 'waktu'>('kelompok')
+  const [active, setActive] = useState('')
   const searchRef = useRef<HTMLInputElement>(null)
+  const contentRef = useRef<HTMLDivElement>(null)
 
   // Index first, then the day it points at (`?d=` wins when it exists).
   useEffect(() => {
@@ -258,22 +253,22 @@ export default function RecapApp() {
     }
   }, [])
 
-  const go = useCallback(
-    (next: string) => {
-      if (!next) return
-      setLoading(true)
-      setError('')
-      loadDay(next)
-        .then((d) => {
-          setDoc(d)
-          setDate(next)
-          history.replaceState(null, '', `?d=${next}`)
-        })
-        .catch((err) => setError(String(err?.message || err)))
-        .finally(() => setLoading(false))
-    },
-    [],
-  )
+  const go = useCallback((next: string) => {
+    if (!next) return
+    setLoading(true)
+    setError('')
+    setFilter('all')
+    setQuery('')
+    window.scrollTo({ top: 0 })
+    loadDay(next)
+      .then((d) => {
+        setDoc(d)
+        setDate(next)
+        history.replaceState(null, '', `?d=${next}`)
+      })
+      .catch((err) => setError(String(err?.message || err)))
+      .finally(() => setLoading(false))
+  }, [])
 
   const step = useCallback(
     (dir: number) => {
@@ -315,6 +310,24 @@ export default function RecapApp() {
       .filter((g) => g.items.length)
   }, [doc, filter, query])
 
+  // Panel kiri menyorot kelompok yang sedang lewat di layar.
+  useEffect(() => {
+    if (mode !== 'kelompok') return
+    const nodes = [...document.querySelectorAll<HTMLElement>('section[data-group-section]')]
+    if (!nodes.length) return
+    const io = new IntersectionObserver(
+      (entries) => {
+        const onScreen = entries
+          .filter((e) => e.isIntersecting)
+          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0]
+        if (onScreen) setActive(onScreen.target.getAttribute('data-group-section') || '')
+      },
+      { rootMargin: '-96px 0px -70% 0px', threshold: 0 },
+    )
+    nodes.forEach((n) => io.observe(n))
+    return () => io.disconnect()
+  }, [mode, visible, date])
+
   const shown = visible.reduce((n, g) => n + g.items.length, 0)
   const total = doc?.total ?? 0
   const i = index ? index.dates.indexOf(date) : -1
@@ -329,6 +342,15 @@ export default function RecapApp() {
         0,
       )
     : 0
+  const filtered = filter !== 'all' || !!query
+  const pickGroup = (id: string) => {
+    setMode('kelompok')
+    setFilter(filter === id ? 'all' : id)
+    contentRef.current?.scrollIntoView({ block: 'start', behavior: 'smooth' })
+  }
+  const groupCounts = groups
+    .filter((g) => doc?.groups.some((dg) => dg.id === g.id))
+    .map((g) => ({ ...g, count: doc?.groups.find((dg) => dg.id === g.id)?.count ?? 0 }))
 
   return (
     <div className="flex min-h-screen flex-col bg-ink-950 text-ink-100">
@@ -337,66 +359,216 @@ export default function RecapApp() {
       </a>
       <RecapHeader />
 
-      <main id="main" className="mx-auto w-full max-w-6xl flex-1 px-4 py-6 sm:px-5 sm:py-8">
-        <div className="mb-6">
+      <main id="main" className="mx-auto w-full max-w-[1560px] flex-1 px-4 py-5 sm:px-5 sm:py-7">
+        <div className="mb-5">
           <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-ink-500">
             Rekap harian, catatan satu hari
           </p>
           <h1 className="mt-2 font-display text-[28px] font-700 leading-tight tracking-tight text-ink-50 sm:text-[38px]">
             {doc ? longDate(doc.date) : loading ? 'Memuat rekap' : 'Rekap tidak tersedia'}
           </h1>
-          <p className="mt-2 max-w-[70ch] text-[13.5px] leading-relaxed text-ink-400">
+          <p className="mt-2 max-w-[80ch] text-[13.5px] leading-relaxed text-ink-400">
             {doc
               ? `${doc.total} kejadian dari ${doc.sources.length} sumber, dikelompokkan jadi ${doc.groups.length} bagian. Data dikumpulkan otomatis dari API publik dan RSS.`
               : 'Semua kejadian hari ini dari berita dunia, Indonesia, pasar, tech, AI, sains, repo, dan tulisan.'}
           </p>
-
-          <div className="mt-4 flex flex-wrap items-center gap-2">
-            <button
-              type="button"
-              onClick={() => step(1)}
-              disabled={!hasOlder}
-              className="flex h-8 w-8 items-center justify-center rounded-lg border border-ink-700 text-ink-300 transition-colors hover:border-ink-500 hover:text-ink-100 disabled:opacity-30"
-              aria-label="Hari sebelumnya"
-            >
-              <ArrowLeft className="h-4 w-4" />
-            </button>
-            <span
-              className="rounded-full border px-3 py-1.5 font-mono text-[11.5px]"
-              style={{
-                borderColor: 'var(--color-ink-700)',
-                color: 'var(--color-ink-200)',
-              }}
-            >
-              {index && date === index.dates[0] ? 'terbaru, ' + shortDate(date) : shortDate(date)}
-            </span>
-            <button
-              type="button"
-              onClick={() => step(-1)}
-              disabled={!hasNewer}
-              className="flex h-8 w-8 items-center justify-center rounded-lg border border-ink-700 text-ink-300 transition-colors hover:border-ink-500 hover:text-ink-100 disabled:opacity-30"
-              aria-label="Hari berikutnya"
-            >
-              <ArrowRight className="h-4 w-4" />
-            </button>
-            {doc ? (
-              <span className="font-mono text-[11px] text-ink-500">
-                diperbarui {stamp(doc.generated_at)} WIB
-              </span>
-            ) : null}
-          </div>
         </div>
 
         {error ? (
-          <p className="rounded-xl border border-honey-700/50 bg-honey-500/5 px-4 py-3 text-[13px] text-honey-200">
+          <p className="mb-4 rounded-xl border border-honey-700/50 bg-honey-500/5 px-4 py-3 text-[13px] text-honey-200">
             Data belum bisa dimuat: {error}
           </p>
         ) : null}
 
-        <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_330px] lg:items-start">
-          <aside className="flex flex-col gap-4 lg:order-2 lg:sticky lg:top-[68px]">
+        <div className="grid gap-4 lg:grid-cols-[236px_minmax(0,1fr)_320px] lg:items-start lg:gap-6">
+          {/* ------------------------------------------------------------- kiri */}
+          <aside className="order-1 overflow-hidden rounded-xl border border-ink-800 bg-ink-900/40 lg:sticky lg:top-[62px] lg:order-none lg:col-start-1 lg:row-start-1 lg:max-h-[calc(100vh-78px)] lg:overflow-y-auto">
+            <NavBlock title="Tanggal">
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => step(1)}
+                  disabled={!hasOlder}
+                  className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-ink-700 text-ink-300 transition-colors hover:border-ink-500 hover:text-ink-100 disabled:opacity-30"
+                  aria-label="Hari sebelumnya"
+                >
+                  <ArrowLeft className="h-4 w-4" />
+                </button>
+                <span className="flex-1 rounded-lg border border-ink-700 px-2 py-1.5 text-center font-mono text-[11.5px] text-ink-200">
+                  {index && date === index.dates[0] ? 'terbaru, ' + shortDate(date) : shortDate(date)}
+                </span>
+                <button
+                  type="button"
+                  onClick={() => step(-1)}
+                  disabled={!hasNewer}
+                  className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-ink-700 text-ink-300 transition-colors hover:border-ink-500 hover:text-ink-100 disabled:opacity-30"
+                  aria-label="Hari berikutnya"
+                >
+                  <ArrowRight className="h-4 w-4" />
+                </button>
+              </div>
+              {doc ? (
+                <p className="mt-2 font-mono text-[10.5px] text-ink-500">
+                  diperbarui {stamp(doc.generated_at)} WIB
+                </p>
+              ) : null}
+            </NavBlock>
+
+            <NavBlock title="Cari">
+              <div className="relative">
+                <Search className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-ink-500" />
+                <input
+                  ref={searchRef}
+                  value={query}
+                  onChange={(e) => setQuery(e.target.value)}
+                  placeholder="Cari kejadian"
+                  aria-label="Cari kejadian"
+                  className="w-full rounded-lg border border-ink-700 bg-ink-900/60 py-2 pl-8 pr-8 text-[13px] text-ink-100 placeholder:text-ink-600"
+                />
+                {query ? (
+                  <button
+                    type="button"
+                    onClick={() => setQuery('')}
+                    aria-label="Kosongkan pencarian"
+                    className="absolute right-1.5 top-1/2 flex h-6 w-6 -translate-y-1/2 items-center justify-center rounded-md text-ink-500 hover:text-ink-200"
+                  >
+                    <X className="h-3.5 w-3.5" />
+                  </button>
+                ) : null}
+              </div>
+              <div className="mt-2 flex rounded-lg border border-ink-700 p-0.5">
+                {(['kelompok', 'waktu'] as const).map((m) => (
+                  <button
+                    key={m}
+                    type="button"
+                    onClick={() => setMode(m)}
+                    aria-selected={mode === m}
+                    className={`flex-1 rounded-md px-3 py-2 text-[12px] font-500 transition-colors sm:py-1.5 ${
+                      mode === m ? 'bg-ink-800 text-ink-50' : 'text-ink-400 hover:text-ink-200'
+                    }`}
+                  >
+                    {m === 'kelompok' ? 'Kelompok' : 'Urut waktu'}
+                  </button>
+                ))}
+              </div>
+              <p className="mt-2 font-mono text-[10.5px] leading-relaxed text-ink-600">
+                {shown === total ? `${shown} kejadian` : `${shown} dari ${total} kejadian`}
+              </p>
+            </NavBlock>
+
+            <NavBlock
+              title="Kelompok"
+              actions={
+                filtered ? (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setFilter('all')
+                      setQuery('')
+                    }}
+                    className="text-[10.5px] font-500 text-honey-300 hover:text-honey-200"
+                  >
+                    Lepas filter
+                  </button>
+                ) : null
+              }
+            >
+              <ul className="flex flex-wrap gap-1.5 lg:flex-col lg:gap-0.5">
+                <li className="lg:w-full">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setFilter('all')
+                      setQuery('')
+                      contentRef.current?.scrollIntoView({ block: 'start', behavior: 'smooth' })
+                    }}
+                    aria-current={!filtered && mode === 'waktu' ? 'true' : undefined}
+                    className={`flex w-full items-center gap-2 rounded-lg px-2 py-2 text-left text-[12.5px] transition-colors lg:py-1.5 ${
+                      !filtered && mode === 'waktu'
+                        ? 'bg-ink-800 text-ink-50'
+                        : 'text-ink-300 hover:bg-ink-800/60 hover:text-ink-100'
+                    }`}
+                  >
+                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-honey-400" />
+                    <span className="min-w-0 flex-1 truncate">Semua</span>
+                    <span className="font-mono text-[10.5px] text-ink-500">{total}</span>
+                  </button>
+                </li>
+                {groupCounts.map((g) => {
+                  const on =
+                    filter === g.id || (filter === 'all' && mode === 'kelompok' && active === g.id)
+                  return (
+                    <li key={g.id} className="lg:w-full">
+                      <button
+                        type="button"
+                        onClick={() => pickGroup(g.id)}
+                        aria-current={on ? 'true' : undefined}
+                        className={`flex w-full items-center gap-2 rounded-lg px-2 py-2 text-left text-[12.5px] transition-colors lg:py-1.5 ${
+                          on
+                            ? 'bg-ink-800 text-ink-50'
+                            : 'text-ink-300 hover:bg-ink-800/60 hover:text-ink-100'
+                        }`}
+                      >
+                        <span
+                          className="h-1.5 w-1.5 shrink-0 rounded-full"
+                          style={{ backgroundColor: groupVar(g.id) }}
+                        />
+                        <span className="min-w-0 flex-1 truncate">{g.label}</span>
+                        <span className="font-mono text-[10.5px] text-ink-500">{g.count}</span>
+                      </button>
+                    </li>
+                  )
+                })}
+              </ul>
+            </NavBlock>
+
+            <details className="px-3 py-3">
+              <summary className="cursor-pointer font-mono text-[10px] uppercase tracking-[0.14em] text-ink-500">
+                Arsip dan sumber
+              </summary>
+              <div className="mt-3 space-y-3">
+                <ul className="space-y-0.5">
+                  {(index?.entries ?? []).map((e) => (
+                    <li key={e.date}>
+                      <a
+                        href={`?d=${e.date}`}
+                        onClick={(ev) => {
+                          ev.preventDefault()
+                          go(e.date)
+                        }}
+                        aria-current={e.date === date ? 'page' : undefined}
+                        className={`flex items-center justify-between rounded-md px-2 py-1.5 text-[12.5px] transition-colors ${
+                          e.date === date ? 'bg-ink-800 text-ink-50' : 'text-ink-300 hover:bg-ink-800/60'
+                        }`}
+                      >
+                        <span>{shortDate(e.date)}</span>
+                        <span className="font-mono text-[11px] text-ink-500">{e.total}</span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+                {doc ? (
+                  <p className="text-[11.5px] leading-relaxed text-ink-400">
+                    {doc.sources.length} sumber: {doc.sources.join(', ')}
+                  </p>
+                ) : null}
+              </div>
+            </details>
+
+            <p className="border-t border-ink-800/80 px-3 py-3 font-mono text-[10px] leading-relaxed text-ink-600">
+              Panah kiri dan kanan ganti hari, tombol / fokus ke pencarian.
+            </p>
+          </aside>
+
+          {/* ------------------------------------------------------------ kanan */}
+          {/*
+            Di ponsel panel ini dibuka (`contents`) supaya anaknya jadi item grid
+            sendiri: ringkasan tepat setelah kontrol, sorotan jadi penutup di
+            bawah daftar. Di layar lebar panelnya kembali jadi satu kolom kanan.
+          */}
+          <aside className="contents lg:sticky lg:top-[62px] lg:col-start-3 lg:row-start-1 lg:flex lg:flex-col lg:gap-4">
             {doc && doc.narrative.length ? (
-              <section className="rounded-xl border border-ink-800 bg-ink-900/40 p-4">
+              <section className="order-2 rounded-xl border border-ink-800 bg-ink-900/40 p-4 lg:order-none">
                 <h2 className="mb-2.5 flex items-center gap-2 text-[12px] font-600 uppercase tracking-[0.08em] text-ink-300">
                   <span className="h-1.5 w-1.5 rounded-full bg-honey-400" />
                   Ringkasan
@@ -413,7 +585,7 @@ export default function RecapApp() {
             ) : null}
 
             {doc && doc.highlights.length ? (
-              <section className="rounded-xl border border-ink-800 bg-ink-900/40 p-4">
+              <section className="order-4 rounded-xl border border-ink-800 bg-ink-900/40 p-4 lg:order-none">
                 <h2 className="mb-3 flex items-center gap-2 text-[12px] font-600 uppercase tracking-[0.08em] text-ink-300">
                   <span className="h-1.5 w-1.5 rounded-full bg-honey-400" />
                   Sorotan hari ini
@@ -421,55 +593,15 @@ export default function RecapApp() {
                 <HighlightList items={doc.highlights} />
               </section>
             ) : null}
-
-            <details className="rounded-xl border border-ink-800 bg-ink-900/40 p-4">
-              <summary className="cursor-pointer text-[12px] font-600 uppercase tracking-[0.08em] text-ink-300">
-                Arsip dan sumber
-              </summary>
-              <div className="mt-3 space-y-4">
-                <div>
-                  <div className="mb-2 font-mono text-[10.5px] uppercase tracking-[0.1em] text-ink-500">
-                    Arsip
-                  </div>
-                  <ul className="space-y-1">
-                    {(index?.entries ?? []).map((e) => (
-                      <li key={e.date}>
-                        <a
-                          href={`?d=${e.date}`}
-                          onClick={(ev) => {
-                            ev.preventDefault()
-                            go(e.date)
-                          }}
-                          aria-current={e.date === date ? 'page' : undefined}
-                          className={`flex items-center justify-between rounded-md px-2 py-1 text-[12.5px] transition-colors ${
-                            e.date === date ? 'bg-ink-800 text-ink-50' : 'text-ink-300 hover:bg-ink-800/60'
-                          }`}
-                        >
-                          <span>{shortDate(e.date)}</span>
-                          <span className="font-mono text-[11px] text-ink-500">{e.total}</span>
-                        </a>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                {doc ? (
-                  <div>
-                    <div className="mb-2 font-mono text-[10.5px] uppercase tracking-[0.1em] text-ink-500">
-                      Sumber hari ini ({doc.sources.length})
-                    </div>
-                    <p className="text-[11.5px] leading-relaxed text-ink-400">{doc.sources.join(', ')}</p>
-                  </div>
-                ) : null}
-              </div>
-            </details>
           </aside>
 
-          <div className="lg:order-1">
+          {/* ----------------------------------------------------------- tengah */}
+          <div ref={contentRef} className="order-3 lg:order-none lg:col-start-2 lg:row-start-1">
             <div className="mb-4 flex flex-wrap items-baseline gap-x-8 gap-y-3 border-y border-ink-800 py-3">
               {[
                 ['Kejadian', total, 'Jumlah baris di halaman ini, sudah digabung per cerita.'],
                 ['Sumber', doc?.sources.length ?? 0, 'Penerbit dan API yang ikut menyumbang hari ini.'],
-                ['Kelompok', doc?.groups.length ?? 0, 'Bagian tematik di kolom utama.'],
+                ['Kelompok', doc?.groups.length ?? 0, 'Bagian tematik di bawah.'],
                 [
                   'Terbit lebih awal',
                   lateCount,
@@ -483,61 +615,6 @@ export default function RecapApp() {
               ))}
             </div>
 
-            <div className="mb-3 flex flex-wrap items-center gap-2">
-              <Chip active={filter === 'all'} onClick={() => setFilter('all')}>
-                Semua
-                <span className="font-mono text-[10.5px] opacity-70">{total}</span>
-              </Chip>
-              {groups
-                .filter((g) => doc?.groups.some((dg) => dg.id === g.id))
-                .map((g) => {
-                  const count = doc?.groups.find((dg) => dg.id === g.id)?.count ?? 0
-                  return (
-                    <Chip
-                      key={g.id}
-                      active={filter === g.id}
-                      color={groupVar(g.id)}
-                      onClick={() => setFilter(filter === g.id ? 'all' : g.id)}
-                    >
-                      {g.label}
-                      <span className="font-mono text-[10.5px] opacity-70">{count}</span>
-                    </Chip>
-                  )
-                })}
-            </div>
-
-            <div className="mb-5 flex flex-wrap items-center gap-2">
-              <div className="relative min-w-[180px] flex-1">
-                <Search className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-ink-500" />
-                <input
-                  ref={searchRef}
-                  value={query}
-                  onChange={(e) => setQuery(e.target.value)}
-                  placeholder="Cari kejadian"
-                  aria-label="Cari kejadian"
-                  className="w-full rounded-lg border border-ink-700 bg-ink-900/60 py-2 pl-8 pr-3 text-[13px] text-ink-100 placeholder:text-ink-600"
-                />
-              </div>
-              <div className="flex rounded-lg border border-ink-700 p-0.5">
-                {(['kelompok', 'waktu'] as const).map((m) => (
-                  <button
-                    key={m}
-                    type="button"
-                    onClick={() => setMode(m)}
-                    aria-selected={mode === m}
-                    className={`rounded-md px-3 py-2 text-[12px] font-500 transition-colors sm:py-1.5 ${
-                      mode === m ? 'bg-ink-800 text-ink-50' : 'text-ink-400 hover:text-ink-200'
-                    }`}
-                  >
-                    {m === 'kelompok' ? 'Kelompok' : 'Urut waktu'}
-                  </button>
-                ))}
-              </div>
-              <span className="ml-auto font-mono text-[11px] text-ink-500">
-                {shown === total ? `${shown} kejadian` : `${shown} dari ${total}`}
-              </span>
-            </div>
-
             {loading ? (
               <p className="py-10 text-center text-[13px] text-ink-500">Memuat rekap...</p>
             ) : null}
@@ -549,7 +626,7 @@ export default function RecapApp() {
             ) : null}
 
             {mode === 'waktu' ? (
-              <section className="flex flex-col gap-2">
+              <section data-group-section="waktu" className="flex flex-col gap-2">
                 <h2 className="mb-1 flex items-center gap-2 text-[12px] font-600 uppercase tracking-[0.08em] text-ink-300">
                   <span className="h-1.5 w-1.5 rounded-full bg-honey-400" />
                   Urut waktu
@@ -564,8 +641,8 @@ export default function RecapApp() {
             ) : (
               <div className="flex flex-col gap-6">
                 {visible.map((g) => (
-                  <section key={g.id} className="flex flex-col gap-2">
-                    <h2 className="mb-1 flex flex-wrap items-center gap-2 text-[12px] font-600 uppercase tracking-[0.08em] text-ink-300">
+                  <section key={g.id} data-group-section={g.id} className="scroll-mt-[70px]">
+                    <h2 className="mb-2 flex flex-wrap items-center gap-2 text-[12px] font-600 uppercase tracking-[0.08em] text-ink-300">
                       <span
                         className="h-2 w-2 rounded-full"
                         style={{ backgroundColor: groupVar(g.id) }}
@@ -579,9 +656,11 @@ export default function RecapApp() {
                         {g.note}
                       </span>
                     </h2>
-                    {g.items.map((it) => (
-                      <ItemRow key={it.id} item={it} date={doc?.date ?? ''} />
-                    ))}
+                    <div className="flex flex-col gap-2">
+                      {g.items.map((it) => (
+                        <ItemRow key={it.id} item={it} date={doc?.date ?? ''} />
+                      ))}
+                    </div>
                   </section>
                 ))}
               </div>
@@ -599,7 +678,7 @@ export default function RecapApp() {
       </main>
 
       <footer className="mt-auto border-t border-ink-800 bg-ink-950">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 px-4 py-3 text-[11px] text-ink-500 sm:px-5">
+        <div className="mx-auto flex max-w-[1560px] flex-wrap items-center justify-between gap-2 px-4 py-3 text-[11px] text-ink-500 sm:px-5">
           <span>paimonchan.io</span>
           <a href="/" className="transition-colors hover:text-ink-200">
             Kembali ke gateway
