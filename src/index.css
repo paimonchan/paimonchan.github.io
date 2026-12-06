@@ -180,6 +180,19 @@ h1, h2, h3, h4 {
   --g-sains: #7fc8e8;
   --g-repo: #f0a6c0;
   --g-tulisan: #c9b08a;
+
+  /* Sebaran bayangan tambahan khusus halaman rekap; token --shadow-card milik
+     tema dipakai apa adanya supaya kartu gateway tidak ikut berubah. */
+  --recap-ambient: rgba(0, 0, 0, 0.55);
+
+  /*
+   * Permukaan kartu halaman rekap sengaja satu tingkat lebih terang dari token
+   * ink-900. Dengan latar berbutir, kartu yang memakai ink-900/40 tenggelam ke
+   * latar dan halaman terbaca rata. Token ini milik halaman rekap saja.
+   */
+  --recap-surface: #191613;
+  --recap-surface-hover: #1f1b18;
+  --recap-edge: #2c2721;
 }
 
 /*
@@ -217,6 +230,15 @@ html.recap-page:not(.dark) {
   --color-honey-700: #7f500f;
   --color-honey-800: #6a420e;
   --color-honey-900: #57360c;
+
+  /* Bayangan versi terang: garis cahaya atas jadi putih penuh, sebarannya
+     memakai cokelat netral tipis, bukan hitam pekat yang bikin kotor. */
+  --shadow-card: 0 1px 0 0 rgba(255, 255, 255, 0.9) inset, 0 1px 2px rgba(80, 62, 38, 0.1);
+  --shadow-card-hover: 0 1px 0 0 rgba(255, 255, 255, 1) inset, 0 12px 28px -12px rgba(80, 62, 38, 0.26);
+  --recap-ambient: rgba(80, 62, 38, 0.16);
+  --recap-surface: #ffffff;
+  --recap-surface-hover: #ffffff;
+  --recap-edge: #e4dccf;
 }
 
 html.recap-page:not(.dark) body {
@@ -259,6 +281,82 @@ html.recap-page:not(.dark) {
 }
 .skip-link:focus {
   top: 0.5rem;
+}
+
+/* --- Kedalaman halaman rekap ------------------------------------------- */
+
+/*
+ * Butiran halus sebagai lapisan latar halaman. Latar satu warna rata terbaca
+ * datar di layar besar; tekstur ini menghidupkannya tanpa glassmorphism,
+ * gradient mesh, atau glow, jadi aturan tema di atas tetap dipegang. Nilaunya
+ * abu-abu netral dan dipasang dengan opasitas rendah, sehingga bekerja di tema
+ * gelap (menerangkan sedikit) maupun terang (menggelapkan sedikit).
+ */
+.recap-canvas {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+}
+
+/* Kartu kejadian: garis aksen berwarna di tepi kiri plus bayangan berlapis,
+   pakai token --shadow-card yang sudah ada supaya tidak ada bayangan keras. */
+.recap-card {
+  position: relative;
+  background-color: var(--recap-surface);
+  border-color: var(--recap-edge);
+  box-shadow: var(--shadow-card), 0 8px 20px -14px var(--recap-ambient);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.2s ease,
+    background-color 0.2s ease;
+  animation: recap-in 0.38s cubic-bezier(0.2, 0.7, 0.3, 1) backwards;
+  animation-delay: calc(var(--i, 0) * 12ms);
+}
+.recap-card::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  border-radius: 9999px 0 0 9999px;
+  background-image: linear-gradient(
+    to bottom,
+    color-mix(in srgb, var(--accent, var(--color-honey-400)) 85%, transparent),
+    color-mix(in srgb, var(--accent, var(--color-honey-400)) 18%, transparent)
+  );
+}
+.recap-card:hover {
+  transform: translateY(-1px);
+  background-color: var(--recap-surface-hover);
+  box-shadow: var(--shadow-card-hover);
+}
+.recap-card[data-read='1']::before {
+  opacity: 0.35;
+}
+
+@keyframes recap-in {
+  from {
+    opacity: 0;
+    transform: translateY(7px);
+  }
+}
+
+/* Judul kelompok: pita tipis berwarna kelompok, menempel di bawah header saat
+   digulir supaya posisi baca selalu jelas. */
+.recap-band {
+  background-image: linear-gradient(
+    to right,
+    color-mix(in srgb, var(--accent) 13%, transparent),
+    color-mix(in srgb, var(--accent) 4%, transparent) 45%,
+    transparent 80%
+  );
+  border-bottom: 1px solid color-mix(in srgb, var(--accent) 22%, transparent);
+}
+
+/* Bilah komposisi hari ini: satu batang bertumpuk warna kelompok. */
+.recap-spectrum > span {
+  transition: filter 0.15s ease;
+}
+.recap-spectrum > span:hover {
+  filter: brightness(1.25);
 }
 
 /* Subtle dotted grid for empty regions (unused for now, kept for parity). */

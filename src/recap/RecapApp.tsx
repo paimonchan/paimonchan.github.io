@@ -11,7 +11,7 @@
  * layar lebar tiap bagian ditaruh ke kolomnya lewat grid, bukan dengan menukar
  * markup.
  */
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
 import {
   ArrowLeft,
   ArrowRight,
@@ -79,7 +79,7 @@ function RecapHeader({ progress }: { progress: number }) {
     <header className="sticky top-0 z-30 border-b border-ink-800 bg-ink-950/95 backdrop-blur-sm">
       {/* Progres bacaan: seberapa jauh isi hari ini sudah dilewati. */}
       <div
-        className="absolute bottom-0 left-0 h-0.5 bg-honey-400 transition-[width] duration-300"
+        className="absolute bottom-0 left-0 h-[3px] rounded-tr-full bg-honey-400 transition-[width] duration-300"
         style={{ width: `${Math.round(progress * 100)}%` }}
         aria-hidden="true"
       />
@@ -126,7 +126,7 @@ function NavBlock({
   actions?: React.ReactNode
 }) {
   return (
-    <section className="border-b border-ink-800/80 px-3 py-3">
+    <section className="shrink-0 border-b border-ink-800/80 px-3 py-3">
       <div className="mb-2 flex items-center justify-between gap-2">
         <h2 className="font-mono text-[11px] uppercase tracking-[0.13em] text-ink-400">{title}</h2>
         {actions}
@@ -151,6 +151,7 @@ function ItemRow({
   read,
   onOpen,
   freshSince,
+  order,
 }: {
   item: RecapItem
   date: string
@@ -159,6 +160,8 @@ function ItemRow({
   read?: boolean
   onOpen?: (id: string) => void
   freshSince?: number
+  /** Posisi baris, dipakai untuk menunda animasi masuk sedikit per baris. */
+  order?: number
 }) {
   const color = groupVar(item.group)
   const time = clockTime(item.time)
@@ -175,12 +178,10 @@ function ItemRow({
       data-group={item.group}
       data-source={item.sources[0]}
       data-read={read ? '1' : '0'}
-      className={`group/card overflow-hidden rounded-xl border bg-ink-900/40 transition-colors sm:px-4 ${
-        read
-          ? 'border-ink-800/60 hover:border-ink-700/70'
-          : 'border-ink-800/80 hover:border-ink-700'
-      } hover:bg-ink-900/70 ${dense ? 'py-2' : 'py-3'} px-3.5`}
-      style={{ borderLeft: `2px solid color-mix(in srgb, ${color} ${read ? 30 : 55}%, transparent)` }}
+      className={`recap-card group/card overflow-hidden rounded-xl border sm:px-4 ${
+        read ? 'border-ink-800/60 hover:border-ink-700/70' : 'border-ink-800/80 hover:border-ink-700'
+      } ${dense ? 'py-2' : 'py-3'} px-3.5`}
+      style={{ '--accent': color, '--i': order ?? 0 } as CSSProperties}
     >
       {/*
         Seluruh kartu satu tautan supaya jalur kliknya lebar, bukan cuma judul.
@@ -215,7 +216,7 @@ function ItemRow({
             </span>
           </h3>
           {item.summary && !dense ? (
-            <p className="clamp-2 mt-1 text-pretty text-[13.5px] leading-[1.72] text-ink-300">{item.summary}</p>
+            <p className="clamp-2 mt-1 text-pretty text-[13.5px] leading-[1.72] text-ink-200">{item.summary}</p>
           ) : null}
           <div className="mt-2 flex flex-wrap items-center gap-1.5 text-[11px]">
             {time ? <span className="font-mono text-ink-400 sm:hidden">{time}</span> : null}
@@ -277,32 +278,70 @@ function ItemRow({
 
 function HighlightList({ items }: { items: RecapHighlight[] }) {
   return (
-    <ol className="space-y-2.5">
+    <ol className="divide-y divide-ink-800/70">
       {items.map((h, i) => (
-        <li key={h.url + i} className="flex gap-2.5">
-          <span
-            className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-md font-mono text-[10px]"
-            style={{
-              color: groupVar(h.group),
-              backgroundColor: `color-mix(in srgb, ${groupVar(h.group)} 16%, transparent)`,
-            }}
+        <li key={h.url + i} className="relative">
+          <a
+            href={h.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group/hl flex gap-3 rounded-lg px-2 py-2.5 transition-colors hover:bg-ink-800/40"
           >
-            {i + 1}
-          </span>
-          <span className="min-w-0">
-            <a
-              href={h.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="block text-[13px] font-500 leading-snug text-ink-100 hover:text-honey-200"
+            {/* Rel warna kelompok, sejajar tinggi kartu. */}
+            <span
+              className="absolute left-0 top-2.5 bottom-2.5 w-[2.5px] rounded-full"
+              style={{
+                backgroundImage: `linear-gradient(to bottom, ${groupVar(h.group)}, color-mix(in srgb, ${groupVar(h.group)} 25%, transparent))`,
+              }}
+              aria-hidden="true"
+            />
+            <span
+              className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-lg font-mono text-[10.5px] font-500"
+              style={{
+                color: groupVar(h.group),
+                backgroundColor: `color-mix(in srgb, ${groupVar(h.group)} 16%, transparent)`,
+                boxShadow: `inset 0 0 0 1px color-mix(in srgb, ${groupVar(h.group)} 30%, transparent)`,
+              }}
             >
-              {h.title}
-            </a>
-            <span className="font-mono text-[10.5px] text-ink-400">{h.why}</span>
-          </span>
+              {String(i + 1).padStart(2, '0')}
+            </span>
+            <span className="min-w-0">
+              <span className="block text-pretty text-[13px] font-500 leading-snug text-ink-100 transition-colors group-hover/hl:text-honey-200">
+                {h.title}
+              </span>
+              <span className="mt-0.5 block font-mono text-[10.5px] leading-relaxed text-ink-400">
+                {h.why}
+              </span>
+            </span>
+          </a>
         </li>
       ))}
     </ol>
+  )
+}
+
+/** Sumber yang paling banyak menyumbang kejadian hari ini. */
+function SourceBars({ rows }: { rows: [string, number][] }) {
+  const max = rows[0]?.[1] ?? 1
+  return (
+    <ul className="space-y-2.5">
+      {rows.map(([name, n]) => (
+        <li key={name}>
+          <div className="flex items-baseline justify-between gap-2">
+            <span className="truncate text-[12.5px] text-ink-200" title={name}>
+              {name}
+            </span>
+            <span className="shrink-0 font-mono text-[10.5px] text-ink-400">{n}</span>
+          </div>
+          <div className="mt-1.5 h-1 w-full overflow-hidden rounded-full bg-ink-800">
+            <div
+              className="h-full rounded-full bg-honey-500/70"
+              style={{ width: `${Math.max(6, (n / max) * 100)}%` }}
+            />
+          </div>
+        </li>
+      ))}
+    </ul>
   )
 }
 
@@ -335,6 +374,8 @@ export default function RecapApp() {
   const [showTop, setShowTop] = useState(false)
   const searchRef = useRef<HTMLInputElement>(null)
   const contentRef = useRef<HTMLDivElement>(null)
+  const railRef = useRef<HTMLElement>(null)
+  const [railMore, setRailMore] = useState(false)
 
   const readSet = useMemo(() => new Set(read[date] ?? []), [read, date])
 
@@ -422,6 +463,28 @@ export default function RecapApp() {
     return () => window.removeEventListener('keydown', onKey)
   }, [step])
 
+  /*
+   * Kolom kanan setinggi layar, jadi kalau isinya lebih panjang ia menggulir di
+   * dalam. Tanpa isyarat apa pun, potongan panel yang terakhir terbaca seperti
+   * gagal render; ini menandai kalau masih ada sisa di bawah.
+   */
+  useEffect(() => {
+    const el = railRef.current
+    if (!el) return
+    const check = () => {
+      const sisa = el.scrollHeight - el.clientHeight - el.scrollTop
+      setRailMore(sisa > 24)
+    }
+    check()
+    el.addEventListener('scroll', check, { passive: true })
+    const ro = new ResizeObserver(check)
+    ro.observe(el)
+    return () => {
+      el.removeEventListener('scroll', check)
+      ro.disconnect()
+    }
+  }, [doc])
+
   useEffect(() => {
     const onScroll = () => setShowTop(window.scrollY > 900)
     window.addEventListener('scroll', onScroll, { passive: true })
@@ -498,27 +561,148 @@ export default function RecapApp() {
     .filter((g) => doc?.groups.some((dg) => dg.id === g.id))
     .map((g) => ({ ...g, count: doc?.groups.find((dg) => dg.id === g.id)?.count ?? 0 }))
 
+  /** Porsi tiap kelompok, dipakai bilah komposisi dan legendanya. */
+  const komposisi = useMemo(() => {
+    const sum = groupCounts.reduce((n, g) => n + g.count, 0)
+    return groupCounts
+      .filter((g) => g.count > 0)
+      .map((g) => ({ ...g, pct: sum ? (g.count / sum) * 100 : 0 }))
+      .sort((a, b) => b.count - a.count)
+  }, [groupCounts])
+
+  /**
+   * Jendela waktu hari itu, dihitung dari kejadian yang memang terbit hari ini
+   * saja supaya batch lama tidak melebarkan rentangnya.
+   */
+  const rentangJam = useMemo(() => {
+    if (!doc) return ''
+    const jam = doc.groups
+      .flatMap((g) => g.items)
+      .filter((it) => it.time && dayOf(it.time) === doc.date)
+      .map((it) => it.time as string)
+      .sort()
+    if (jam.length < 2) return ''
+    return `${clockTime(jam[0])} sampai ${clockTime(jam[jam.length - 1])}`
+  }, [doc])
+
+  /** Sumber yang paling banyak menyumbang, buat mengisi kolom kanan. */
+  const topSources = useMemo(() => {
+    if (!doc) return [] as [string, number][]
+    const tally = new Map<string, number>()
+    doc.groups
+      .flatMap((g) => g.items)
+      .forEach((it) => {
+        const name = it.sources[0]
+        if (name) tally.set(name, (tally.get(name) ?? 0) + 1)
+      })
+    return [...tally.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+  }, [doc])
+
   return (
-    <div className="flex min-h-screen flex-col bg-ink-950 text-ink-100">
+    <div className="recap-canvas flex min-h-screen flex-col bg-ink-950 text-ink-100">
       <a className="skip-link" href="#main">
         Lompat ke isi
       </a>
       <RecapHeader progress={readProgress} />
 
       <main id="main" className="mx-auto w-full max-w-[1460px] flex-1 px-4 py-5 sm:px-5 sm:py-7">
-        <div className="mb-5">
-          <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-ink-400">
-            Rekap harian, catatan satu hari
-          </p>
-          <h1 className="mt-2 font-display text-[28px] font-700 leading-tight tracking-tight text-ink-50 sm:text-[38px]">
-            {doc ? longDate(doc.date) : loading ? 'Memuat rekap' : 'Rekap tidak tersedia'}
-          </h1>
-          <p className="mt-2 max-w-[80ch] text-[13.5px] leading-relaxed text-ink-400">
-            {doc
-              ? `${doc.total} kejadian dari ${doc.sources.length} sumber, dikelompokkan jadi ${doc.groups.length} bagian. Data dikumpulkan otomatis dari API publik dan RSS.`
-              : 'Semua kejadian hari ini dari berita dunia, Indonesia, pasar, tech, AI, sains, repo, dan tulisan.'}
-          </p>
-        </div>
+        <section className="recap-card mb-5 overflow-hidden rounded-2xl border sm:mb-6">
+          <div className="flex flex-col gap-5 p-4 sm:p-5 lg:flex-row lg:items-end lg:justify-between lg:gap-8">
+            <div className="min-w-0">
+              <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-ink-400">
+                Rekap harian, catatan satu hari
+              </p>
+              <h1 className="mt-2.5 font-display text-[30px] font-700 leading-[1.04] tracking-tight text-ink-50 sm:text-[44px]">
+                {doc ? longDate(doc.date) : loading ? 'Memuat rekap' : 'Rekap tidak tersedia'}
+              </h1>
+              <p className="mt-3 max-w-[68ch] text-[13.5px] leading-relaxed text-ink-300">
+                {doc
+                  ? `${doc.total} kejadian dari ${doc.sources.length} sumber, dikelompokkan jadi ${doc.groups.length} bagian. Data dikumpulkan otomatis dari API publik dan RSS.`
+                  : 'Semua kejadian hari ini dari berita dunia, Indonesia, pasar, tech, AI, sains, repo, dan tulisan.'}
+              </p>
+              {doc && rentangJam ? (
+                <p className="mt-2 font-mono text-[11px] text-ink-400">
+                  jendela waktu {rentangJam}
+                </p>
+              ) : null}
+            </div>
+
+            <dl className="grid shrink-0 grid-cols-2 gap-x-6 gap-y-3.5 sm:grid-cols-4 lg:gap-x-7">
+              {[
+                ['Kejadian', total, 'Jumlah baris di halaman ini, sudah digabung per cerita.'],
+                ['Sumber', doc?.sources.length ?? 0, 'Penerbit dan API yang ikut menyumbang hari ini.'],
+                ['Kelompok', doc?.groups.length ?? 0, 'Bagian tematik di bawah.'],
+                [
+                  'Terbit lebih awal',
+                  lateCount,
+                  'Kejadian dari sumber yang mengumumkan dengan jeda, misalnya batch arXiv atau blog mingguan.',
+                ],
+              ].map(([label, value, hint]) => (
+                <div key={String(label)} className="min-w-0">
+                  <dt className="text-[12px] leading-tight text-ink-200" title={String(hint)}>
+                    {label}
+                  </dt>
+                  <dd className="mt-0.5 font-display text-[24px] font-700 leading-none tracking-tight text-ink-50 sm:text-[26px]">
+                    {value}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+
+          {doc && komposisi.length ? (
+            <div className="border-t border-ink-800/80 bg-ink-950/40 px-4 py-3.5 sm:px-5">
+              <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
+                <span className="text-[12.5px] font-600 text-ink-100">Komposisi hari ini</span>
+                <span className="font-mono text-[10.5px] text-ink-400">
+                  {doc.sources.length} sumber, {doc.groups.length} kelompok
+                </span>
+              </div>
+              <div
+                className="recap-spectrum mt-2.5 flex h-3.5 w-full gap-[2px] overflow-hidden rounded-full border border-ink-800 bg-ink-950/60 p-[2px]"
+                role="img"
+                aria-label={`Komposisi kejadian per kelompok: ${komposisi
+                  .map((k) => `${k.label} ${k.count}`)
+                  .join(', ')}`}
+              >
+                {komposisi.map((k) => (
+                  <span
+                    key={k.id}
+                    title={`${k.label}: ${k.count} kejadian`}
+                    style={{ backgroundColor: groupVar(k.id), width: `${k.pct}%` }}
+                    className="h-full rounded-[3px]"
+                  />
+                ))}
+              </div>
+              <ul className="mt-2.5 flex flex-wrap items-center gap-x-3.5 gap-y-1.5">
+                {komposisi.map((k) => (
+                  <li key={k.id}>
+                    <button
+                      type="button"
+                      onClick={() => pickGroup(k.id)}
+                      aria-pressed={filter === k.id}
+                      className={`flex items-center gap-1.5 rounded-md px-1.5 py-1 text-[12.5px] transition-colors ${
+                        filter === k.id
+                          ? 'bg-ink-800/60 text-ink-50'
+                          : 'text-ink-200 hover:bg-ink-800/40 hover:text-ink-50'
+                      }`}
+                    >
+                      <span
+                        className="h-2.5 w-2.5 shrink-0 rounded-[3px]"
+                        style={{ backgroundColor: groupVar(k.id) }}
+                        aria-hidden="true"
+                      />
+                      {k.label}
+                      <span className="font-mono text-[11px] text-ink-300">
+                        {k.count} ({Math.round(k.pct)}%)
+                      </span>
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ) : null}
+        </section>
 
         {error ? (
           <p className="mb-4 rounded-xl border border-honey-700/50 bg-honey-500/5 px-4 py-3 text-[13px] text-honey-200">
@@ -528,7 +712,7 @@ export default function RecapApp() {
 
         <div className="grid gap-4 lg:grid-cols-[260px_minmax(0,1fr)_380px] lg:items-start lg:gap-6">
           {/* ------------------------------------------------------------- kiri */}
-          <aside className="order-1 overflow-hidden rounded-xl border border-ink-800 bg-ink-900/40 lg:sticky lg:top-[62px] lg:order-none lg:col-start-1 lg:row-start-1 lg:max-h-[calc(100vh-78px)] lg:overflow-y-auto">
+          <aside className="recap-card order-1 flex flex-col overflow-hidden rounded-xl border lg:sticky lg:top-[62px] lg:order-none lg:col-start-1 lg:row-start-1 lg:h-[calc(100vh-78px)] lg:overflow-y-auto">
             <NavBlock title="Tanggal">
               <div className="flex items-center gap-2">
                 <button
@@ -582,7 +766,10 @@ export default function RecapApp() {
                   </button>
                 ) : null}
               </div>
-              <div className="mt-2 flex rounded-lg border border-ink-700 p-0.5">
+              <p className="mb-1.5 mt-3.5 text-[10.5px] font-600 uppercase tracking-[0.08em] text-ink-400">
+                Susunan
+              </p>
+              <div className="flex rounded-lg border border-ink-700 bg-ink-950/40 p-0.5">
                 {(['kelompok', 'waktu'] as const).map((m) => (
                   <button
                     key={m}
@@ -597,7 +784,10 @@ export default function RecapApp() {
                   </button>
                 ))}
               </div>
-              <div className="mt-2 flex rounded-lg border border-ink-700 p-0.5">
+              <p className="mb-1.5 mt-3.5 text-[10.5px] font-600 uppercase tracking-[0.08em] text-ink-400">
+                Kerapatan
+              </p>
+              <div className="flex rounded-lg border border-ink-700 bg-ink-950/40 p-0.5">
                 {([
                   ['lengkap', false],
                   ['padat', true],
@@ -618,7 +808,7 @@ export default function RecapApp() {
                   </button>
                 ))}
               </div>
-              <p className="mt-2 font-mono text-[10.5px] leading-relaxed text-ink-400">
+              <p className="mt-3 font-mono text-[10.5px] leading-relaxed text-ink-400">
                 {shown === total ? `${shown} kejadian` : `${shown} dari ${total} kejadian`}
                 {dense ? ' · ringkasan disembunyikan' : ''}
               </p>
@@ -647,15 +837,25 @@ export default function RecapApp() {
                 ) : null
               }
             >
-              <div className="h-1.5 w-full overflow-hidden rounded-full bg-ink-800">
-                <div
-                  className="h-full rounded-full bg-honey-400 transition-[width] duration-300"
-                  style={{ width: `${Math.round(readProgress * 100)}%` }}
-                />
+              <div className="flex items-center gap-2">
+                <div className="h-2 flex-1 overflow-hidden rounded-full border border-ink-800 bg-ink-950/60">
+                  <div
+                    className="h-full rounded-full bg-honey-400 transition-[width] duration-300"
+                    style={{ width: `${Math.round(readProgress * 100)}%` }}
+                  />
+                </div>
+                <span className="shrink-0 font-mono text-[10.5px] text-ink-300">
+                  {Math.round(readProgress * 100)}%
+                </span>
               </div>
               <p className="mt-2 font-mono text-[10.5px] text-ink-400">
-                {readCount} dari {total} sudah dibaca
+                {readCount ? `${readCount} dari ${total} sudah dibaca` : `${total} kejadian belum dibuka`}
               </p>
+              {readCount === 0 && total ? (
+                <p className="mt-1 text-[11px] leading-relaxed text-ink-400">
+                  Buka satu kejadian, barisnya ditandai di sini.
+                </p>
+              ) : null}
               {freshCount ? (
                 <p className="mt-1 text-[11px] font-500 text-honey-200">
                   {freshCount} kejadian baru sejak kunjungan terakhir
@@ -774,7 +974,7 @@ export default function RecapApp() {
               </div>
             </details>
 
-            <p className="border-t border-ink-800/80 px-3 py-3 font-mono text-[10.5px] leading-relaxed text-ink-400">
+            <p className="mt-auto border-t border-ink-800/80 px-3 py-3 font-mono text-[10.5px] leading-relaxed text-ink-400">
               Panah kiri dan kanan ganti hari, tombol / fokus ke pencarian.
             </p>
           </aside>
@@ -785,14 +985,20 @@ export default function RecapApp() {
             sendiri: ringkasan tepat setelah kontrol, sorotan jadi penutup di
             bawah daftar. Di layar lebar panelnya kembali jadi satu kolom kanan.
           */}
-          <aside className="contents lg:sticky lg:top-[62px] lg:col-start-3 lg:row-start-1 lg:flex lg:flex-col lg:gap-4">
+          <aside
+            ref={railRef}
+            className="contents lg:sticky lg:top-[62px] lg:col-start-3 lg:row-start-1 lg:flex lg:h-[calc(100vh-78px)] lg:flex-col lg:gap-4 lg:overflow-y-auto"
+          >
             {doc && doc.narrative.length ? (
-              <section className="order-2 rounded-xl border border-ink-800 bg-ink-900/40 p-4 lg:order-none">
-                <h2 className="mb-2.5 flex items-center gap-2 text-[12px] font-600 uppercase tracking-[0.08em] text-ink-300">
-                  <span className="h-1.5 w-1.5 rounded-full bg-honey-400" />
+              <section className="recap-card order-2 shrink-0 overflow-hidden rounded-xl border p-4 lg:order-none">
+                <h2 className="mb-3 flex items-center gap-2 text-[12px] font-600 uppercase tracking-[0.08em] text-ink-300">
+                  <span className="h-3.5 w-1.5 rounded-full bg-honey-400/80" />
                   Ringkasan
+                  <span className="ml-auto font-mono text-[10.5px] font-400 normal-case tracking-normal text-ink-400">
+                    {doc.narrative.length} poin
+                  </span>
                 </h2>
-                <ul className="space-y-2.5">
+                <ul className="space-y-3.5">
                   {doc.narrative.map((n, idx) => (
                     <li key={idx} className="flex gap-2.5">
                       <span
@@ -809,37 +1015,44 @@ export default function RecapApp() {
               </section>
             ) : null}
 
-            {doc && doc.highlights.length ? (
-              <section className="order-4 rounded-xl border border-ink-800 bg-ink-900/40 p-4 lg:order-none">
+            {doc && topSources.length > 1 ? (
+              <section className="recap-card order-3 shrink-0 overflow-hidden rounded-xl border p-4 lg:order-none">
                 <h2 className="mb-3 flex items-center gap-2 text-[12px] font-600 uppercase tracking-[0.08em] text-ink-300">
-                  <span className="h-1.5 w-1.5 rounded-full bg-honey-400" />
+                  <span className="h-3.5 w-1.5 rounded-full bg-honey-400/80" />
+                  Sumber paling aktif
+                  <span className="ml-auto font-mono text-[10.5px] font-400 normal-case tracking-normal text-ink-400">
+                    {doc.sources.length} total
+                  </span>
+                </h2>
+                <SourceBars rows={topSources.slice(0, 7)} />
+                {topSources.length > 7 ? (
+                  <p className="mt-3 border-t border-ink-800/70 pt-2.5 font-mono text-[10.5px] text-ink-400">
+                    plus {topSources.length - 7} sumber lain
+                  </p>
+                ) : null}
+              </section>
+            ) : null}
+
+            {doc && doc.highlights.length ? (
+              <section className="recap-card order-4 shrink-0 overflow-hidden rounded-xl border p-4 lg:order-none lg:mt-auto">
+                <h2 className="mb-2 flex items-center gap-2 text-[12px] font-600 uppercase tracking-[0.08em] text-ink-300">
+                  <span className="h-3.5 w-1.5 rounded-full bg-honey-400/80" />
                   Sorotan hari ini
                 </h2>
                 <HighlightList items={doc.highlights} />
               </section>
             ) : null}
+
+            {railMore ? (
+              <p className="pointer-events-none sticky bottom-0 hidden bg-gradient-to-t from-ink-950 via-ink-950 to-transparent pb-2 pt-9 text-center font-mono text-[11px] text-ink-300 lg:block">
+                <ChevronDown className="mx-auto mb-1 h-3.5 w-3.5 text-ink-400" />
+                geser untuk lanjut
+              </p>
+            ) : null}
           </aside>
 
           {/* ----------------------------------------------------------- tengah */}
           <div ref={contentRef} className="order-3 lg:order-none lg:col-start-2 lg:row-start-1">
-            <div className="mb-4 flex flex-wrap items-baseline gap-x-8 gap-y-3 border-y border-ink-800 py-3">
-              {[
-                ['Kejadian', total, 'Jumlah baris di halaman ini, sudah digabung per cerita.'],
-                ['Sumber', doc?.sources.length ?? 0, 'Penerbit dan API yang ikut menyumbang hari ini.'],
-                ['Kelompok', doc?.groups.length ?? 0, 'Bagian tematik di bawah.'],
-                [
-                  'Terbit lebih awal',
-                  lateCount,
-                  'Kejadian dari sumber yang mengumumkan dengan jeda, misalnya batch arXiv atau blog mingguan.',
-                ],
-              ].map(([label, value, hint]) => (
-                <div key={String(label)} className="flex items-baseline gap-2" title={String(hint)}>
-                  <b className="font-display text-[20px] font-700 tracking-tight text-ink-50">{value}</b>
-                  <span className="text-[11.5px] text-ink-400">{label}</span>
-                </div>
-              ))}
-            </div>
-
             {loading ? (
               <p className="py-10 text-center text-[13px] text-ink-400">Memuat rekap...</p>
             ) : null}
@@ -859,7 +1072,7 @@ export default function RecapApp() {
                     {timeMode.length}
                   </span>
                 </h2>
-                {timeMode.map((it) => (
+                {timeMode.map((it, n) => (
                   <ItemRow
                     key={it.id}
                     item={it}
@@ -869,6 +1082,7 @@ export default function RecapApp() {
                     read={readSet.has(it.id)}
                     onOpen={markRead}
                     freshSince={freshSince}
+                    order={Math.min(n, 20)}
                   />
                 ))}
               </section>
@@ -878,17 +1092,29 @@ export default function RecapApp() {
                   const isClosed = !!closed[g.id]
                   const sisa = g.items.filter((it) => !readSet.has(it.id)).length
                   return (
-                    <section key={g.id} data-group-section={g.id} className="scroll-mt-[70px]">
-                      <h2 className="mb-2">
+                    <section key={g.id} data-group-section={g.id} className="scroll-mt-[92px]">
+                      {/*
+                        Pita kelompok menempel di bawah header saat digulir, jadi posisi
+                        baca selalu kelihatan walau daftarnya panjang. Yang sticky adalah
+                        h2-nya, bukan tombol di dalamnya: elemen sticky hanya bisa
+                        bergerak di dalam kotak induknya, dan induk tombol ini cuma
+                        setinggi tombolnya sendiri.
+                      */}
+                      <h2
+                        style={{ '--accent': groupVar(g.id) } as CSSProperties}
+                        className="recap-band sticky top-[46px] z-20 -mx-3 mb-2.5 rounded-lg bg-ink-950/85 px-3 py-2.5 backdrop-blur-md"
+                      >
                         <button
                           type="button"
                           onClick={() => setClosed((c) => ({ ...c, [g.id]: !c[g.id] }))}
                           aria-expanded={!isClosed}
-                          className="flex w-full flex-wrap items-center gap-2 rounded-lg py-1 text-left text-[12px] font-600 uppercase tracking-[0.08em] text-ink-300 transition-colors hover:text-ink-100"
+                          className="flex w-full flex-wrap items-center gap-2 text-left text-[12px] font-600 uppercase tracking-[0.08em] text-ink-300 transition-colors hover:text-ink-100"
                         >
                           <span
-                            className="h-2 w-2 shrink-0 rounded-full"
-                            style={{ backgroundColor: groupVar(g.id) }}
+                            className="h-3.5 w-1.5 shrink-0 rounded-full"
+                            style={{
+                              backgroundImage: `linear-gradient(to bottom, ${groupVar(g.id)}, color-mix(in srgb, ${groupVar(g.id)} 35%, transparent))`,
+                            }}
                             aria-hidden="true"
                           />
                           {g.label}
@@ -912,7 +1138,7 @@ export default function RecapApp() {
                       </h2>
                       {!isClosed ? (
                         <div className="flex flex-col gap-2">
-                          {g.items.map((it) => (
+                          {g.items.map((it, n) => (
                             <ItemRow
                               key={it.id}
                               item={it}
@@ -921,6 +1147,7 @@ export default function RecapApp() {
                               read={readSet.has(it.id)}
                               onOpen={markRead}
                               freshSince={freshSince}
+                              order={Math.min(n, 20)}
                             />
                           ))}
                         </div>
@@ -932,11 +1159,29 @@ export default function RecapApp() {
             )}
 
             {doc ? (
-              <p className="mt-6 border-t border-ink-800 pt-3 text-[11px] leading-relaxed text-ink-400">
-                Sumber: berita utama lewat RSS, Hacker News, arXiv, Hugging Face, GitHub. Judul yang sama
-                dari beberapa penerbit digabung jadi satu baris. Halaman ini statis, tanpa cookie dan
-                tanpa pelacakan.
-              </p>
+              <section className="recap-card mt-6 overflow-hidden rounded-xl border p-4">
+                <h2 className="mb-2.5 flex flex-wrap items-center gap-2 text-[12px] font-600 uppercase tracking-[0.08em] text-ink-300">
+                  <span className="h-3.5 w-1.5 rounded-full bg-honey-400/80" />
+                  Dari mana datanya
+                  <span className="font-mono text-[10.5px] font-400 normal-case tracking-normal text-ink-400">
+                    {doc.sources.length} sumber
+                  </span>
+                </h2>
+                <ul className="flex flex-wrap gap-1.5">
+                  {doc.sources.map((s) => (
+                    <li
+                      key={s}
+                      className="rounded-full border border-ink-800 bg-ink-800/40 px-2.5 py-1 text-[11.5px] text-ink-300"
+                    >
+                      {s}
+                    </li>
+                  ))}
+                </ul>
+                <p className="mt-3 text-[11.5px] leading-relaxed text-ink-400">
+                  Dikumpulkan otomatis dari RSS dan API publik. Judul yang sama dari beberapa penerbit
+                  digabung jadi satu baris. Halaman ini statis, tanpa cookie dan tanpa pelacakan.
+                </p>
+              </section>
             ) : null}
           </div>
         </div>
