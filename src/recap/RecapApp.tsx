@@ -38,14 +38,14 @@ const FILTERS_KEY = '/'
 function RecapHeader() {
   return (
     <header className="sticky top-0 z-30 border-b border-ink-800 bg-ink-950/95 backdrop-blur-sm">
-      <div className="mx-auto flex max-w-[1560px] items-center justify-between gap-3 px-4 py-2.5 sm:px-5">
+      <div className="mx-auto flex max-w-[1460px] items-center justify-between gap-3 px-4 py-2.5 sm:px-5">
         <a href="/" className="flex items-center gap-2.5" aria-label="paimonchan.io">
           <BrandMark size={26} />
           <div className="leading-none">
             <div className="font-display text-[14px] font-700 text-ink-50">
               paimonchan<span className="text-honey-400">.io</span>
             </div>
-            <div className="mt-0.5 text-[10px] text-ink-500">a hub of io projects</div>
+            <div className="mt-0.5 text-[10px] text-ink-400">a hub of io projects</div>
           </div>
         </a>
         <div className="flex items-center gap-2">
@@ -83,7 +83,7 @@ function NavBlock({
   return (
     <section className="border-b border-ink-800/80 px-3 py-3">
       <div className="mb-2 flex items-center justify-between gap-2">
-        <h2 className="font-mono text-[10px] uppercase tracking-[0.14em] text-ink-500">{title}</h2>
+        <h2 className="font-mono text-[11px] uppercase tracking-[0.13em] text-ink-400">{title}</h2>
         {actions}
       </div>
       {children}
@@ -98,7 +98,17 @@ function NavBlock({
  */
 const AGGREGATORS = new Set(['Hacker News', 'arXiv', 'HF Daily Papers', 'HF Trending', 'GitHub'])
 
-function ItemRow({ item, date, showGroup }: { item: RecapItem; date: string; showGroup?: boolean }) {
+function ItemRow({
+  item,
+  date,
+  showGroup,
+  dense,
+}: {
+  item: RecapItem
+  date: string
+  showGroup?: boolean
+  dense?: boolean
+}) {
   const color = groupVar(item.group)
   const time = clockTime(item.time)
   const late = dayOf(item.time) && dayOf(item.time) !== date
@@ -112,15 +122,17 @@ function ItemRow({ item, date, showGroup }: { item: RecapItem; date: string; sho
     <article
       data-group={item.group}
       data-source={item.sources[0]}
-      className="rounded-xl border border-ink-800/80 bg-ink-900/40 px-3.5 py-3 transition-colors hover:border-ink-700 hover:bg-ink-900/70 sm:px-4"
+      className={`rounded-xl border border-ink-800/80 bg-ink-900/40 px-3.5 transition-colors hover:border-ink-700 hover:bg-ink-900/70 sm:px-4 ${
+        dense ? 'py-2' : 'py-3'
+      }`}
       style={{ borderLeft: `2px solid color-mix(in srgb, ${color} 55%, transparent)` }}
     >
       <div className="flex gap-3">
-        <div className="hidden w-11 shrink-0 pt-0.5 text-right font-mono text-[11px] text-ink-500 sm:block">
-          {time || 'hari ini'}
+        <div className="hidden w-11 shrink-0 pt-0.5 text-right font-mono text-[11.5px] text-ink-400 sm:block">
+          {time}
         </div>
         <div className="min-w-0 flex-1">
-          <h3 className="text-[14.5px] font-600 leading-snug text-ink-50 sm:text-[15px]">
+          <h3 className="text-pretty text-[14.5px] font-600 leading-snug text-ink-50 sm:text-[15.5px]">
             <a
               href={item.url}
               target="_blank"
@@ -131,11 +143,11 @@ function ItemRow({ item, date, showGroup }: { item: RecapItem; date: string; sho
               <ExternalLink className="h-3 w-3 shrink-0 translate-y-px text-ink-600 group-hover:text-honey-300" />
             </a>
           </h3>
-          {item.summary ? (
-            <p className="clamp-2 mt-1 text-[13px] leading-relaxed text-ink-400">{item.summary}</p>
+          {item.summary && !dense ? (
+            <p className="clamp-2 mt-1 text-pretty text-[13.5px] leading-[1.72] text-ink-300">{item.summary}</p>
           ) : null}
           <div className="mt-2 flex flex-wrap items-center gap-1.5 text-[11px]">
-            <span className="font-mono text-ink-500 sm:hidden">{time || 'hari ini'}</span>
+            {time ? <span className="font-mono text-ink-400 sm:hidden">{time}</span> : null}
             {showGroup ? (
               <span
                 className="rounded-full border px-2 py-0.5 font-500"
@@ -161,19 +173,19 @@ function ItemRow({ item, date, showGroup }: { item: RecapItem; date: string; sho
               </span>
             ) : null}
             {late ? (
-              <span className="rounded-full border border-dashed border-ink-600 px-2 py-0.5 text-ink-500">
+              <span className="rounded-full border border-dashed border-ink-600 px-2 py-0.5 text-ink-400">
                 terbit {shortDate(dayOf(item.time))}
               </span>
             ) : null}
-            {item.tags
+            {(dense ? [] : item.tags)
               .filter(Boolean)
               .slice(0, 2)
               .map((t) => (
-                <span key={t} className="rounded-full border border-ink-800 px-2 py-0.5 text-ink-500">
+                <span key={t} className="rounded-full border border-ink-800 px-2 py-0.5 text-ink-400">
                   {t}
                 </span>
               ))}
-            {showDomain ? <span className="text-ink-600">{item.domain}</span> : null}
+            {showDomain ? <span className="text-ink-400">{item.domain}</span> : null}
           </div>
         </div>
       </div>
@@ -204,7 +216,7 @@ function HighlightList({ items }: { items: RecapHighlight[] }) {
             >
               {h.title}
             </a>
-            <span className="font-mono text-[10.5px] text-ink-500">{h.why}</span>
+            <span className="font-mono text-[10.5px] text-ink-400">{h.why}</span>
           </span>
         </li>
       ))}
@@ -221,6 +233,9 @@ export default function RecapApp() {
   const [filter, setFilter] = useState('all')
   const [query, setQuery] = useState('')
   const [mode, setMode] = useState<'kelompok' | 'waktu'>('kelompok')
+  const [dense, setDense] = useState(
+    () => typeof localStorage !== 'undefined' && localStorage.getItem('paimon.recap.dense') === '1',
+  )
   const [active, setActive] = useState('')
   const searchRef = useRef<HTMLInputElement>(null)
   const contentRef = useRef<HTMLDivElement>(null)
@@ -359,9 +374,9 @@ export default function RecapApp() {
       </a>
       <RecapHeader />
 
-      <main id="main" className="mx-auto w-full max-w-[1560px] flex-1 px-4 py-5 sm:px-5 sm:py-7">
+      <main id="main" className="mx-auto w-full max-w-[1460px] flex-1 px-4 py-5 sm:px-5 sm:py-7">
         <div className="mb-5">
-          <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-ink-500">
+          <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-ink-400">
             Rekap harian, catatan satu hari
           </p>
           <h1 className="mt-2 font-display text-[28px] font-700 leading-tight tracking-tight text-ink-50 sm:text-[38px]">
@@ -380,7 +395,7 @@ export default function RecapApp() {
           </p>
         ) : null}
 
-        <div className="grid gap-4 lg:grid-cols-[236px_minmax(0,1fr)_320px] lg:items-start lg:gap-6">
+        <div className="grid gap-4 lg:grid-cols-[260px_minmax(0,1fr)_380px] lg:items-start lg:gap-6">
           {/* ------------------------------------------------------------- kiri */}
           <aside className="order-1 overflow-hidden rounded-xl border border-ink-800 bg-ink-900/40 lg:sticky lg:top-[62px] lg:order-none lg:col-start-1 lg:row-start-1 lg:max-h-[calc(100vh-78px)] lg:overflow-y-auto">
             <NavBlock title="Tanggal">
@@ -408,7 +423,7 @@ export default function RecapApp() {
                 </button>
               </div>
               {doc ? (
-                <p className="mt-2 font-mono text-[10.5px] text-ink-500">
+                <p className="mt-2 font-mono text-[10.5px] text-ink-400">
                   diperbarui {stamp(doc.generated_at)} WIB
                 </p>
               ) : null}
@@ -416,21 +431,21 @@ export default function RecapApp() {
 
             <NavBlock title="Cari">
               <div className="relative">
-                <Search className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-ink-500" />
+                <Search className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-ink-400" />
                 <input
                   ref={searchRef}
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
                   placeholder="Cari kejadian"
                   aria-label="Cari kejadian"
-                  className="w-full rounded-lg border border-ink-700 bg-ink-900/60 py-2 pl-8 pr-8 text-[13px] text-ink-100 placeholder:text-ink-600"
+                  className="w-full rounded-lg border border-ink-700 bg-ink-900/60 py-2 pl-8 pr-8 text-[13px] text-ink-100 placeholder:text-ink-400"
                 />
                 {query ? (
                   <button
                     type="button"
                     onClick={() => setQuery('')}
                     aria-label="Kosongkan pencarian"
-                    className="absolute right-1.5 top-1/2 flex h-6 w-6 -translate-y-1/2 items-center justify-center rounded-md text-ink-500 hover:text-ink-200"
+                    className="absolute right-1.5 top-1/2 flex h-6 w-6 -translate-y-1/2 items-center justify-center rounded-md text-ink-400 hover:text-ink-200"
                   >
                     <X className="h-3.5 w-3.5" />
                   </button>
@@ -451,8 +466,30 @@ export default function RecapApp() {
                   </button>
                 ))}
               </div>
-              <p className="mt-2 font-mono text-[10.5px] leading-relaxed text-ink-600">
+              <div className="mt-2 flex rounded-lg border border-ink-700 p-0.5">
+                {([
+                  ['lengkap', false],
+                  ['padat', true],
+                ] as const).map(([label, val]) => (
+                  <button
+                    key={label}
+                    type="button"
+                    onClick={() => {
+                      setDense(val)
+                      localStorage.setItem('paimon.recap.dense', val ? '1' : '0')
+                    }}
+                    aria-selected={dense === val}
+                    className={`flex-1 rounded-md px-3 py-2 text-[12px] font-500 capitalize transition-colors sm:py-1.5 ${
+                      dense === val ? 'bg-ink-800 text-ink-50' : 'text-ink-400 hover:text-ink-200'
+                    }`}
+                  >
+                    {label}
+                  </button>
+                ))}
+              </div>
+              <p className="mt-2 font-mono text-[10.5px] leading-relaxed text-ink-400">
                 {shown === total ? `${shown} kejadian` : `${shown} dari ${total} kejadian`}
+                {dense ? ' · ringkasan disembunyikan' : ''}
               </p>
             </NavBlock>
 
@@ -491,7 +528,7 @@ export default function RecapApp() {
                   >
                     <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-honey-400" />
                     <span className="min-w-0 flex-1 truncate">Semua</span>
-                    <span className="font-mono text-[10.5px] text-ink-500">{total}</span>
+                    <span className="font-mono text-[10.5px] text-ink-400">{total}</span>
                   </button>
                 </li>
                 {groupCounts.map((g) => {
@@ -514,7 +551,7 @@ export default function RecapApp() {
                           style={{ backgroundColor: groupVar(g.id) }}
                         />
                         <span className="min-w-0 flex-1 truncate">{g.label}</span>
-                        <span className="font-mono text-[10.5px] text-ink-500">{g.count}</span>
+                        <span className="font-mono text-[10.5px] text-ink-400">{g.count}</span>
                       </button>
                     </li>
                   )
@@ -523,7 +560,7 @@ export default function RecapApp() {
             </NavBlock>
 
             <details className="px-3 py-3">
-              <summary className="cursor-pointer font-mono text-[10px] uppercase tracking-[0.14em] text-ink-500">
+              <summary className="cursor-pointer font-mono text-[11px] uppercase tracking-[0.13em] text-ink-400">
                 Arsip dan sumber
               </summary>
               <div className="mt-3 space-y-3">
@@ -542,7 +579,7 @@ export default function RecapApp() {
                         }`}
                       >
                         <span>{shortDate(e.date)}</span>
-                        <span className="font-mono text-[11px] text-ink-500">{e.total}</span>
+                        <span className="font-mono text-[11px] text-ink-400">{e.total}</span>
                       </a>
                     </li>
                   ))}
@@ -555,7 +592,7 @@ export default function RecapApp() {
               </div>
             </details>
 
-            <p className="border-t border-ink-800/80 px-3 py-3 font-mono text-[10px] leading-relaxed text-ink-600">
+            <p className="border-t border-ink-800/80 px-3 py-3 font-mono text-[10.5px] leading-relaxed text-ink-400">
               Panah kiri dan kanan ganti hari, tombol / fokus ke pencarian.
             </p>
           </aside>
@@ -573,14 +610,20 @@ export default function RecapApp() {
                   <span className="h-1.5 w-1.5 rounded-full bg-honey-400" />
                   Ringkasan
                 </h2>
-                <div className="space-y-2">
+                <ul className="space-y-2.5">
                   {doc.narrative.map((n, idx) => (
-                    <p key={idx} className="text-[13px] leading-relaxed text-ink-300">
-                      {n.title ? <b className="text-ink-100">{n.title} </b> : null}
-                      {n.body}
-                    </p>
+                    <li key={idx} className="flex gap-2.5">
+                      <span
+                        className="mt-[7px] h-1 w-1 shrink-0 rounded-full bg-honey-400/80"
+                        aria-hidden="true"
+                      />
+                      <p className="text-pretty text-[13.5px] leading-[1.72] text-ink-200">
+                        {n.title ? <b className="text-ink-50">{n.title} </b> : null}
+                        {n.body}
+                      </p>
+                    </li>
                   ))}
-                </div>
+                </ul>
               </section>
             ) : null}
 
@@ -610,13 +653,13 @@ export default function RecapApp() {
               ].map(([label, value, hint]) => (
                 <div key={String(label)} className="flex items-baseline gap-2" title={String(hint)}>
                   <b className="font-display text-[20px] font-700 tracking-tight text-ink-50">{value}</b>
-                  <span className="text-[11.5px] text-ink-500">{label}</span>
+                  <span className="text-[11.5px] text-ink-400">{label}</span>
                 </div>
               ))}
             </div>
 
             {loading ? (
-              <p className="py-10 text-center text-[13px] text-ink-500">Memuat rekap...</p>
+              <p className="py-10 text-center text-[13px] text-ink-400">Memuat rekap...</p>
             ) : null}
 
             {!loading && shown === 0 && !error ? (
@@ -635,7 +678,7 @@ export default function RecapApp() {
                   </span>
                 </h2>
                 {timeMode.map((it) => (
-                  <ItemRow key={it.id} item={it} date={doc?.date ?? ''} showGroup />
+                  <ItemRow key={it.id} item={it} date={doc?.date ?? ''} showGroup dense={dense} />
                 ))}
               </section>
             ) : (
@@ -652,13 +695,13 @@ export default function RecapApp() {
                       <span className="rounded-full border border-ink-700 px-2 py-0.5 font-mono text-[10.5px] text-ink-400">
                         {g.items.length}
                       </span>
-                      <span className="hidden text-[11px] font-400 normal-case tracking-normal text-ink-500 sm:inline">
+                      <span className="hidden text-[11px] font-400 normal-case tracking-normal text-ink-400 sm:inline">
                         {g.note}
                       </span>
                     </h2>
                     <div className="flex flex-col gap-2">
                       {g.items.map((it) => (
-                        <ItemRow key={it.id} item={it} date={doc?.date ?? ''} />
+                        <ItemRow key={it.id} item={it} date={doc?.date ?? ''} dense={dense} />
                       ))}
                     </div>
                   </section>
@@ -667,7 +710,7 @@ export default function RecapApp() {
             )}
 
             {doc ? (
-              <p className="mt-6 border-t border-ink-800 pt-3 text-[11px] leading-relaxed text-ink-600">
+              <p className="mt-6 border-t border-ink-800 pt-3 text-[11px] leading-relaxed text-ink-400">
                 Sumber: berita utama lewat RSS, Hacker News, arXiv, Hugging Face, GitHub. Judul yang sama
                 dari beberapa penerbit digabung jadi satu baris. Halaman ini statis, tanpa cookie dan
                 tanpa pelacakan.
@@ -678,7 +721,7 @@ export default function RecapApp() {
       </main>
 
       <footer className="mt-auto border-t border-ink-800 bg-ink-950">
-        <div className="mx-auto flex max-w-[1560px] flex-wrap items-center justify-between gap-2 px-4 py-3 text-[11px] text-ink-500 sm:px-5">
+        <div className="mx-auto flex max-w-[1460px] flex-wrap items-center justify-between gap-2 px-4 py-3 text-[11px] text-ink-400 sm:px-5">
           <span>paimonchan.io</span>
           <a href="/" className="transition-colors hover:text-ink-200">
             Kembali ke gateway
