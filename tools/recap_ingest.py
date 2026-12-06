@@ -95,13 +95,33 @@ FEEDS = [
 # ------------------------------------------------------------------ teks
 DASH_MAP = {
     "\u2014": "-", "\u2013": "-", "\u2012": "-", "\u2015": "-",   # em/en dash
-    "\u2026": "...",                                              # ellipsis
+    "\u2026": " ",                                               # elipsis
     "\u00b7": "-", "\u2022": "-", "\u2027": "-",                  # bullet
     "\u2192": "->", "\u2190": "<-", "\u21d2": "=>",               # panah
     "\u2018": "'", "\u2019": "'", "\u201c": '"', "\u201d": '"',   # kutip melengkung
     "\u00a0": " ", "\u200b": "", "\u2032": "'", "\u2033": '"',
     "\u00ab": '"', "\u00bb": '"', "\u2039": "'", "\u203a": "'",
 }
+
+
+TRAILING = " \t,;:-(" + chr(34) + chr(39) + "\u201c\u201d\u2018\u2019"
+
+
+def trim(text: str, limit: int) -> str:
+    """Potong teks tanpa penanda elipsis. Utamakan akhir kalimat, kalau tidak ada
+    potong di batas kata lalu rapikan sisa tanda baca yang menggantung."""
+    if len(text) <= limit:
+        return text
+    cut = text[:limit]
+    stop = max(cut.rfind(". "), cut.rfind("! "), cut.rfind("? "))
+    if stop >= limit * 0.5:
+        return cut[:stop + 1]
+    cut = cut.rsplit(" ", 1)[0].rstrip(TRAILING)
+    # Buang potongan yang masih menggantung di dalam tanda buka, mis. "(Source".
+    tail = re.search(r"\s\([^()]*$", cut)
+    if tail:
+        cut = cut[:tail.start()].rstrip(TRAILING)
+    return cut
 
 
 def tidy(text: str, limit: int = 0) -> str:
@@ -113,10 +133,14 @@ def tidy(text: str, limit: int = 0) -> str:
     for bad, good in DASH_MAP.items():
         s = s.replace(bad, good)
     s = unicodedata.normalize("NFKC", s)
+    # Sisa titik beruntun dari sumber (mis. "(Source...") jangan lolos ke halaman.
+    s = re.sub(r"\.{2,}", " ", s)
     s = re.sub(r"\s+", " ", s).strip()
+    # Sisa tanda buka yang tidak pernah ditutup (potongan feed) dibuang.
+    s = re.sub(r"\s[([{][^)\]}]*$", "", s).strip()
     if limit and len(s) > limit:
-        s = s[:limit].rsplit(" ", 1)[0].rstrip(" ,;:") + "..."
-    return s
+        s = trim(s, limit)
+    return s.strip(" \t")
 
 
 def iso(dt: datetime) -> str:
