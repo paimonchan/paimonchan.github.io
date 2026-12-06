@@ -12,7 +12,17 @@
  * markup.
  */
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { ArrowLeft, ArrowRight, CalendarDays, ExternalLink, Search, X } from 'lucide-react'
+import {
+  ArrowLeft,
+  ArrowRight,
+  ArrowUp,
+  CalendarDays,
+  Check,
+  ChevronDown,
+  ExternalLink,
+  Search,
+  X,
+} from 'lucide-react'
 
 import ThemeToggle from '../components/ThemeToggle'
 import BrandMark from '../components/BrandMark'
@@ -34,10 +44,45 @@ import {
 } from './recap-data'
 
 const FILTERS_KEY = '/'
+const READ_KEY = 'paimon.recap.read'
+const VISIT_KEY = 'paimon.recap.lastVisit'
+const FRESH_CAP_HOURS = 12
 
-function RecapHeader() {
+/**
+ * "Baru" diukur dari kunjungan sebelumnya, bukan dari jam dinding: yang
+ * ditandai adalah kejadian yang terbit setelah halaman ini terakhir dibuka.
+ * Kalau sudah lama tidak dibuka, batasnya dipatok 12 jam supaya tidak semua
+ * baris ikut ditandai.
+ */
+function freshFloor(lastVisit: number) {
+  return Math.max(lastVisit, Date.now() - FRESH_CAP_HOURS * 3600 * 1000)
+}
+
+function isFresh(iso: string | null, since: number) {
+  if (!iso) return false
+  const t = new Date(iso).getTime()
+  return !Number.isNaN(t) && t > since
+}
+
+type ReadMap = Record<string, string[]>
+
+function loadRead(): ReadMap {
+  try {
+    return JSON.parse(localStorage.getItem(READ_KEY) || '{}') as ReadMap
+  } catch {
+    return {}
+  }
+}
+
+function RecapHeader({ progress }: { progress: number }) {
   return (
     <header className="sticky top-0 z-30 border-b border-ink-800 bg-ink-950/95 backdrop-blur-sm">
+      {/* Progres bacaan: seberapa jauh isi hari ini sudah dilewati. */}
+      <div
+        className="absolute bottom-0 left-0 h-0.5 bg-honey-400 transition-[width] duration-300"
+        style={{ width: `${Math.round(progress * 100)}%` }}
+        aria-hidden="true"
+      />
       <div className="mx-auto flex max-w-[1460px] items-center justify-between gap-3 px-4 py-2.5 sm:px-5">
         <a href="/" className="flex items-center gap-2.5" aria-label="paimonchan.io">
           <BrandMark size={26} />
@@ -103,15 +148,22 @@ function ItemRow({
   date,
   showGroup,
   dense,
+  read,
+  onOpen,
+  freshSince,
 }: {
   item: RecapItem
   date: string
   showGroup?: boolean
   dense?: boolean
+  read?: boolean
+  onOpen?: (id: string) => void
+  freshSince?: number
 }) {
   const color = groupVar(item.group)
   const time = clockTime(item.time)
   const late = dayOf(item.time) && dayOf(item.time) !== date
+  const fresh = isFresh(item.time, freshSince ?? 0)
   const others = item.extra?.lainnya ?? []
   const extraSources = item.sources.length + others.length - 1
   const sourceTitle = [...item.sources.slice(1), ...others.map((o) => o.source)].join(', ')
@@ -122,32 +174,62 @@ function ItemRow({
     <article
       data-group={item.group}
       data-source={item.sources[0]}
-      className={`rounded-xl border border-ink-800/80 bg-ink-900/40 px-3.5 transition-colors hover:border-ink-700 hover:bg-ink-900/70 sm:px-4 ${
-        dense ? 'py-2' : 'py-3'
-      }`}
-      style={{ borderLeft: `2px solid color-mix(in srgb, ${color} 55%, transparent)` }}
+      data-read={read ? '1' : '0'}
+      className={`group/card overflow-hidden rounded-xl border bg-ink-900/40 transition-colors sm:px-4 ${
+        read
+          ? 'border-ink-800/60 hover:border-ink-700/70'
+          : 'border-ink-800/80 hover:border-ink-700'
+      } hover:bg-ink-900/70 ${dense ? 'py-2' : 'py-3'} px-3.5`}
+      style={{ borderLeft: `2px solid color-mix(in srgb, ${color} ${read ? 30 : 55}%, transparent)` }}
     >
-      <div className="flex gap-3">
-        <div className="hidden w-11 shrink-0 pt-0.5 text-right font-mono text-[11.5px] text-ink-400 sm:block">
-          {time}
+      {/*
+        Seluruh kartu satu tautan supaya jalur kliknya lebar, bukan cuma judul.
+        Chip di dalamnya span, bukan tautan, jadi tidak ada tautan bersarang.
+      */}
+      <a
+        href={item.url}
+        target="_blank"
+        rel="noopener noreferrer"
+        onClick={() => onOpen?.(item.id)}
+        className="flex gap-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-honey-500"
+      >
+        <div className="hidden w-11 shrink-0 pt-0.5 text-right sm:block">
+          <span className={`font-mono text-[11.5px] ${read ? 'text-ink-500' : 'text-ink-400'}`}>
+            {time}
+          </span>
+          {fresh ? (
+            <span className="mt-1 block" title="Terbit beberapa jam terakhir">
+              <span className="ml-auto block h-1.5 w-1.5 rounded-full bg-honey-400" />
+            </span>
+          ) : null}
         </div>
         <div className="min-w-0 flex-1">
-          <h3 className="text-pretty text-[14.5px] font-600 leading-snug text-ink-50 sm:text-[15.5px]">
-            <a
-              href={item.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group inline-flex items-baseline gap-1 hover:text-honey-200"
-            >
+          <h3
+            className={`text-pretty text-[14.5px] font-600 leading-snug sm:text-[15.5px] ${
+              read ? 'text-ink-200 group-hover/card:text-honey-200' : 'text-ink-50 group-hover/card:text-honey-200'
+            }`}
+          >
+            <span className="inline-flex items-baseline gap-1">
               <span>{item.title}</span>
-              <ExternalLink className="h-3 w-3 shrink-0 translate-y-px text-ink-600 group-hover:text-honey-300" />
-            </a>
+              <ExternalLink className="h-3 w-3 shrink-0 translate-y-px text-ink-500 transition-colors group-hover/card:text-honey-300" />
+            </span>
           </h3>
           {item.summary && !dense ? (
             <p className="clamp-2 mt-1 text-pretty text-[13.5px] leading-[1.72] text-ink-300">{item.summary}</p>
           ) : null}
           <div className="mt-2 flex flex-wrap items-center gap-1.5 text-[11px]">
             {time ? <span className="font-mono text-ink-400 sm:hidden">{time}</span> : null}
+            {fresh ? (
+              <span className="rounded-full border border-honey-600/50 bg-honey-500/10 px-2 py-0.5 font-500 text-honey-200 sm:hidden">
+                baru
+              </span>
+            ) : null}
+            {read ? (
+              <span className="inline-flex items-center gap-1 rounded-full border border-ink-800 px-2 py-0.5 text-ink-500">
+                <Check className="h-3 w-3" />
+                dibaca
+              </span>
+            ) : null}
             {showGroup ? (
               <span
                 className="rounded-full border px-2 py-0.5 font-500"
@@ -188,7 +270,7 @@ function ItemRow({
             {showDomain ? <span className="text-ink-400">{item.domain}</span> : null}
           </div>
         </div>
-      </div>
+      </a>
     </article>
   )
 }
@@ -237,8 +319,38 @@ export default function RecapApp() {
     () => typeof localStorage !== 'undefined' && localStorage.getItem('paimon.recap.dense') === '1',
   )
   const [active, setActive] = useState('')
+  const [read, setRead] = useState<ReadMap>(() => loadRead())
+  const [lastVisit] = useState(() => {
+    let prev = 0
+    try {
+      prev = Number(localStorage.getItem(VISIT_KEY) || 0)
+      localStorage.setItem(VISIT_KEY, String(Date.now()))
+    } catch {
+      /* abaikan */
+    }
+    return prev
+  })
+  const [unreadOnly, setUnreadOnly] = useState(false)
+  const [closed, setClosed] = useState<Record<string, boolean>>({})
+  const [showTop, setShowTop] = useState(false)
   const searchRef = useRef<HTMLInputElement>(null)
   const contentRef = useRef<HTMLDivElement>(null)
+
+  const readSet = useMemo(() => new Set(read[date] ?? []), [read, date])
+
+  const markRead = useCallback((id: string) => {
+    setRead((prev) => {
+      const list = prev[date] ?? []
+      if (list.includes(id)) return prev
+      const next = { ...prev, [date]: [...list, id] }
+      try {
+        localStorage.setItem(READ_KEY, JSON.stringify(next))
+      } catch {
+        /* kuota penuh atau mode privat: abaikan, halaman tetap jalan */
+      }
+      return next
+    })
+  }, [date])
 
   // Index first, then the day it points at (`?d=` wins when it exists).
   useEffect(() => {
@@ -310,6 +422,12 @@ export default function RecapApp() {
     return () => window.removeEventListener('keydown', onKey)
   }, [step])
 
+  useEffect(() => {
+    const onScroll = () => setShowTop(window.scrollY > 900)
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [])
+
   const visible = useMemo(() => {
     if (!doc) return []
     const q = query.trim().toLowerCase()
@@ -318,12 +436,13 @@ export default function RecapApp() {
         ...g,
         items: g.items.filter((it) => {
           if (filter !== 'all' && it.group !== filter) return false
+          if (unreadOnly && readSet.has(it.id)) return false
           if (!q) return true
           return (it.title + ' ' + it.summary + ' ' + it.sources.join(' ')).toLowerCase().includes(q)
         }),
       }))
       .filter((g) => g.items.length)
-  }, [doc, filter, query])
+  }, [doc, filter, query, unreadOnly, readSet])
 
   // Panel kiri menyorot kelompok yang sedang lewat di layar.
   useEffect(() => {
@@ -345,6 +464,18 @@ export default function RecapApp() {
 
   const shown = visible.reduce((n, g) => n + g.items.length, 0)
   const total = doc?.total ?? 0
+  // Tanpa riwayat kunjungan, tidak ada yang bisa dibandingkan: jangan tandai apa pun.
+  const freshSince = useMemo(
+    () => (lastVisit ? freshFloor(lastVisit) : Number.POSITIVE_INFINITY),
+    [lastVisit],
+  )
+  const freshCount = useMemo(
+    () =>
+      doc ? doc.groups.reduce((n, g) => n + g.items.filter((it) => isFresh(it.time, freshSince)).length, 0) : 0,
+    [doc, freshSince],
+  )
+  const readCount = readSet.size
+  const readProgress = total ? Math.min(1, readCount / total) : 0
   const i = index ? index.dates.indexOf(date) : -1
   const hasOlder = !!index && i >= 0 && i < index.dates.length - 1
   const hasNewer = i > 0
@@ -372,7 +503,7 @@ export default function RecapApp() {
       <a className="skip-link" href="#main">
         Lompat ke isi
       </a>
-      <RecapHeader />
+      <RecapHeader progress={readProgress} />
 
       <main id="main" className="mx-auto w-full max-w-[1460px] flex-1 px-4 py-5 sm:px-5 sm:py-7">
         <div className="mb-5">
@@ -491,6 +622,57 @@ export default function RecapApp() {
                 {shown === total ? `${shown} kejadian` : `${shown} dari ${total} kejadian`}
                 {dense ? ' · ringkasan disembunyikan' : ''}
               </p>
+            </NavBlock>
+
+            <NavBlock
+              title="Bacaan"
+              actions={
+                readCount ? (
+                  <button
+                    type="button"
+                    onClick={() => setRead((prev) => {
+                      const next = { ...prev }
+                      delete next[date]
+                      try {
+                        localStorage.setItem(READ_KEY, JSON.stringify(next))
+                      } catch {
+                        /* abaikan */
+                      }
+                      return next
+                    })}
+                    className="text-[10.5px] font-500 text-honey-300 hover:text-honey-200"
+                  >
+                    Reset
+                  </button>
+                ) : null
+              }
+            >
+              <div className="h-1.5 w-full overflow-hidden rounded-full bg-ink-800">
+                <div
+                  className="h-full rounded-full bg-honey-400 transition-[width] duration-300"
+                  style={{ width: `${Math.round(readProgress * 100)}%` }}
+                />
+              </div>
+              <p className="mt-2 font-mono text-[10.5px] text-ink-400">
+                {readCount} dari {total} sudah dibaca
+              </p>
+              {freshCount ? (
+                <p className="mt-1 text-[11px] font-500 text-honey-200">
+                  {freshCount} kejadian baru sejak kunjungan terakhir
+                </p>
+              ) : null}
+              <button
+                type="button"
+                onClick={() => setUnreadOnly((v) => !v)}
+                aria-pressed={unreadOnly}
+                className={`mt-2 w-full rounded-lg border px-2 py-2 text-[12px] font-500 transition-colors sm:py-1.5 ${
+                  unreadOnly
+                    ? 'border-honey-600/50 bg-honey-500/10 text-honey-200'
+                    : 'border-ink-700 text-ink-300 hover:border-ink-500 hover:text-ink-100'
+                }`}
+              >
+                {unreadOnly ? 'Menampilkan yang belum dibaca' : 'Sembunyikan yang sudah dibaca'}
+              </button>
             </NavBlock>
 
             <NavBlock
@@ -678,34 +860,74 @@ export default function RecapApp() {
                   </span>
                 </h2>
                 {timeMode.map((it) => (
-                  <ItemRow key={it.id} item={it} date={doc?.date ?? ''} showGroup dense={dense} />
+                  <ItemRow
+                    key={it.id}
+                    item={it}
+                    date={doc?.date ?? ''}
+                    showGroup
+                    dense={dense}
+                    read={readSet.has(it.id)}
+                    onOpen={markRead}
+                    freshSince={freshSince}
+                  />
                 ))}
               </section>
             ) : (
               <div className="flex flex-col gap-6">
-                {visible.map((g) => (
-                  <section key={g.id} data-group-section={g.id} className="scroll-mt-[70px]">
-                    <h2 className="mb-2 flex flex-wrap items-center gap-2 text-[12px] font-600 uppercase tracking-[0.08em] text-ink-300">
-                      <span
-                        className="h-2 w-2 rounded-full"
-                        style={{ backgroundColor: groupVar(g.id) }}
-                        aria-hidden="true"
-                      />
-                      {g.label}
-                      <span className="rounded-full border border-ink-700 px-2 py-0.5 font-mono text-[10.5px] text-ink-400">
-                        {g.items.length}
-                      </span>
-                      <span className="hidden text-[11px] font-400 normal-case tracking-normal text-ink-400 sm:inline">
-                        {g.note}
-                      </span>
-                    </h2>
-                    <div className="flex flex-col gap-2">
-                      {g.items.map((it) => (
-                        <ItemRow key={it.id} item={it} date={doc?.date ?? ''} dense={dense} />
-                      ))}
-                    </div>
-                  </section>
-                ))}
+                {visible.map((g) => {
+                  const isClosed = !!closed[g.id]
+                  const sisa = g.items.filter((it) => !readSet.has(it.id)).length
+                  return (
+                    <section key={g.id} data-group-section={g.id} className="scroll-mt-[70px]">
+                      <h2 className="mb-2">
+                        <button
+                          type="button"
+                          onClick={() => setClosed((c) => ({ ...c, [g.id]: !c[g.id] }))}
+                          aria-expanded={!isClosed}
+                          className="flex w-full flex-wrap items-center gap-2 rounded-lg py-1 text-left text-[12px] font-600 uppercase tracking-[0.08em] text-ink-300 transition-colors hover:text-ink-100"
+                        >
+                          <span
+                            className="h-2 w-2 shrink-0 rounded-full"
+                            style={{ backgroundColor: groupVar(g.id) }}
+                            aria-hidden="true"
+                          />
+                          {g.label}
+                          <span className="rounded-full border border-ink-700 px-2 py-0.5 font-mono text-[10.5px] text-ink-400">
+                            {g.items.length}
+                          </span>
+                          {sisa > 0 && sisa < g.items.length ? (
+                            <span className="font-mono text-[10.5px] normal-case tracking-normal text-honey-300">
+                              {sisa} belum dibaca
+                            </span>
+                          ) : null}
+                          <span className="hidden text-[11px] font-400 normal-case tracking-normal text-ink-400 sm:inline">
+                            {g.note}
+                          </span>
+                          <ChevronDown
+                            className={`ml-auto h-3.5 w-3.5 shrink-0 transition-transform ${
+                              isClosed ? '-rotate-90' : ''
+                            }`}
+                          />
+                        </button>
+                      </h2>
+                      {!isClosed ? (
+                        <div className="flex flex-col gap-2">
+                          {g.items.map((it) => (
+                            <ItemRow
+                              key={it.id}
+                              item={it}
+                              date={doc?.date ?? ''}
+                              dense={dense}
+                              read={readSet.has(it.id)}
+                              onOpen={markRead}
+                              freshSince={freshSince}
+                            />
+                          ))}
+                        </div>
+                      ) : null}
+                    </section>
+                  )
+                })}
               </div>
             )}
 
@@ -719,6 +941,18 @@ export default function RecapApp() {
           </div>
         </div>
       </main>
+
+      {/* Muncul setelah melewati sekitar satu layar, biar tidak menutupi isi di awal. */}
+      <button
+        type="button"
+        onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+        aria-label="Kembali ke atas"
+        className={`fixed bottom-5 right-5 z-30 flex h-10 w-10 items-center justify-center rounded-full border border-ink-700 bg-ink-900/90 text-ink-200 shadow-lg backdrop-blur transition-all hover:border-honey-600 hover:text-honey-200 ${
+          showTop ? 'translate-y-0 opacity-100' : 'pointer-events-none translate-y-3 opacity-0'
+        }`}
+      >
+        <ArrowUp className="h-4 w-4" />
+      </button>
 
       <footer className="mt-auto border-t border-ink-800 bg-ink-950">
         <div className="mx-auto flex max-w-[1460px] flex-wrap items-center justify-between gap-2 px-4 py-3 text-[11px] text-ink-400 sm:px-5">

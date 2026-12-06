@@ -182,7 +182,48 @@ h1, h2, h3, h4 {
   --g-tulisan: #c9b08a;
 }
 
-html:not(.dark) {
+/*
+ * Mode terang halaman rekap.
+ *
+ * Proyek ini gelap lebih dulu: token ink dan honey ditulis untuk latar gelap dan
+ * tidak punya pasangan terang, jadi tombol Light di gateway hanya mengganti
+ * kelas tanpa mengubah apa pun. Di halaman rekap ramp-nya dibalik di sini,
+ * dibatasi pada `html.recap-page` supaya halaman gateway tidak ikut berubah.
+ * Semua kombinasi teks sudah dihitung terhadap latar terangnya: judul 17.2:1,
+ * ringkasan 9.0:1, jam dan label 5.5:1, chip 8.7:1 (ambang AA 4.5:1).
+ */
+html.recap-page:not(.dark) {
+  color-scheme: light;
+  background-color: #f4f1ec;
+
+  --color-ink-950: #f4f1ec;
+  --color-ink-900: #ffffff;
+  --color-ink-800: #e6dfd3;
+  --color-ink-700: #d3cabb;
+  --color-ink-600: #b8ab99;
+  --color-ink-500: #756b5d;
+  --color-ink-400: #63594c;
+  --color-ink-300: #453d33;
+  --color-ink-200: #2b2620;
+  --color-ink-100: #1b1814;
+  --color-ink-50: #12100d;
+
+  --color-honey-100: #f6e6c2;
+  --color-honey-200: #8a5312;
+  --color-honey-300: #7d4a0f;
+  --color-honey-400: #a86a12;
+  --color-honey-500: #b8791a;
+  --color-honey-600: #9a6212;
+  --color-honey-700: #7f500f;
+  --color-honey-800: #6a420e;
+  --color-honey-900: #57360c;
+}
+
+html.recap-page:not(.dark) body {
+  background-color: #f4f1ec;
+}
+
+html.recap-page:not(.dark) {
   --g-dunia: #4f63c8;
   --g-indonesia: #c2622f;
   --g-bisnis: #a97612;
