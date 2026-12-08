@@ -1,0 +1,1571 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T23:31:06+07:00",
+ "total": 76,
+ "sources": [
+  "Al Jazeera",
+  "Antara",
+  "Ars Technica",
+  "Astral Codex Ten",
+  "BBC World",
+  "Bloomberg",
+  "CNBC Markets",
+  "GitHub",
+  "HF Blog",
+  "HF Daily Papers",
+  "Hacker News",
+  "Jim Nielsen",
+  "NASA",
+  "NYT World",
+  "Nature",
+  "Simon Willison",
+  "SpaceNews",
+  "TechCrunch",
+  "The Verge",
+  "arXiv"
+ ],
+ "groups": [
+  {
+   "id": "dunia",
+   "label": "Dunia",
+   "note": "Peristiwa internasional dari kantor berita utama.",
+   "count": 12,
+   "items": [
+    {
+     "id": "feed:862105177883",
+     "group": "dunia",
+     "title": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
+     "summary": "The Alternative for Germany, or AfD, won the premiership of the small state of Saxony-Anhalt, breaking eight decades of centrist party dominance of state and federal politics.",
+     "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+     "sources": [
+      "NYT World",
+      "BBC World"
+     ],
+     "domain": "nytimes.com",
+     "time": "2026-12-08T23:16:40+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 11,
+     "extra": {
+      "lainnya": [
+       {
+        "source": "NYT World",
+        "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
+        "title": "Far-Right Party to Govern Part of Germany for 1st Time Since 1945"
+       },
+       {
+        "source": "NYT World",
+        "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
+        "title": "Far Right Takes Power in a German State for First Time Since 1945: What to Know"
+       },
+       {
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+        "title": "Far right takes power in German state for first time since World War Two"
+       }
+      ]
+     }
+    },
+    {
+     "id": "feed:877409233074",
+     "group": "dunia",
+     "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+     "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+     "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+     "sources": [
+      "BBC World",
+      "CNBC Markets"
+     ],
+     "domain": "bbc.co.uk",
+     "time": "2026-12-08T22:59:24+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 12,
+     "extra": {
+      "lainnya": [
+       {
+        "source": "CNBC Markets",
+        "url": "https://www.cnbc.com/2026/12/08/progressive-ocasio-cortez-launches-bid-to-succeed-schumer-in-us-senate.html",
+        "title": "Progressive Ocasio-Cortez launches bid to succeed Schumer in U.S. Senate"
+       }
+      ]
+     }
+    },
+    {
+     "id": "feed:167492147177",
+     "group": "dunia",
+     "title": "'Drowning in debt': Two British sisters see little hope after university",
+     "summary": "Many recent graduates leave university with high repayments and are struggling to find sustainable work.",
+     "url": "https://www.aljazeera.com/news/2026/12/8/drowning-in-debt-two-british-sisters-see-little-hope-after-university?traffic_source=rss",
+     "sources": [
+      "Al Jazeera"
+     ],
+     "domain": "aljazeera.com",
+     "time": "2026-12-08T23:12:51+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    },
+    {
+     "id": "feed:483205085750",
+     "group": "dunia",
+     "title": "France's Macron announces major nuclear energy expansion",
+     "summary": "The plans to build up to 20 new nuclear reactors are a \"real revolution\" in France's energy system, Macron said.",
+     "url": "https://www.aljazeera.com/news/2026/12/8/frances-macron-announces-major-nuclear-energy-expansion?traffic_source=rss",
+     "sources": [
+      "Al Jazeera"
+     ],
+     "domain": "aljazeera.com",
+     "time": "2026-12-08T23:08:45+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    },
+    {
+     "id": "feed:258910200599",
+     "group": "dunia",
+     "title": "Why Israel's Emerging Government Appears Fragile",
+     "summary": "Gadi Eisenkot announced that he was ready to form Israel's next government, aiming to fulfill his pledge to oust Benjamin Netanyahu.",
+     "url": "https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government-eisenkot-coalition.html",
+     "sources": [
+      "NYT World"
+     ],
+     "domain": "nytimes.com",
+     "time": "2026-12-08T23:04:26+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:767844367833",
+     "group": "dunia",
+     "title": "Why is the US lifting sanctions on some of Iran's 'shadow' fleet?",
+     "summary": "Experts warn that lifting sanctions could benefit oil-exporting countries without significantly reducing energy prices.",
+     "url": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet?traffic_source=rss",
+     "sources": [
+      "Al Jazeera"
+     ],
+     "domain": "aljazeera.com",
+     "time": "2026-12-08T22:51:59+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    },
+    {
+     "id": "feed:721510156531",
+     "group": "dunia",
+     "title": "K-Pop Group NewJeans to Return as a Duo After Feud With Label",
+     "summary": "The five original members of the band tried to quit their label but were ordered back by a court. Only two are returning under the NewJeans name.",
+     "url": "https://www.nytimes.com/2026/12/08/world/asia/kpop-newjeans-comeback-duo-ador.html",
+     "sources": [
+      "NYT World"
+     ],
+     "domain": "nytimes.com",
+     "time": "2026-12-08T22:46:17+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:714767161997",
+     "group": "dunia",
+     "title": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
+     "summary": "Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over military drafting of ultra-Orthodox men. A vote to form a new government could come Thursday.",
+     "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+     "sources": [
+      "NYT World"
+     ],
+     "domain": "nytimes.com",
+     "time": "2026-12-08T22:44:58+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:697719916568",
+     "group": "dunia",
+     "title": "US congressman backtracks on calling Israel's war in Gaza a 'genocide'",
+     "summary": "Democratic lawmaker Jerry Nadler made the remarks in an exit interview as he prepares to leave the US Congress.",
+     "url": "https://www.aljazeera.com/news/2026/12/8/us-congressman-backtracks-on-calling-israels-war-in-gaza-a-genocide?traffic_source=rss",
+     "sources": [
+      "Al Jazeera"
+     ],
+     "domain": "aljazeera.com",
+     "time": "2026-12-08T22:39:31+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    },
+    {
+     "id": "feed:515212357196",
+     "group": "dunia",
+     "title": "37-year-old man dies after stabbing on Bronx subway",
+     "summary": "A 37-year-old man was fatally stabbed at a train station in New York on Friday",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/37-year-old-man-dies-after-stabbing-on-bronx-subway?traffic_source=rss",
+     "sources": [
+      "Al Jazeera"
+     ],
+     "domain": "aljazeera.com",
+     "time": "2026-12-08T22:38:22+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    },
+    {
+     "id": "feed:272997511966",
+     "group": "dunia",
+     "title": "The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.",
+     "summary": "The state could become a magnet for large German-born, socially conservative families and a hostile environment for many immigrants.",
+     "url": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
+     "sources": [
+      "NYT World"
+     ],
+     "domain": "nytimes.com",
+     "time": "2026-12-08T22:32:11+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:493649715062",
+     "group": "dunia",
+     "title": "Could China hold the key to ending the Russia-Ukraine war?",
+     "summary": "Could China hold the key to ending the Russia-Ukraine war?",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/could-china-hold-the-key-to-ending-the-russia-ukraine-war?traffic_source=rss",
+     "sources": [
+      "Al Jazeera"
+     ],
+     "domain": "aljazeera.com",
+     "time": "2026-12-08T22:25:05+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    }
+   ]
+  },
+  {
+   "id": "indonesia",
+   "label": "Indonesia",
+   "note": "Berita dalam negeri.",
+   "count": 10,
+   "items": [
+    {
+     "id": "feed:749187362352",
+     "group": "indonesia",
+     "title": "Kementerian HAM pacu pengesahan 4 regulasi strategis",
+     "summary": "ANTARA - Kementerian Hak Asasi Manusia memacu pengesahan empat regulasi strategis menjelang peringatan Hari HAM Sedunia",
+     "url": "https://www.antaranews.com/video/5908199/kementerian-ham-pacu-pengesahan-4-regulasi-strategis",
+     "sources": [
+      "Antara"
+     ],
+     "domain": "antaranews.com",
+     "time": "2026-12-08T23:28:34+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:155051598714",
+     "group": "indonesia",
+     "title": "EU hormati peran ASEAN atasi krisis Myanmar, dorong dialog inklusif",
+     "summary": "Uni Eropa (EU) menegaskan penghormatan terhadap peran dan sentralitas ASEAN dalam menangani krisis Myanmar, seraya",
+     "url": "https://www.antaranews.com/berita/5908283/eu-hormati-peran-asean-atasi-krisis-myanmar-dorong-dialog-inklusif",
+     "sources": [
+      "Antara"
+     ],
+     "domain": "antaranews.com",
+     "time": "2026-12-08T23:26:40+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:772445185551",
+     "group": "indonesia",
+     "title": "Disperindag Cilegon cek kesesuaian takaran BBM antisipasi SPBU curang",
+     "summary": "ANTARA - Dinas Perindustrian dan Perdagangan (Disperindag) Kota Cilegon, Selasa (8/12), memeriksa kesesuaian takaran",
+     "url": "https://www.antaranews.com/video/5908251/disperindag-cilegon-cek-kesesuaian-takaran-bbm-antisipasi-spbu-curang",
+     "sources": [
+      "Antara"
+     ],
+     "domain": "antaranews.com",
+     "time": "2026-12-08T23:26:11+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:278529645608",
+     "group": "indonesia",
+     "title": "Madura United taklukkan Bali United 2-0",
+     "summary": "Madura United mengalahkan Bali United dengan skor 2-0 pada pertandingan Super League di Stadion Gelora Madura Ratu",
+     "url": "https://www.antaranews.com/berita/5908279/madura-united-taklukkan-bali-united-2-0",
+     "sources": [
+      "Antara"
+     ],
+     "domain": "antaranews.com",
+     "time": "2026-12-08T23:25:49+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:93631746768",
+     "group": "indonesia",
+     "title": "Mentan Amran: Importir sepakat tidak naikkan harga kedelai",
+     "summary": "Menteri Pertanian (Mentan) Andi Amran Sulaiman menegaskan kelompok importir kedelai dalam pertemuan dengan Kementerian",
+     "url": "https://www.antaranews.com/berita/5908275/mentan-amran-importir-sepakat-tidak-naikkan-harga-kedelai",
+     "sources": [
+      "Antara"
+     ],
+     "domain": "antaranews.com",
+     "time": "2026-12-08T23:25:29+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:301853686594",
+     "group": "indonesia",
+     "title": "Fadli: BPK turun tangan dukung perbaikan pascabencana Badui luar",
+     "summary": "Menteri Kebudayaan Fadli Zon mengatakan bahwa pihaknya melalui Balai Pelestarian Kebudayaan (BPK) Banten telah",
+     "url": "https://www.antaranews.com/berita/5908271/fadli-bpk-turun-tangan-dukung-perbaikan-pascabencana-badui-luar",
+     "sources": [
+      "Antara"
+     ],
+     "domain": "antaranews.com",
+     "time": "2026-12-08T23:23:54+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:402590016452",
+     "group": "indonesia",
+     "title": "Pemkot Surabaya apresiasi Pelindo kembangkan Kampung Wisata Batik Okra",
+     "summary": "ANTARA - Pemerintah Kota Surabaya mengapresiasi PT Pelabuhan Indonesia (Pelindo) Terminal Petikemas yang mengucurkan",
+     "url": "https://www.antaranews.com/video/5908231/pemkot-surabaya-apresiasi-pelindo-kembangkan-kampung-wisata-batik-okra",
+     "sources": [
+      "Antara"
+     ],
+     "domain": "antaranews.com",
+     "time": "2026-12-08T23:23:39+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:10890633961",
+     "group": "indonesia",
+     "title": "Kemenkum hasilkan 120 policy brief bidang pertahanan, energi, digital",
+     "summary": "ANTARA - Kementerian Hukum (Kemenkum) melalui Forum Komunikasi Kebijakan (FKK) untuk menghasilkan tiga policy",
+     "url": "https://www.antaranews.com/video/5908191/kemenkum-hasilkan-120-policy-brief-bidang-pertahanan-energi-digital",
+     "sources": [
+      "Antara"
+     ],
+     "domain": "antaranews.com",
+     "time": "2026-12-08T23:22:23+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:239449440851",
+     "group": "indonesia",
+     "title": "KP2MI tekankan kesiapan bekerja, bahasa asing sebelum migrasi ke LN",
+     "summary": "Kementerian Pelindungan Pekerja Migran Indonesia (KP2MI) menekankan pentingnya penguasaan bahasa asing dan kesiapan",
+     "url": "https://www.antaranews.com/berita/5908267/kp2mi-tekankan-kesiapan-bekerja-bahasa-asing-sebelum-migrasi-ke-ln",
+     "sources": [
+      "Antara"
+     ],
+     "domain": "antaranews.com",
+     "time": "2026-12-08T23:21:54+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:869268979653",
+     "group": "indonesia",
+     "title": "Eala tekuk Janice dalam laga eksibisi di hadapan 31.128 penonton",
+     "summary": "Petenis Filipina Alex Eala mengalahkan atlet Indonesia Janice Tjen dengan skor 6-3, 7-6, 3-6 dalam pertandingan",
+     "url": "https://www.antaranews.com/berita/5908263/eala-tekuk-janice-dalam-laga-eksibisi-di-hadapan-31128-penonton",
+     "sources": [
+      "Antara"
+     ],
+     "domain": "antaranews.com",
+     "time": "2026-12-08T23:19:50+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    }
+   ]
+  },
+  {
+   "id": "bisnis",
+   "label": "Bisnis & Pasar",
+   "note": "Pasar, perusahaan, ekonomi.",
+   "count": 7,
+   "items": [
+    {
+     "id": "feed:231148471163",
+     "group": "bisnis",
+     "title": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
+     "summary": "Bessent warned that Iran will face a \"devastating response\" if it chooses to lash out at U.S. forces as its economic pressure rises amid the ongoing war.",
+     "url": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
+     "sources": [
+      "CNBC Markets"
+     ],
+     "domain": "cnbc.com",
+     "time": "2026-12-08T23:26:12+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    },
+    {
+     "id": "feed:186652688771",
+     "group": "bisnis",
+     "title": "Stocks making the biggest moves Tuesday: Uber, Johnson & Johnson, Tesla, Comcast & more",
+     "summary": "Follow along as CNBC covers the biggest stock moves of the day.",
+     "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html",
+     "sources": [
+      "CNBC Markets"
+     ],
+     "domain": "cnbc.com",
+     "time": "2026-12-08T23:21:02+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    },
+    {
+     "id": "feed:542426642416",
+     "group": "bisnis",
+     "title": "AI Agents Nearing Super-Forecaster Accuracy, Says Mauboussin",
+     "summary": "Michael Mauboussin, Head of Consilient Research for Morgan Stanley, gives his market outlook and discusses prediction market behavior, AI agents, and other concepts from his book, \"The Investing Mind: A Guide to the Principles and",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-08/ai-agents-near-superforecaster-accuracy-says-mauboussin-video",
+     "sources": [
+      "Bloomberg"
+     ],
+     "domain": "bloomberg.com",
+     "time": "2026-12-08T23:20:48+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:168444953397",
+     "group": "bisnis",
+     "title": "AT&T Slips on Q4 Subscriber Numbers; Toll Brothers Falls on Home Demand | Stock Movers",
+     "summary": "On this episode of Stock Movers: - Toll Brothers (TOL) is falling in overnight trading after the US homebuilder forecast fewer deliveries in fiscal 2027 than analysts expected, reflecting weaker demand for new homes.",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-08/at-t-slips-on-q4-subscriber-numbers-toll-brothers-falls-video",
+     "sources": [
+      "Bloomberg"
+     ],
+     "domain": "bloomberg.com",
+     "time": "2026-12-08T23:10:45+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:209984701005",
+     "group": "bisnis",
+     "title": "Polygon's UK Units Enter Insolvency After Split From Core Group",
+     "summary": "Polygon AB's UK business has filed for insolvency after being separated from the wider group as it came under growing financial pressure.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/polygon-s-uk-units-enter-insolvency-after-split-from-core-group",
+     "sources": [
+      "Bloomberg"
+     ],
+     "domain": "bloomberg.com",
+     "time": "2026-12-08T23:09:01+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:393609483930",
+     "group": "bisnis",
+     "title": "Dow gives up earlier gains, falls for fourth straight day as Nvidia wavers: Live updates",
+     "summary": "U.S. stocks rose on Tuesday as the major averages tried to recover some of their recent losses.",
+     "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
+     "sources": [
+      "CNBC Markets"
+     ],
+     "domain": "cnbc.com",
+     "time": "2026-12-08T23:08:22+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    },
+    {
+     "id": "feed:675707774716",
+     "group": "bisnis",
+     "title": "JPMorgan Shares Quickly Fall to Session Low Leading Banks Lower",
+     "summary": "Shares of JPMorgan Chase & Co. quickly dropped to a session low in midday trading Tuesday, leading the stocks of US big banks lower.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/jpmorgan-shares-quickly-fall-to-session-low-leading-banks-lower",
+     "sources": [
+      "Bloomberg"
+     ],
+     "domain": "bloomberg.com",
+     "time": "2026-12-08T23:07:35+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Tech",
+   "note": "Produk, industri, dan diskusi teknis.",
+   "count": 14,
+   "items": [
+    {
+     "id": "feed:336674559035",
+     "group": "tech",
+     "title": "Amazon's testing delivery robots that will carry packages to your door",
+     "summary": "Amazon already uses drones to deliver packages to customers' yards, but the company is now field testing a four-legged robot that brings packages from a vehicle parked on the curb to a home's front steps.",
+     "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
+     "sources": [
+      "The Verge",
+      "CNBC Markets"
+     ],
+     "domain": "theverge.com",
+     "time": "2026-12-08T22:47:46+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 10,
+     "extra": {
+      "lainnya": [
+       {
+        "source": "CNBC Markets",
+        "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+        "title": "Amazon testing four-legged delivery robots in Austin"
+       }
+      ]
+     }
+    },
+    {
+     "id": "feed:506513627762",
+     "group": "tech",
+     "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+     "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+     "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+     "sources": [
+      "TechCrunch",
+      "The Verge"
+     ],
+     "domain": "techcrunch.com",
+     "time": "2026-12-08T22:01:22+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {
+      "lainnya": [
+       {
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+        "title": "New York Times sues SpaceX over Grok copyright infringement"
+       }
+      ]
+     }
+    },
+    {
+     "id": "hn:50803268",
+     "group": "tech",
+     "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+     "summary": "In an internal video obtained by TechCrunch, Allstate's leadership discussed security threats but stopped short of confirming a cyberattack.",
+     "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+     "sources": [
+      "Hacker News",
+      "TechCrunch"
+     ],
+     "domain": "techcrunch.com",
+     "time": "2026-12-08T08:43:08+07:00",
+     "metric": {
+      "label": "poin HN",
+      "value": 329
+     },
+     "tags": [],
+     "weight": 11,
+     "extra": {
+      "komentar": 192,
+      "diskusi": "https://news.ycombinator.com/item?id=50803268",
+      "lainnya": [
+       {
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+        "title": "Allstate CEO says widespread tech outage was 'necessary' and done 'intentionally'"
+       }
+      ]
+     }
+    },
+    {
+     "id": "feed:207803600025",
+     "group": "tech",
+     "title": "Instagram will alert parents when teens interact with likely sextortion scammers",
+     "summary": "Instagram already warns teen users when they're interacting with accounts that could belong to sextortion scammers, and now it will begin informing parents, too.",
+     "url": "https://www.theverge.com/tech/1051801/instagram-meta-sextortion-scam-accounts-teens-parent-alerts",
+     "sources": [
+      "The Verge"
+     ],
+     "domain": "theverge.com",
+     "time": "2026-12-08T23:06:50+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    },
+    {
+     "id": "feed:736287165106",
+     "group": "tech",
+     "title": "Nothing's $199 notetaking earbuds is the company's first bet at AI productivity",
+     "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+     "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+     "sources": [
+      "TechCrunch"
+     ],
+     "domain": "techcrunch.com",
+     "time": "2026-12-08T23:00:00+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 7,
+     "extra": {}
+    },
+    {
+     "id": "feed:342666436852",
+     "group": "tech",
+     "title": "Nori launches an AI agent to help families manage their everyday lives",
+     "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+     "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+     "sources": [
+      "TechCrunch"
+     ],
+     "domain": "techcrunch.com",
+     "time": "2026-12-08T23:00:00+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 7,
+     "extra": {}
+    },
+    {
+     "id": "feed:275359667145",
+     "group": "tech",
+     "title": "Nvidia keeps finding out about chip diversion from journalists",
+     "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+     "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+     "sources": [
+      "TechCrunch"
+     ],
+     "domain": "techcrunch.com",
+     "time": "2026-12-08T22:47:40+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 7,
+     "extra": {}
+    },
+    {
+     "id": "feed:181260115065",
+     "group": "tech",
+     "title": "Nothing's Ear Note is a meeting recorder in a nice pair of headphones",
+     "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock.",
+     "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+     "sources": [
+      "The Verge"
+     ],
+     "domain": "theverge.com",
+     "time": "2026-12-08T22:46:52+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    },
+    {
+     "id": "feed:751141920976",
+     "group": "tech",
+     "title": "Roblox brings its AI game creation tool Build to the US",
+     "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+     "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+     "sources": [
+      "TechCrunch"
+     ],
+     "domain": "techcrunch.com",
+     "time": "2026-12-08T22:41:08+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 7,
+     "extra": {}
+    },
+    {
+     "id": "feed:89095852577",
+     "group": "tech",
+     "title": "The EV market isn't getting a fair shake in America",
+     "summary": "Shifting policies and shrinking choices make it harder to measure Americans' EV demand.",
+     "url": "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/",
+     "sources": [
+      "Ars Technica"
+     ],
+     "domain": "arstechnica.com",
+     "time": "2026-12-08T22:00:12+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    },
+    {
+     "id": "feed:11093559629",
+     "group": "tech",
+     "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users' devices",
+     "summary": "The remote access software maker said it has implemented server-side changes but is asking users to still update their software to prevent intrusions.",
+     "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
+     "sources": [
+      "TechCrunch"
+     ],
+     "domain": "techcrunch.com",
+     "time": "2026-12-08T21:56:14+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 7,
+     "extra": {}
+    },
+    {
+     "id": "hn:50809071",
+     "group": "tech",
+     "title": "Donald Knuth, Near the End",
+     "summary": "",
+     "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+     "sources": [
+      "Hacker News"
+     ],
+     "domain": "lesswrong.com",
+     "time": "2026-12-08T21:48:53+07:00",
+     "metric": {
+      "label": "poin HN",
+      "value": 173
+     },
+     "tags": [],
+     "weight": 9,
+     "extra": {
+      "komentar": 106,
+      "diskusi": "https://news.ycombinator.com/item?id=50809071"
+     }
+    },
+    {
+     "id": "feed:650295944593",
+     "group": "tech",
+     "title": "Roblox's AI game-making tool is rolling out in the US",
+     "summary": "Roblox's Build feature, which lets users create games on their mobile phones with AI prompts, is rolling out in the US starting today.",
+     "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+     "sources": [
+      "The Verge"
+     ],
+     "domain": "theverge.com",
+     "time": "2026-12-08T21:32:39+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    },
+    {
+     "id": "feed:62467706256",
+     "group": "tech",
+     "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+     "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+     "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+     "sources": [
+      "Ars Technica"
+     ],
+     "domain": "arstechnica.com",
+     "time": "2026-12-08T21:30:39+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "label": "AI & Riset",
+   "note": "Model, paper, dan riset.",
+   "count": 12,
+   "items": [
+    {
+     "id": "arxiv:2612.11691v1",
+     "group": "ai",
+     "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+     "summary": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner.",
+     "url": "http://arxiv.org/abs/2612.11691v1",
+     "sources": [
+      "arXiv",
+      "HF Daily Papers"
+     ],
+     "domain": "arxiv.org",
+     "time": "2026-12-08T01:54:29+07:00",
+     "metric": {
+      "label": "upvote",
+      "value": 1
+     },
+     "tags": [
+      "cs.LG"
+     ],
+     "weight": 8,
+     "extra": {
+      "penulis": [
+       "Liang Yue",
+       "Lekai Chen",
+       "Alvaro Velasquez",
+       "Eric A. Vance"
+      ],
+      "lainnya": [
+       {
+        "source": "HF Daily Papers",
+        "url": "https://huggingface.co/papers/2612.11691",
+        "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own"
+       }
+      ]
+     }
+    },
+    {
+     "id": "feed:534958805526",
+     "group": "ai",
+     "title": "Post-quantum SSH on the Hub",
+     "summary": "",
+     "url": "https://huggingface.co/blog/ssh-post-quantum",
+     "sources": [
+      "HF Blog"
+     ],
+     "domain": "huggingface.co",
+     "time": "2026-12-08T07:00:00+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 7,
+     "extra": {}
+    },
+    {
+     "id": "arxiv:2612.11716v1",
+     "group": "ai",
+     "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+     "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping.",
+     "url": "http://arxiv.org/abs/2612.11716v1",
+     "sources": [
+      "arXiv"
+     ],
+     "domain": "arxiv.org",
+     "time": "2026-12-08T01:59:56+07:00",
+     "metric": null,
+     "tags": [
+      "cs.CV"
+     ],
+     "weight": 6,
+     "extra": {
+      "penulis": [
+       "Ananta R. Bhattarai",
+       "Helge Rhodin",
+       "Vladislav Golyanik",
+       "Kaede Shiohara"
+      ]
+     }
+    },
+    {
+     "id": "arxiv:2612.11717v1",
+     "group": "ai",
+     "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+     "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints.",
+     "url": "http://arxiv.org/abs/2612.11717v1",
+     "sources": [
+      "arXiv"
+     ],
+     "domain": "arxiv.org",
+     "time": "2026-12-08T01:59:56+07:00",
+     "metric": null,
+     "tags": [
+      "cs.CV"
+     ],
+     "weight": 6,
+     "extra": {
+      "penulis": [
+       "Yujie Guo",
+       "Lingteng Qiu",
+       "Yihui Yang",
+       "Yudong Jin"
+      ]
+     }
+    },
+    {
+     "id": "arxiv:2612.11711v1",
+     "group": "ai",
+     "title": "Action Decision Models for Computer Use",
+     "summary": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement.",
+     "url": "http://arxiv.org/abs/2612.11711v1",
+     "sources": [
+      "arXiv"
+     ],
+     "domain": "arxiv.org",
+     "time": "2026-12-08T01:59:22+07:00",
+     "metric": null,
+     "tags": [
+      "cs.AI"
+     ],
+     "weight": 6,
+     "extra": {
+      "penulis": [
+       "Zixian Ma",
+       "Piotr Teterwak",
+       "David An",
+       "Jiayuan Yan"
+      ]
+     }
+    },
+    {
+     "id": "arxiv:2612.11710v1",
+     "group": "ai",
+     "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+     "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality.",
+     "url": "http://arxiv.org/abs/2612.11710v1",
+     "sources": [
+      "arXiv"
+     ],
+     "domain": "arxiv.org",
+     "time": "2026-12-08T01:59:22+07:00",
+     "metric": null,
+     "tags": [
+      "cs.CV"
+     ],
+     "weight": 6,
+     "extra": {
+      "penulis": [
+       "Shantanu Jaiswal",
+       "Mihir Prabhudesai",
+       "Nikash Bhardwaj",
+       "Zheyang Qin"
+      ]
+     }
+    },
+    {
+     "id": "arxiv:2612.11704v1",
+     "group": "ai",
+     "title": "Data-Aware Inductive Miner (Extended Version)",
+     "summary": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining.",
+     "url": "http://arxiv.org/abs/2612.11704v1",
+     "sources": [
+      "arXiv"
+     ],
+     "domain": "arxiv.org",
+     "time": "2026-12-08T01:58:19+07:00",
+     "metric": null,
+     "tags": [
+      "cs.AI"
+     ],
+     "weight": 6,
+     "extra": {
+      "penulis": [
+       "Margarida Ferreira",
+       "Inês Lynce",
+       "Ruben Martins",
+       "Alessandro Gianola"
+      ]
+     }
+    },
+    {
+     "id": "arxiv:2612.11688v1",
+     "group": "ai",
+     "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+     "summary": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows?",
+     "url": "http://arxiv.org/abs/2612.11688v1",
+     "sources": [
+      "arXiv"
+     ],
+     "domain": "arxiv.org",
+     "time": "2026-12-08T01:54:03+07:00",
+     "metric": null,
+     "tags": [
+      "cs.IR"
+     ],
+     "weight": 6,
+     "extra": {
+      "penulis": [
+       "Arjun Rao",
+       "Nishant Gopinath"
+      ]
+     }
+    },
+    {
+     "id": "arxiv:2612.11687v1",
+     "group": "ai",
+     "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+     "summary": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year.",
+     "url": "http://arxiv.org/abs/2612.11687v1",
+     "sources": [
+      "arXiv"
+     ],
+     "domain": "arxiv.org",
+     "time": "2026-12-08T01:53:35+07:00",
+     "metric": null,
+     "tags": [
+      "cs.CL"
+     ],
+     "weight": 6,
+     "extra": {
+      "penulis": [
+       "Amir Aghdam",
+       "Shawn Bonk",
+       "Mahdi Alizadeh"
+      ]
+     }
+    },
+    {
+     "id": "arxiv:2612.11681v1",
+     "group": "ai",
+     "title": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
+     "summary": "Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present.",
+     "url": "http://arxiv.org/abs/2612.11681v1",
+     "sources": [
+      "arXiv"
+     ],
+     "domain": "arxiv.org",
+     "time": "2026-12-08T01:52:31+07:00",
+     "metric": null,
+     "tags": [
+      "cs.LG"
+     ],
+     "weight": 6,
+     "extra": {
+      "penulis": [
+       "Md Nabi Newaz Khan",
+       "Yu Bi"
+      ]
+     }
+    },
+    {
+     "id": "arxiv:2612.11677v1",
+     "group": "ai",
+     "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+     "summary": "In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market?",
+     "url": "http://arxiv.org/abs/2612.11677v1",
+     "sources": [
+      "arXiv"
+     ],
+     "domain": "arxiv.org",
+     "time": "2026-12-08T01:51:25+07:00",
+     "metric": null,
+     "tags": [
+      "cs.AI"
+     ],
+     "weight": 6,
+     "extra": {
+      "penulis": [
+       "Surbhi Goel",
+       "Meena Jagadeesan",
+       "Michael Kearns",
+       "Sophia Pi"
+      ]
+     }
+    },
+    {
+     "id": "arxiv:2612.11676v1",
+     "group": "ai",
+     "title": "Learning One Decision Tree Across Survival Prediction Horizons",
+     "summary": "Survival predictions are often reported at several future times, raising a practical question: can separate decision trees fitted at each prediction horizon be replaced by one small tree that uses the same subgroup definitions across horizons without",
+     "url": "http://arxiv.org/abs/2612.11676v1",
+     "sources": [
+      "arXiv"
+     ],
+     "domain": "arxiv.org",
+     "time": "2026-12-08T01:50:59+07:00",
+     "metric": null,
+     "tags": [
+      "cs.LG"
+     ],
+     "weight": 6,
+     "extra": {
+      "penulis": [
+       "Pedro Chumpitaz-Flores",
+       "Oscar Miranda"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sains",
+   "label": "Sains & Antariksa",
+   "note": "Temuan dan misi.",
+   "count": 9,
+   "items": [
+    {
+     "id": "feed:985948301436",
+     "group": "sains",
+     "title": "NASA's Roman Space Telescope First Images Revealed",
+     "summary": "NASA administrator Jared Isaacman presents one of the first images from NASA's Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo.",
+     "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+     "sources": [
+      "NASA",
+      "BBC World"
+     ],
+     "domain": "nasa.gov",
+     "time": "2026-12-08T06:12:16+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {
+      "lainnya": [
+       {
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+        "title": "Nasa publishes first images of the Universe from new space telescope"
+       },
+       {
+        "source": "NASA",
+        "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+        "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope"
+       }
+      ]
+     }
+    },
+    {
+     "id": "feed:837204687418",
+     "group": "sains",
+     "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
+     "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance [ ] The",
+     "url": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
+     "sources": [
+      "SpaceNews"
+     ],
+     "domain": "spacenews.com",
+     "time": "2026-12-08T23:09:19+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 6,
+     "extra": {}
+    },
+    {
+     "id": "feed:430862289971",
+     "group": "sains",
+     "title": "APOD: 2026 December 8 - Carina Nebula Complex from Roman Space Telescope",
+     "summary": "APOD Science APOD APOD: 2026 December 8 - Today's APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+     "sources": [
+      "NASA"
+     ],
+     "domain": "science.nasa.gov",
+     "time": "2026-12-08T15:16:43+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 7,
+     "extra": {}
+    },
+    {
+     "id": "feed:272135231093",
+     "group": "sains",
+     "title": "Flooding Along the Saint Johns River",
+     "summary": "Two rounds of extreme November rain pushed Florida's slow-draining river to record heights.",
+     "url": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/",
+     "sources": [
+      "NASA"
+     ],
+     "domain": "science.nasa.gov",
+     "time": "2026-12-08T12:00:00+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 7,
+     "extra": {}
+    },
+    {
+     "id": "feed:493689332425",
+     "group": "sains",
+     "title": "Festive wishes from Nature",
+     "summary": "",
+     "url": "https://www.nature.com/articles/d41586-026-03727-3",
+     "sources": [
+      "Nature"
+     ],
+     "domain": "nature.com",
+     "time": "2026-12-08T07:00:00+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:177335507044",
+     "group": "sains",
+     "title": "Research careers should extend beyond university walls",
+     "summary": "",
+     "url": "https://www.nature.com/articles/d41586-026-04008-9",
+     "sources": [
+      "Nature"
+     ],
+     "domain": "nature.com",
+     "time": "2026-12-08T07:00:00+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:942617893042",
+     "group": "sains",
+     "title": "We should plan for the possibility of AI suffering",
+     "summary": "",
+     "url": "https://www.nature.com/articles/d41586-026-04006-x",
+     "sources": [
+      "Nature"
+     ],
+     "domain": "nature.com",
+     "time": "2026-12-08T07:00:00+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:700045577625",
+     "group": "sains",
+     "title": "Seafood farms breed a boom in rivers' drug-resistant microbes",
+     "summary": "",
+     "url": "https://www.nature.com/articles/d41586-026-03923-1",
+     "sources": [
+      "Nature"
+     ],
+     "domain": "nature.com",
+     "time": "2026-12-08T07:00:00+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:307903014918",
+     "group": "sains",
+     "title": "Clinical guidelines should flag pivotal trials",
+     "summary": "",
+     "url": "https://www.nature.com/articles/d41586-026-04007-w",
+     "sources": [
+      "Nature"
+     ],
+     "domain": "nature.com",
+     "time": "2026-12-08T07:00:00+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    }
+   ]
+  },
+  {
+   "id": "repo",
+   "label": "Repo & Tools",
+   "note": "Proyek yang baru naik.",
+   "count": 7,
+   "items": [
+    {
+     "id": "gh:LoreanXavier/WinCompositorGuard",
+     "group": "repo",
+     "title": "LoreanXavier/WinCompositorGuard",
+     "summary": "Windows 10/11 DWM (dwm.exe) & input stability daemon: fixes desktop and mouse stutter under heavy CPU/GPU load via core isolation, WDDM GPU priority, and DWM auto-heal",
+     "url": "https://github.com/LoreanXavier/WinCompositorGuard",
+     "sources": [
+      "GitHub"
+     ],
+     "domain": "github.com",
+     "time": "2026-12-07T13:26:06Z",
+     "metric": {
+      "label": "bintang",
+      "value": 388
+     },
+     "tags": [
+      "C++"
+     ],
+     "weight": 7,
+     "extra": {}
+    },
+    {
+     "id": "gh:shengshu-ai/Vidu-S3",
+     "group": "repo",
+     "title": "shengshu-ai/Vidu-S3",
+     "summary": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+     "url": "https://github.com/shengshu-ai/Vidu-S3",
+     "sources": [
+      "GitHub"
+     ],
+     "domain": "github.com",
+     "time": "2026-12-07T12:41:56Z",
+     "metric": {
+      "label": "bintang",
+      "value": 761
+     },
+     "tags": [
+      "Python"
+     ],
+     "weight": 7,
+     "extra": {}
+    },
+    {
+     "id": "gh:righrasliastif1987/quadsmith",
+     "group": "repo",
+     "title": "righrasliastif1987/quadsmith",
+     "summary": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"</p",
+     "url": "https://github.com/righrasliastif1987/quadsmith",
+     "sources": [
+      "GitHub"
+     ],
+     "domain": "github.com",
+     "time": "2026-12-07T11:49:18Z",
+     "metric": {
+      "label": "bintang",
+      "value": 607
+     },
+     "tags": [],
+     "weight": 7,
+     "extra": {}
+    },
+    {
+     "id": "gh:onuncapca1973/patchmind-free-api-for-blender",
+     "group": "repo",
+     "title": "onuncapca1973/patchmind-free-api-for-blender",
+     "summary": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+     "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+     "sources": [
+      "GitHub"
+     ],
+     "domain": "github.com",
+     "time": "2026-12-07T11:16:52Z",
+     "metric": {
+      "label": "bintang",
+      "value": 610
+     },
+     "tags": [],
+     "weight": 7,
+     "extra": {}
+    },
+    {
+     "id": "gh:bigedpauprof1983/commonvault",
+     "group": "repo",
+     "title": "bigedpauprof1983/commonvault",
+     "summary": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Commonvault banner\" width=\"100%\"</p",
+     "url": "https://github.com/bigedpauprof1983/commonvault",
+     "sources": [
+      "GitHub"
+     ],
+     "domain": "github.com",
+     "time": "2026-12-07T11:15:48Z",
+     "metric": {
+      "label": "bintang",
+      "value": 595
+     },
+     "tags": [],
+     "weight": 7,
+     "extra": {}
+    },
+    {
+     "id": "gh:peroroti1973/biomewright",
+     "group": "repo",
+     "title": "peroroti1973/biomewright",
+     "summary": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Biomewright banner\" width=\"100%\"</p",
+     "url": "https://github.com/peroroti1973/biomewright",
+     "sources": [
+      "GitHub"
+     ],
+     "domain": "github.com",
+     "time": "2026-12-07T11:07:55Z",
+     "metric": {
+      "label": "bintang",
+      "value": 610
+     },
+     "tags": [],
+     "weight": 7,
+     "extra": {}
+    },
+    {
+     "id": "gh:endpoint527/cs2-external-cheat",
+     "group": "repo",
+     "title": "endpoint527/cs2-external-cheat",
+     "summary": "CS2 Cheat - CS2 Cheat, CS2 External Cheat & Counter-Strike 2 Cheat",
+     "url": "https://github.com/endpoint527/cs2-external-cheat",
+     "sources": [
+      "GitHub"
+     ],
+     "domain": "github.com",
+     "time": "2026-12-07T07:09:39Z",
+     "metric": {
+      "label": "bintang",
+      "value": 345
+     },
+     "tags": [
+      "C++"
+     ],
+     "weight": 7,
+     "extra": {}
+    }
+   ]
+  },
+  {
+   "id": "tulisan",
+   "label": "Tulisan",
+   "note": "Esai dan catatan panjang.",
+   "count": 5,
+   "items": [
+    {
+     "id": "feed:961515788877",
+     "group": "tulisan",
+     "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+     "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is",
+     "url": "https://simonwillison.net/2026/Dec/7/llm/",
+     "sources": [
+      "Simon Willison"
+     ],
+     "domain": "simonwillison.net",
+     "time": "2026-12-08T06:57:32+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    },
+    {
+     "id": "feed:408901607649",
+     "group": "tulisan",
+     "title": "Testing The Multiple Stage Fallacy",
+     "summary": "",
+     "url": "https://www.astralcodexten.com/p/testing-the-multiple-stage-fallacy",
+     "sources": [
+      "Astral Codex Ten"
+     ],
+     "domain": "astralcodexten.com",
+     "time": "2026-12-08T06:50:02+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 6,
+     "extra": {}
+    },
+    {
+     "id": "feed:351675478846",
+     "group": "tulisan",
+     "title": "A web app for running live transcription through Cohere Transcribe 2",
+     "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license.",
+     "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+     "sources": [
+      "Simon Willison"
+     ],
+     "domain": "simonwillison.net",
+     "time": "2026-12-08T04:46:56+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    },
+    {
+     "id": "feed:344837362379",
+     "group": "tulisan",
+     "title": "Netlitics: Mentions for My Netlify Sites",
+     "summary": "I've written about how I use Netlify's (undocumented) analytics APIs to send myself a daily email detailing what pages are popular on my blog and where the links are coming from.",
+     "url": "https://blog.jim-nielsen.com/2026/netlitics/",
+     "sources": [
+      "Jim Nielsen"
+     ],
+     "domain": "blog.jim-nielsen.com",
+     "time": "2026-12-08T02:00:00+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 6,
+     "extra": {}
+    },
+    {
+     "id": "feed:360623706328",
+     "group": "tulisan",
+     "title": "datasette-llm 0.3a0",
+     "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority.",
+     "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+     "sources": [
+      "Simon Willison"
+     ],
+     "domain": "simonwillison.net",
+     "time": "2026-12-07T14:03:41+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    }
+   ]
+  }
+ ],
+ "narrative": [
+  {
+   "body": "Politik global mendominasi: AfD mengambil kekuasaan di Sachsen-Anhalt, pertama kali partai kanan jauh berkuasa sejak Perang Dunia II, dan Macron mengumumkan ekspansi energi nuklir besar di Prancis."
+  },
+  {
+   "body": "Israel jadi tema berulang, pemerintahan baru tampak rapuh setelah Eisenkot mencapai kesepakatan koalisi dengan partai ultra-Ortodoks, sementara AOC menyatakan maju ke Senat pada 2028 dan AS melonggarkan sanksi atas armada bayangan Iran."
+  },
+  {
+   "body": "Teknologi dan AI berjalan seiring: NYT menggugat SpaceXAI soal pelatihan Grok, Amazon menguji robot kurir ke depan pintu, Roblox membuka alat bikin game AI di AS, dan belasan paper arXiv plus paper HF mewarnai kelompok AI."
+  },
+  {
+   "body": "Dua angka menonjol: 329 poin Hacker News untuk pengakuan CEO Allstate bahwa gangguan sistem teknologi yang luas dilakukan sengaja, dan Dow melemah untuk hari keempat berturut-turut bersama Nvidia dan JPMorgan."
+  }
+ ],
+ "highlights": [
+  {
+   "group": "tech",
+   "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+   "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+   "why": "2 sumber, 329 poin HN, Hacker News"
+  },
+  {
+   "group": "dunia",
+   "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+   "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+   "why": "2 sumber, BBC World"
+  },
+  {
+   "group": "dunia",
+   "title": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
+   "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+   "why": "2 sumber, NYT World"
+  },
+  {
+   "group": "tech",
+   "title": "Amazon's testing delivery robots that will carry packages to your door",
+   "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
+   "why": "2 sumber, The Verge"
+  },
+  {
+   "group": "ai",
+   "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+   "url": "http://arxiv.org/abs/2612.11691v1",
+   "why": "2 sumber, 1 upvote, arXiv"
+  },
+  {
+   "group": "sains",
+   "title": "NASA's Roman Space Telescope First Images Revealed",
+   "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+   "why": "2 sumber, NASA"
+  }
+ ]
+}
