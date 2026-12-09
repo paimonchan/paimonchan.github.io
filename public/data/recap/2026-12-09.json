@@ -1,0 +1,1562 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T23:31:09+07:00",
+ "total": 76,
+ "sources": [
+  "Al Jazeera",
+  "Antara",
+  "Ars Technica",
+  "Astral Codex Ten",
+  "BBC World",
+  "Bloomberg",
+  "CNBC Markets",
+  "CNN Indonesia",
+  "GitHub",
+  "HF Blog",
+  "Hacker News",
+  "Krebs on Security",
+  "NASA",
+  "NYT World",
+  "Nature",
+  "Simon Willison",
+  "SpaceNews",
+  "TechCrunch",
+  "The Verge",
+  "arXiv"
+ ],
+ "groups": [
+  {
+   "id": "dunia",
+   "label": "Dunia",
+   "note": "Peristiwa internasional dari kantor berita utama.",
+   "count": 12,
+   "items": [
+    {
+     "id": "feed:334707645226",
+     "group": "dunia",
+     "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+     "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
+     "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+     "sources": [
+      "BBC World",
+      "NYT World"
+     ],
+     "domain": "bbc.co.uk",
+     "time": "2026-12-09T22:45:58+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 12,
+     "extra": {
+      "lainnya": [
+       {
+        "source": "NYT World",
+        "url": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
+        "title": "The Far-Right AfD's Win in Germany Rattles Europe"
+       }
+      ]
+     }
+    },
+    {
+     "id": "feed:567818857485",
+     "group": "dunia",
+     "title": "Hezbollah supporters block roads in latest protest",
+     "summary": "Pro-Hezbollah supporters have staged protests in Beirut as a political standoff with Lebanon's government continues.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/hezbollah-supporters-block-roads-in-latest-protest?traffic_source=rss",
+     "sources": [
+      "Al Jazeera",
+      "NYT World"
+     ],
+     "domain": "aljazeera.com",
+     "time": "2026-12-09T20:06:39+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 10,
+     "extra": {
+      "lainnya": [
+       {
+        "source": "NYT World",
+        "url": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
+        "title": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government"
+       }
+      ]
+     }
+    },
+    {
+     "id": "feed:475871192069",
+     "group": "dunia",
+     "title": "Qatar sculpture sets Guinness World Record with 21,689 participants",
+     "summary": "Qatar sculpture sets Guinness World Record with 21,689 participants",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/qatar-sculpture-sets-guinness-world-record-with-21689-participants?traffic_source=rss",
+     "sources": [
+      "Al Jazeera"
+     ],
+     "domain": "aljazeera.com",
+     "time": "2026-12-09T23:13:32+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    },
+    {
+     "id": "feed:174786021143",
+     "group": "dunia",
+     "title": "How Ancient Hominins Turned a Dead Elephant Into a Butcher Shop",
+     "summary": "More than two million years ago, human ancestors dug into an elephant carcass with stone tools. Prehistoric hyenas and crocodiles were not far behind.",
+     "url": "https://www.nytimes.com/2026/12/09/science/hominins-elephant-awash-ethiopia.html",
+     "sources": [
+      "NYT World"
+     ],
+     "domain": "nytimes.com",
+     "time": "2026-12-09T23:00:05+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:972112730296",
+     "group": "dunia",
+     "title": "Abducted Striking Miners in Venezuela Reappear After 48-Hour Ordeal",
+     "summary": "The workers, on strike at a state-owned iron ore facility, say they were beaten and left bound near a cemetery, challenging Venezuela's claims of political transformation.",
+     "url": "https://www.nytimes.com/2026/12/09/world/americas/venezuela-abducted-miners-freed.html",
+     "sources": [
+      "NYT World"
+     ],
+     "domain": "nytimes.com",
+     "time": "2026-12-09T22:56:47+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:682193637667",
+     "group": "dunia",
+     "title": "Russian Court Sentences American to 101⁄2 Years in Prison on Drug Charge",
+     "summary": "The court identified the man as Henry Joseph Ramos and said that he had been detained at a Moscow airport in March.",
+     "url": "https://www.nytimes.com/2026/12/09/world/europe/russia-american-ramos-drug-charge-prison.html",
+     "sources": [
+      "NYT World"
+     ],
+     "domain": "nytimes.com",
+     "time": "2026-12-09T22:45:06+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:591509850385",
+     "group": "dunia",
+     "title": "Does the world still need OPEC?",
+     "summary": "As OPEC Plus turns 10, a looming oil glut and increasing US and Chinese influence could reshape global energy markets.",
+     "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/9/does-the-world-still-need-opec?traffic_source=rss",
+     "sources": [
+      "Al Jazeera"
+     ],
+     "domain": "aljazeera.com",
+     "time": "2026-12-09T22:41:33+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    },
+    {
+     "id": "feed:171236446203",
+     "group": "dunia",
+     "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+     "summary": "The attack on Kingdom Tower was the latest in a string of Houthi strikes on the Saudi capital of Riyadh. The militia says they are retaliation for Saudi attacks in Yemen.",
+     "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+     "sources": [
+      "NYT World"
+     ],
+     "domain": "nytimes.com",
+     "time": "2026-12-09T22:40:42+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:975481382107",
+     "group": "dunia",
+     "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+     "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+     "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+     "sources": [
+      "BBC World"
+     ],
+     "domain": "bbc.co.uk",
+     "time": "2026-12-09T22:39:22+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 10,
+     "extra": {}
+    },
+    {
+     "id": "feed:570203783248",
+     "group": "dunia",
+     "title": "Sweden voted left. So why does the far right still hold the keys?",
+     "summary": "From Sweden to Spain and Germany, analysts say mainstream parties are turning to the far right to win power.",
+     "url": "https://www.aljazeera.com/features/2026/12/9/sweden-voted-left-so-why-does-the-far-right-still-hold-the-keys?traffic_source=rss",
+     "sources": [
+      "Al Jazeera"
+     ],
+     "domain": "aljazeera.com",
+     "time": "2026-12-09T22:30:53+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    },
+    {
+     "id": "feed:466464492700",
+     "group": "dunia",
+     "title": "Denmark's Christian Eriksen retires from professional football at 34",
+     "summary": "Denmark midfielder Christian Eriksen announces his retirement from professional football.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-sv-christian-eriksen-retires-professional-football?traffic_source=rss",
+     "sources": [
+      "Al Jazeera"
+     ],
+     "domain": "aljazeera.com",
+     "time": "2026-12-09T22:27:16+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {
+      "lainnya": [
+       {
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/sports/2026/12/9/denmarks-eriksen-who-collapsed-on-pitch-twice-retires-from-football?traffic_source=rss",
+        "title": "Denmark's Eriksen, who collapsed on the pitch twice, retires from football"
+       }
+      ]
+     }
+    },
+    {
+     "id": "feed:274011661627",
+     "group": "dunia",
+     "title": "Activist disrupts defence contractors forum over 'US war machine'",
+     "summary": "A protester from the anti-war organisation CODEPINK questioned a panel of US officials and arms industry experts.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/activist-disrupts-defence-contractors-forum-over-us-war?traffic_source=rss",
+     "sources": [
+      "Al Jazeera"
+     ],
+     "domain": "aljazeera.com",
+     "time": "2026-12-09T22:22:45+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    }
+   ]
+  },
+  {
+   "id": "indonesia",
+   "label": "Indonesia",
+   "note": "Berita dalam negeri.",
+   "count": 10,
+   "items": [
+    {
+     "id": "feed:201694086857",
+     "group": "indonesia",
+     "title": "Samsung Galaxy S28 mungkin dibekali baterai berkapasitas lebih besar",
+     "summary": "Samsung dikabarkan tengah menguji baterai berkapasitas lebih besar untuk seri ponsel mendatang, Galaxy S28, setelah",
+     "url": "https://www.antaranews.com/berita/5910887/samsung-galaxy-s28-mungkin-dibekali-baterai-berkapasitas-lebih-besar",
+     "sources": [
+      "Antara"
+     ],
+     "domain": "antaranews.com",
+     "time": "2026-12-09T23:26:01+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:537650569367",
+     "group": "indonesia",
+     "title": "Ketua KPK di Hakordia 2026 singgung sudah lama tidak OTT",
+     "summary": "Ketua Komisi Pemberantasan Korupsi (KPK) Setyo Budiyanto saat menghadiri puncak Hari Antikorupsi Sedunia (Hakordia)",
+     "url": "https://www.antaranews.com/berita/5910883/ketua-kpk-di-hakordia-2026-singgung-sudah-lama-tidak-ott",
+     "sources": [
+      "Antara"
+     ],
+     "domain": "antaranews.com",
+     "time": "2026-12-09T23:21:33+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:513659258666",
+     "group": "indonesia",
+     "title": "Pahami empat hal ini sebelum mulai berinvestasi",
+     "summary": "Mengelola pendapatan, menentukan prioritas keuangan, serta mengenali profil risiko merupakan sejumlah hal yang perlu",
+     "url": "https://www.antaranews.com/berita/5910879/pahami-empat-hal-ini-sebelum-mulai-berinvestasi",
+     "sources": [
+      "Antara"
+     ],
+     "domain": "antaranews.com",
+     "time": "2026-12-09T23:20:24+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:42572331024",
+     "group": "indonesia",
+     "title": "Wamentan: Produksi tahu tempe tetap jalan usai dialog dengan perajin",
+     "summary": "Wakil Menteri Pertanian (Wamentan) Alim Setiawan Slamet memastikan perajin tahu dan tempe tetap melanjutkan produksi",
+     "url": "https://www.antaranews.com/berita/5910875/wamentan-produksi-tahu-tempe-tetap-jalan-usai-dialog-dengan-perajin",
+     "sources": [
+      "Antara"
+     ],
+     "domain": "antaranews.com",
+     "time": "2026-12-09T23:19:07+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:633917032089",
+     "group": "indonesia",
+     "title": "KAI jelaskan alasan pemilihan China untuk pengadaan KRL baru",
+     "summary": "PT Kereta Api Indonesia (KAI) menjelaskan pertimbangan pemesanan rangkaian kereta rel listrik (KRL) dari China Railway",
+     "url": "https://www.antaranews.com/berita/5910871/kai-jelaskan-alasan-pemilihan-china-untuk-pengadaan-krl-baru",
+     "sources": [
+      "Antara"
+     ],
+     "domain": "antaranews.com",
+     "time": "2026-12-09T23:17:54+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:830630017718",
+     "group": "indonesia",
+     "title": "Kemenko PM dorong kolaborasi kampus berdayakan masyarakat perbatasan",
+     "summary": "Kementerian Koordinator Bidang Pemberdayaan Masyarakat (Kemenko PM) mendorong kolaborasi perguruan tinggi, pemerintah",
+     "url": "https://www.antaranews.com/berita/5910867/kemenko-pm-dorong-kolaborasi-kampus-berdayakan-masyarakat-perbatasan",
+     "sources": [
+      "Antara"
+     ],
+     "domain": "antaranews.com",
+     "time": "2026-12-09T23:17:24+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:915003951962",
+     "group": "indonesia",
+     "title": "MU Ditahan Leipzig, Pochettino Singgung Tiba 4 Jam Sebelum Kickoff",
+     "summary": "Pelatih Manchester United Mauricio Pochettino bahas situasi tak normal usai tiba empat jam di Old Trafford sebelum kickoff lawan RB Leipzig.",
+     "url": "https://www.cnnindonesia.com/olahraga/20261209075222-142-1436580/mu-ditahan-leipzig-pochettino-singgung-tiba-4-jam-sebelum-kickoff",
+     "sources": [
+      "CNN Indonesia"
+     ],
+     "domain": "cnnindonesia.com",
+     "time": "2026-12-09T23:16:55+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    },
+    {
+     "id": "feed:827693684772",
+     "group": "indonesia",
+     "title": "Realme 17 Ultra bakal dirilis dengan performa \"gaming\" mumpuni",
+     "summary": "Realme secara resmi mengonfirmasi kehadiran ponsel flagship baru, Realme 17 Ultra, yang bakal menjadi model",
+     "url": "https://www.antaranews.com/berita/5910863/realme-17-ultra-bakal-dirilis-dengan-performa-gaming-mumpuni",
+     "sources": [
+      "Antara"
+     ],
+     "domain": "antaranews.com",
+     "time": "2026-12-09T23:15:11+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:674383239921",
+     "group": "indonesia",
+     "title": "GAPASDAP usulkan satu orang satu tiket perkuat keselamatan penumpang",
+     "summary": "Gabungan Pengusaha Angkutan Sungai, Danau, dan Penyeberangan (GAPASDAP) mengusulkan penerapan sistem satu orang satu",
+     "url": "https://www.antaranews.com/berita/5910859/gapasdap-usulkan-satu-orang-satu-tiket-perkuat-keselamatan-penumpang",
+     "sources": [
+      "Antara"
+     ],
+     "domain": "antaranews.com",
+     "time": "2026-12-09T23:09:40+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:992485978870",
+     "group": "indonesia",
+     "title": "Fitur deteksi \"deepfake\" YouTube kini terbuka untuk semua pengguna",
+     "summary": "Platform berbagi video milik Google, YouTube, memperluas jangkauan fitur pendeteksi manipulasi kecerdasan artifisial",
+     "url": "https://www.antaranews.com/berita/5910855/fitur-deteksi-deepfake-youtube-kini-terbuka-untuk-semua-pengguna",
+     "sources": [
+      "Antara"
+     ],
+     "domain": "antaranews.com",
+     "time": "2026-12-09T23:03:06+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    }
+   ]
+  },
+  {
+   "id": "bisnis",
+   "label": "Bisnis & Pasar",
+   "note": "Pasar, perusahaan, ekonomi.",
+   "count": 7,
+   "items": [
+    {
+     "id": "feed:425996441883",
+     "group": "bisnis",
+     "title": "Iran orders nationwide shutdown amid flu surge and fuel shortages",
+     "summary": "Iran ordered a nationwide shutdown to contain a flu surge and conserve fuel as war damage strained gas supplies ahead of peak winter demand.",
+     "url": "https://www.cnbc.com/2026/12/09/iran-shutdown-flu-fuel-shortage.html",
+     "sources": [
+      "CNBC Markets",
+      "BBC World"
+     ],
+     "domain": "cnbc.com",
+     "time": "2026-12-09T21:06:17+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 10,
+     "extra": {
+      "lainnya": [
+       {
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+        "title": "Iran in public shutdown over flu outbreak and gas shortages"
+       }
+      ]
+     }
+    },
+    {
+     "id": "feed:64398185075",
+     "group": "bisnis",
+     "title": "Copper Could Rebound After AI Selloff: Gower",
+     "summary": "Amy Gower, lead metals and mining strategist at Morgan Stanley, says copper prices could rebound if AI sentiment stabilizes after a sharp unwind in investor positioning.",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-09/copper-could-rebound-after-ai-selloff-gower-video",
+     "sources": [
+      "Bloomberg"
+     ],
+     "domain": "bloomberg.com",
+     "time": "2026-12-09T23:28:10+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:311911141394",
+     "group": "bisnis",
+     "title": "Dallas Mavericks CEO Says New Arena Will Boost Downtown",
+     "summary": "Ethan Casson, the incoming chief executive officer of the NBA's Dallas Mavericks, says the team's new arena will deliver a crucial boost to the city's downtown.",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-09/dallas-mavericks-ceo-says-new-arena-will-boost-downtown-video",
+     "sources": [
+      "Bloomberg"
+     ],
+     "domain": "bloomberg.com",
+     "time": "2026-12-09T23:21:17+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:421868808861",
+     "group": "bisnis",
+     "title": "Senate Group Opposes E15 Measure in Threat to Farm Bill",
+     "summary": "Six Republicans in the US Senate, including the chamber's second-highest ranking member, said they could not support a farm bill that does not address what they see as onerous biofuel mandates.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-09/senate-group-opposes-e15-measure-in-threat-to-farm-bill",
+     "sources": [
+      "Bloomberg"
+     ],
+     "domain": "bloomberg.com",
+     "time": "2026-12-09T23:15:30+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:541814232992",
+     "group": "bisnis",
+     "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
+     "summary": "Nvidia CEO Jensen Huang is due to appear before the House Intelligence Committee on Thursday for a closed-door, classified hearing.",
+     "url": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
+     "sources": [
+      "CNBC Markets"
+     ],
+     "domain": "cnbc.com",
+     "time": "2026-12-09T23:15:04+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    },
+    {
+     "id": "feed:688443930379",
+     "group": "bisnis",
+     "title": "Chewy Up on Guidance; Lululemon Lower on 'Reset Year' Warning | Stock Movers",
+     "summary": "On this episode of Stock Movers: - Chewy (CHWY) shares are rising after the online pet food company's third-quarter results topped expectations across major metrics and management boosted the annual net sales guidance.",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-09/chewy-up-on-guidance-lululemon-lower-video",
+     "sources": [
+      "Bloomberg"
+     ],
+     "domain": "bloomberg.com",
+     "time": "2026-12-09T23:13:14+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:89227964574",
+     "group": "bisnis",
+     "title": "Some students still can't apply for college financial aid after a cybersecurity incident",
+     "summary": "The College Board's CSS Profile is still down after a cyberattack, leaving some students who need college grants and scholarships unsure what college will cost.",
+     "url": "https://www.cnbc.com/2026/12/09/css-profile-outage-financial-aid.html",
+     "sources": [
+      "CNBC Markets"
+     ],
+     "domain": "cnbc.com",
+     "time": "2026-12-09T23:11:40+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Tech",
+   "note": "Produk, industri, dan diskusi teknis.",
+   "count": 14,
+   "items": [
+    {
+     "id": "feed:864611914517",
+     "group": "tech",
+     "title": "Vevo is shutting down",
+     "summary": "Vevo, the music video distribution platform whose name was once ubiquitous across YouTube, is shutting down after 17 years, as reported earlier by Billboard.",
+     "url": "https://www.theverge.com/entertainment/1052757/vevo-shutting-down-2027",
+     "sources": [
+      "The Verge",
+      "TechCrunch"
+     ],
+     "domain": "theverge.com",
+     "time": "2026-12-09T21:15:53+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 10,
+     "extra": {
+      "lainnya": [
+       {
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+        "title": "Vevo is shutting down in 2027"
+       }
+      ]
+     }
+    },
+    {
+     "id": "feed:67752234810",
+     "group": "tech",
+     "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+     "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+     "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+     "sources": [
+      "TechCrunch"
+     ],
+     "domain": "techcrunch.com",
+     "time": "2026-12-09T23:30:00+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 7,
+     "extra": {}
+    },
+    {
+     "id": "feed:739817452031",
+     "group": "tech",
+     "title": "Rivian's new point-to-point driving assistant surprised me with its confidence",
+     "summary": "This year, Rivian plans on rolling out a point-to-point, hands-free (but eyes-on) assisted driving feature, marking the biggest test yet of its in-house autonomy push.",
+     "url": "https://www.theverge.com/transportation/1052410/rivian-point-to-point-hands-free-driving-test-drive",
+     "sources": [
+      "The Verge"
+     ],
+     "domain": "theverge.com",
+     "time": "2026-12-09T23:15:57+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    },
+    {
+     "id": "feed:827319559729",
+     "group": "tech",
+     "title": "Microsoft is on a mission to improve PC gaming with Windows",
+     "summary": "2026 hasn't quite been the year of the Linux desktop, but it's certainly been one where the frustrations of PC gamers have boiled over enough for people to consider alternatives.",
+     "url": "https://www.theverge.com/tech/1052717/microsoft-windows-pc-gaming-improvements-2027",
+     "sources": [
+      "The Verge"
+     ],
+     "domain": "theverge.com",
+     "time": "2026-12-09T23:02:44+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    },
+    {
+     "id": "feed:487229578532",
+     "group": "tech",
+     "title": "The Verge's guide to the best gifts under $100",
+     "summary": "Even in an era of inflation like the one we're living through now, $100 can still buy a lot if you know where to look. In fact, it's enough to get something useful and well-made, but not so pricey that it's likely to leave you with",
+     "url": "https://www.theverge.com/gadgets/1028004/best-gifts-under-100-2026",
+     "sources": [
+      "The Verge"
+     ],
+     "domain": "theverge.com",
+     "time": "2026-12-09T23:00:34+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    },
+    {
+     "id": "feed:258427911863",
+     "group": "tech",
+     "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+     "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+     "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+     "sources": [
+      "TechCrunch"
+     ],
+     "domain": "techcrunch.com",
+     "time": "2026-12-09T22:25:26+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 7,
+     "extra": {}
+    },
+    {
+     "id": "feed:614668928028",
+     "group": "tech",
+     "title": "Chiding EPA, scientists say it's clear climate change impacts health",
+     "summary": "Review calls emissions an \"indisputable danger to human health.\"",
+     "url": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/",
+     "sources": [
+      "Ars Technica"
+     ],
+     "domain": "arstechnica.com",
+     "time": "2026-12-09T22:13:00+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    },
+    {
+     "id": "feed:724205459035",
+     "group": "tech",
+     "title": "What we predict will happen in 2027",
+     "summary": "We've reached that time of year when we ask the newsroom for their hottest takes for tech trends in 2027. While much of 2026 was unpredictable, we were still able to foresee a few things coming in our future last year.",
+     "url": "https://www.theverge.com/video/1052441/2027-predictions-tech-car-buttons-ai-home-robots-auracast",
+     "sources": [
+      "The Verge"
+     ],
+     "domain": "theverge.com",
+     "time": "2026-12-09T22:07:13+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    },
+    {
+     "id": "feed:863521322350",
+     "group": "tech",
+     "title": "Ferrari's CEO blames the Luce's paint job for design backlash",
+     "summary": "Ferrari CEO Benedetto Vigna said the Luce EV's launch colors were to blame for its polarizing debut earlier this year, especially the pale blue colorway. \"We got that wrong.",
+     "url": "https://www.theverge.com/transportation/1052817/ferrari-ceo-luce-blue",
+     "sources": [
+      "The Verge"
+     ],
+     "domain": "theverge.com",
+     "time": "2026-12-09T22:00:52+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    },
+    {
+     "id": "hn:50823377",
+     "group": "tech",
+     "title": "Theta. The first foundation model of neural networks",
+     "summary": "",
+     "url": "https://weightspacelabs.ai/theta/",
+     "sources": [
+      "Hacker News"
+     ],
+     "domain": "weightspacelabs.ai",
+     "time": "2026-12-09T21:59:58+07:00",
+     "metric": {
+      "label": "poin HN",
+      "value": 119
+     },
+     "tags": [],
+     "weight": 9,
+     "extra": {
+      "komentar": 51,
+      "diskusi": "https://news.ycombinator.com/item?id=50823377"
+     }
+    },
+    {
+     "id": "feed:473910096804",
+     "group": "tech",
+     "title": "Great, now OLED owners have to worry about edge rot, too",
+     "summary": "TV experts - myself included - have long recommended OLED TVs for anyone looking to get the best picture quality. OLEDs deliver spectacular contrast, excellent color accuracy, and wide viewing angles, are usually wafer thin, and have fast",
+     "url": "https://www.theverge.com/tech/1052468/oled-edge-rot-rtings-longevity-test",
+     "sources": [
+      "The Verge"
+     ],
+     "domain": "theverge.com",
+     "time": "2026-12-09T21:59:46+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    },
+    {
+     "id": "feed:134011390655",
+     "group": "tech",
+     "title": "A soldier made $400,000 betting on Maduro raid. Now he's going on trial.",
+     "summary": "Jury will decide if special forces soldier broke insider trading laws betting on military actions on Polymarket.",
+     "url": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/",
+     "sources": [
+      "Ars Technica"
+     ],
+     "domain": "arstechnica.com",
+     "time": "2026-12-09T21:58:49+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    },
+    {
+     "id": "hn:50823054",
+     "group": "tech",
+     "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+     "summary": "",
+     "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+     "sources": [
+      "Hacker News"
+     ],
+     "domain": "reuters.com",
+     "time": "2026-12-09T21:33:33+07:00",
+     "metric": {
+      "label": "poin HN",
+      "value": 91
+     },
+     "tags": [],
+     "weight": 9,
+     "extra": {
+      "komentar": 115,
+      "diskusi": "https://news.ycombinator.com/item?id=50823054"
+     }
+    },
+    {
+     "id": "feed:617301538091",
+     "group": "tech",
+     "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+     "summary": "Google has launched its own breed of cute little AI helpers.",
+     "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+     "sources": [
+      "TechCrunch"
+     ],
+     "domain": "techcrunch.com",
+     "time": "2026-12-09T21:30:00+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 7,
+     "extra": {}
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "label": "AI & Riset",
+   "note": "Model, paper, dan riset.",
+   "count": 12,
+   "items": [
+    {
+     "id": "feed:704333222153",
+     "group": "ai",
+     "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+     "summary": "",
+     "url": "https://huggingface.co/blog/recall-eval",
+     "sources": [
+      "HF Blog"
+     ],
+     "domain": "huggingface.co",
+     "time": "2026-12-09T07:00:00+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 7,
+     "extra": {}
+    },
+    {
+     "id": "feed:153790204660",
+     "group": "ai",
+     "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+     "summary": "",
+     "url": "https://huggingface.co/blog/allenai/specter3",
+     "sources": [
+      "HF Blog"
+     ],
+     "domain": "huggingface.co",
+     "time": "2026-12-09T03:06:21+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 7,
+     "extra": {}
+    },
+    {
+     "id": "arxiv:2612.13684v1",
+     "group": "ai",
+     "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+     "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness.",
+     "url": "http://arxiv.org/abs/2612.13684v1",
+     "sources": [
+      "arXiv"
+     ],
+     "domain": "arxiv.org",
+     "time": "2026-12-09T01:56:50+07:00",
+     "metric": null,
+     "tags": [
+      "cs.CL"
+     ],
+     "weight": 6,
+     "extra": {
+      "penulis": [
+       "Jiaqi Li",
+       "Yutong Bian",
+       "Yanglin Zhang",
+       "Zihao Wang"
+      ]
+     }
+    },
+    {
+     "id": "arxiv:2612.13678v1",
+     "group": "ai",
+     "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+     "summary": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified.",
+     "url": "http://arxiv.org/abs/2612.13678v1",
+     "sources": [
+      "arXiv"
+     ],
+     "domain": "arxiv.org",
+     "time": "2026-12-09T01:55:21+07:00",
+     "metric": null,
+     "tags": [
+      "cs.CV"
+     ],
+     "weight": 6,
+     "extra": {
+      "penulis": [
+       "Niladri Shekhar Dutt",
+       "Hyeonho Jeong",
+       "Niloy J. Mitra",
+       "Jakub Fiser"
+      ]
+     }
+    },
+    {
+     "id": "arxiv:2612.13675v1",
+     "group": "ai",
+     "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+     "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents.",
+     "url": "http://arxiv.org/abs/2612.13675v1",
+     "sources": [
+      "arXiv"
+     ],
+     "domain": "arxiv.org",
+     "time": "2026-12-09T01:54:25+07:00",
+     "metric": null,
+     "tags": [
+      "cs.AI"
+     ],
+     "weight": 6,
+     "extra": {
+      "penulis": [
+       "Yaoyin Zhang",
+       "Chongjun Tu",
+       "Zhibo Wang",
+       "Wei Cheng"
+      ]
+     }
+    },
+    {
+     "id": "arxiv:2612.13673v1",
+     "group": "ai",
+     "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+     "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf.",
+     "url": "http://arxiv.org/abs/2612.13673v1",
+     "sources": [
+      "arXiv"
+     ],
+     "domain": "arxiv.org",
+     "time": "2026-12-09T01:53:15+07:00",
+     "metric": null,
+     "tags": [
+      "cs.LG"
+     ],
+     "weight": 6,
+     "extra": {
+      "penulis": [
+       "Laurentiu-Georgian Vasilescu",
+       "Ritvik Gupta",
+       "Pavlos Andreadis"
+      ]
+     }
+    },
+    {
+     "id": "arxiv:2612.13667v1",
+     "group": "ai",
+     "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+     "summary": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output.",
+     "url": "http://arxiv.org/abs/2612.13667v1",
+     "sources": [
+      "arXiv"
+     ],
+     "domain": "arxiv.org",
+     "time": "2026-12-09T01:46:57+07:00",
+     "metric": null,
+     "tags": [
+      "cs.LG"
+     ],
+     "weight": 6,
+     "extra": {
+      "penulis": [
+       "Mina Mikhael"
+      ]
+     }
+    },
+    {
+     "id": "arxiv:2612.13660v1",
+     "group": "ai",
+     "title": "Why Does Deep Learning Generalize? Coherent Fitting",
+     "summary": "Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to progress from simple, shared features to finer ones ahead of",
+     "url": "http://arxiv.org/abs/2612.13660v1",
+     "sources": [
+      "arXiv"
+     ],
+     "domain": "arxiv.org",
+     "time": "2026-12-09T01:41:26+07:00",
+     "metric": null,
+     "tags": [
+      "cs.LG"
+     ],
+     "weight": 6,
+     "extra": {
+      "penulis": [
+       "Takuo Hamaguchi"
+      ]
+     }
+    },
+    {
+     "id": "arxiv:2612.13658v1",
+     "group": "ai",
+     "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+     "summary": "Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and disease.",
+     "url": "http://arxiv.org/abs/2612.13658v1",
+     "sources": [
+      "arXiv"
+     ],
+     "domain": "arxiv.org",
+     "time": "2026-12-09T01:40:24+07:00",
+     "metric": null,
+     "tags": [
+      "q-bio.NC"
+     ],
+     "weight": 6,
+     "extra": {
+      "penulis": [
+       "Stephen Kiilu",
+       "Kimberly L. Ray",
+       "Austin J. Leigh",
+       "Franco Pestilli"
+      ]
+     }
+    },
+    {
+     "id": "arxiv:2612.13657v1",
+     "group": "ai",
+     "title": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
+     "summary": "Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the kinematics used to define the signal regions.",
+     "url": "http://arxiv.org/abs/2612.13657v1",
+     "sources": [
+      "arXiv"
+     ],
+     "domain": "arxiv.org",
+     "time": "2026-12-09T01:38:55+07:00",
+     "metric": null,
+     "tags": [
+      "hep-ph"
+     ],
+     "weight": 6,
+     "extra": {
+      "penulis": [
+       "Yong Sheng Koay",
+       "Thorsten Glüsenkamp",
+       "Stefano Moretti",
+       "Prashant Singh"
+      ]
+     }
+    },
+    {
+     "id": "arxiv:2612.13650v1",
+     "group": "ai",
+     "title": "When Early Offline Evaluation Rejects Better Conversion Models",
+     "summary": "Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving. Such comparisons favor the model with lower average logits on the pending conversions.",
+     "url": "http://arxiv.org/abs/2612.13650v1",
+     "sources": [
+      "arXiv"
+     ],
+     "domain": "arxiv.org",
+     "time": "2026-12-09T01:35:04+07:00",
+     "metric": null,
+     "tags": [
+      "cs.LG"
+     ],
+     "weight": 6,
+     "extra": {
+      "penulis": [
+       "Zhe Dong"
+      ]
+     }
+    },
+    {
+     "id": "arxiv:2612.13645v1",
+     "group": "ai",
+     "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+     "summary": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures.",
+     "url": "http://arxiv.org/abs/2612.13645v1",
+     "sources": [
+      "arXiv"
+     ],
+     "domain": "arxiv.org",
+     "time": "2026-12-09T01:28:55+07:00",
+     "metric": null,
+     "tags": [
+      "cs.AI"
+     ],
+     "weight": 6,
+     "extra": {
+      "penulis": [
+       "Sweta Jena",
+       "Shruthi Muthukumar",
+       "Adithya Casichetty Addepalli",
+       "Likhit Bhogadi"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sains",
+   "label": "Sains & Antariksa",
+   "note": "Temuan dan misi.",
+   "count": 9,
+   "items": [
+    {
+     "id": "feed:322177116603",
+     "group": "sains",
+     "title": "NASA's EXCITE Balloon Mission Ready for Antarctic Flight",
+     "summary": "NASA's EXCITE scientific balloon mission has completed preparations for a multiday flight from Antarctica.",
+     "url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/",
+     "sources": [
+      "NASA"
+     ],
+     "domain": "science.nasa.gov",
+     "time": "2026-12-09T22:37:07+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 7,
+     "extra": {}
+    },
+    {
+     "id": "feed:653611341685",
+     "group": "sains",
+     "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
+     "summary": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains.",
+     "url": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
+     "sources": [
+      "SpaceNews"
+     ],
+     "domain": "spacenews.com",
+     "time": "2026-12-09T21:00:00+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 6,
+     "extra": {}
+    },
+    {
+     "id": "feed:135528340887",
+     "group": "sains",
+     "title": "APOD: 2026 December 9 - Gaia Discovers Thousands of Potential Exoplanets",
+     "summary": "APOD Science APOD APOD: 2026 December 9 - Gaia Today's APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+     "sources": [
+      "NASA"
+     ],
+     "domain": "science.nasa.gov",
+     "time": "2026-12-09T12:05:00+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 7,
+     "extra": {}
+    },
+    {
+     "id": "feed:130962453362",
+     "group": "sains",
+     "title": "Hunting for Hidden Fires in the Amazon",
+     "summary": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
+     "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+     "sources": [
+      "NASA"
+     ],
+     "domain": "science.nasa.gov",
+     "time": "2026-12-09T12:01:00+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 7,
+     "extra": {}
+    },
+    {
+     "id": "feed:887271522153",
+     "group": "sains",
+     "title": "Perseverance Update: When Hearing Hoofbeats, Think Zebras",
+     "summary": "Written by Hayley O'Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the \"Arathusa\" outcrop.",
+     "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
+     "sources": [
+      "NASA"
+     ],
+     "domain": "science.nasa.gov",
+     "time": "2026-12-09T09:03:37+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 7,
+     "extra": {}
+    },
+    {
+     "id": "feed:889106984098",
+     "group": "sains",
+     "title": "Breakthrough 'metalens' tech could transform medicine - and your phone",
+     "summary": "",
+     "url": "https://www.nature.com/articles/d41586-026-03962-8",
+     "sources": [
+      "Nature"
+     ],
+     "domain": "nature.com",
+     "time": "2026-12-09T07:00:00+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:626364253439",
+     "group": "sains",
+     "title": "China is the global leader in clinical trials - and it's changing what drugs get made",
+     "summary": "",
+     "url": "https://www.nature.com/articles/d41586-026-03918-y",
+     "sources": [
+      "Nature"
+     ],
+     "domain": "nature.com",
+     "time": "2026-12-09T07:00:00+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:562765466993",
+     "group": "sains",
+     "title": "Humanoid robots have achieved a surgical first - what comes next?",
+     "summary": "",
+     "url": "https://www.nature.com/articles/d41586-026-03786-6",
+     "sources": [
+      "Nature"
+     ],
+     "domain": "nature.com",
+     "time": "2026-12-09T07:00:00+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    },
+    {
+     "id": "feed:326251527618",
+     "group": "sains",
+     "title": "'There's a lot of fear': inside the AI shake-up of computer-science education",
+     "summary": "",
+     "url": "https://www.nature.com/articles/d41586-026-03956-6",
+     "sources": [
+      "Nature"
+     ],
+     "domain": "nature.com",
+     "time": "2026-12-09T07:00:00+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 9,
+     "extra": {}
+    }
+   ]
+  },
+  {
+   "id": "repo",
+   "label": "Repo & Tools",
+   "note": "Proyek yang baru naik.",
+   "count": 7,
+   "items": [
+    {
+     "id": "gh:tiann/iDroid",
+     "group": "repo",
+     "title": "tiann/iDroid",
+     "summary": "",
+     "url": "https://github.com/tiann/iDroid",
+     "sources": [
+      "GitHub"
+     ],
+     "domain": "github.com",
+     "time": "2026-12-09T12:52:57Z",
+     "metric": {
+      "label": "bintang",
+      "value": 654
+     },
+     "tags": [
+      "C++"
+     ],
+     "weight": 7,
+     "extra": {}
+    },
+    {
+     "id": "gh:bunnymarcus/nano-banana-3-api",
+     "group": "repo",
+     "title": "bunnymarcus/nano-banana-3-api",
+     "summary": "🍌👉 Nano Banana 3 API - Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
+     "url": "https://github.com/bunnymarcus/nano-banana-3-api",
+     "sources": [
+      "GitHub"
+     ],
+     "domain": "github.com",
+     "time": "2026-12-08T20:33:54Z",
+     "metric": {
+      "label": "bintang",
+      "value": 800
+     },
+     "tags": [
+      "Python"
+     ],
+     "weight": 7,
+     "extra": {}
+    },
+    {
+     "id": "gh:weightspacelabs/theta",
+     "group": "repo",
+     "title": "weightspacelabs/theta",
+     "summary": "Theta - a foundation model of neural networks",
+     "url": "https://github.com/weightspacelabs/theta",
+     "sources": [
+      "GitHub"
+     ],
+     "domain": "github.com",
+     "time": "2026-12-08T11:59:52Z",
+     "metric": {
+      "label": "bintang",
+      "value": 339
+     },
+     "tags": [
+      "Python"
+     ],
+     "weight": 7,
+     "extra": {}
+    },
+    {
+     "id": "gh:erkamyaman/sleepytoken",
+     "group": "repo",
+     "title": "erkamyaman/sleepytoken",
+     "summary": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+     "url": "https://github.com/erkamyaman/sleepytoken",
+     "sources": [
+      "GitHub"
+     ],
+     "domain": "github.com",
+     "time": "2026-12-08T11:07:44Z",
+     "metric": {
+      "label": "bintang",
+      "value": 445
+     },
+     "tags": [
+      "Rust"
+     ],
+     "weight": 7,
+     "extra": {}
+    },
+    {
+     "id": "gh:RitOnchain/awesome-claude-trading",
+     "group": "repo",
+     "title": "RitOnchain/awesome-claude-trading",
+     "summary": "Curated list of awesome Claude trading resources.",
+     "url": "https://github.com/RitOnchain/awesome-claude-trading",
+     "sources": [
+      "GitHub"
+     ],
+     "domain": "github.com",
+     "time": "2026-12-08T10:52:45Z",
+     "metric": {
+      "label": "bintang",
+      "value": 2987
+     },
+     "tags": [
+      "Python"
+     ],
+     "weight": 7,
+     "extra": {}
+    },
+    {
+     "id": "gh:veristack-ai/synthetic-test-documents-api-javascript",
+     "group": "repo",
+     "title": "veristack-ai/synthetic-test-documents-api-javascript",
+     "summary": "Node.js client and examples for the Veristack synthetic document API: generate fictional, watermarked test IDs and passports for KYC and QA automation. Zero dependencies.",
+     "url": "https://github.com/veristack-ai/synthetic-test-documents-api-javascript",
+     "sources": [
+      "GitHub"
+     ],
+     "domain": "github.com",
+     "time": "2026-12-08T00:44:29Z",
+     "metric": {
+      "label": "bintang",
+      "value": 240
+     },
+     "tags": [
+      "JavaScript"
+     ],
+     "weight": 7,
+     "extra": {
+      "lainnya": [
+       {
+        "source": "GitHub",
+        "url": "https://github.com/veristack-ai/face-recognition-api-javascript",
+        "title": "veristack-ai/face-recognition-api-javascript"
+       }
+      ]
+     }
+    },
+    {
+     "id": "gh:veristack-ai/id-document-verification-api-python",
+     "group": "repo",
+     "title": "veristack-ai/id-document-verification-api-python",
+     "summary": "Python client and scripts for the Veristack ID document verification API: OCR, MRZ and barcode reading, document liveness, ID + selfie verification and CSV batch export.",
+     "url": "https://github.com/veristack-ai/id-document-verification-api-python",
+     "sources": [
+      "GitHub"
+     ],
+     "domain": "github.com",
+     "time": "2026-12-08T00:44:13Z",
+     "metric": {
+      "label": "bintang",
+      "value": 240
+     },
+     "tags": [
+      "Python",
+      "JavaScript"
+     ],
+     "weight": 7,
+     "extra": {
+      "lainnya": [
+       {
+        "source": "GitHub",
+        "url": "https://github.com/veristack-ai/id-document-verification-api-javascript",
+        "title": "veristack-ai/id-document-verification-api-javascript"
+       },
+       {
+        "source": "GitHub",
+        "url": "https://github.com/veristack-ai/face-recognition-api-python",
+        "title": "veristack-ai/face-recognition-api-python"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "tulisan",
+   "label": "Tulisan",
+   "note": "Esai dan catatan panjang.",
+   "count": 5,
+   "items": [
+    {
+     "id": "feed:39939433402",
+     "group": "tulisan",
+     "title": "datasette 1.0a48",
+     "summary": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR .",
+     "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+     "sources": [
+      "Simon Willison"
+     ],
+     "domain": "simonwillison.net",
+     "time": "2026-12-09T12:52:48+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    },
+    {
+     "id": "feed:260960268167",
+     "group": "tulisan",
+     "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+     "summary": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network.",
+     "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+     "sources": [
+      "Simon Willison"
+     ],
+     "domain": "simonwillison.net",
+     "time": "2026-12-09T11:01:29+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {}
+    },
+    {
+     "id": "feed:505659518458",
+     "group": "tulisan",
+     "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+     "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond.",
+     "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+     "sources": [
+      "Krebs on Security"
+     ],
+     "domain": "krebsonsecurity.com",
+     "time": "2026-12-09T07:42:14+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 7,
+     "extra": {}
+    },
+    {
+     "id": "feed:293554766581",
+     "group": "tulisan",
+     "title": "The Datasette JSON API (Datasette Advent Day 8)",
+     "summary": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data.",
+     "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+     "sources": [
+      "Simon Willison"
+     ],
+     "domain": "simonwillison.net",
+     "time": "2026-12-09T06:58:28+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 8,
+     "extra": {
+      "lainnya": [
+       {
+        "source": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/7/llm/",
+        "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)"
+       }
+      ]
+     }
+    },
+    {
+     "id": "feed:960572017639",
+     "group": "tulisan",
+     "title": "Paradoxes Of Prescriptivism",
+     "summary": "",
+     "url": "https://www.astralcodexten.com/p/paradoxes-of-prescriptivism",
+     "sources": [
+      "Astral Codex Ten"
+     ],
+     "domain": "astralcodexten.com",
+     "time": "2026-12-09T06:45:44+07:00",
+     "metric": null,
+     "tags": [],
+     "weight": 6,
+     "extra": {}
+    }
+   ]
+  }
+ ],
+ "narrative": [
+  {
+   "body": "AfD resmi mengambil kendali Sachsen-Anhalt dan memicu kritik keras terhadap Kanselir Merz, sementara pendukung Hezbollah memblokir jalan di Lebanon dan penambang Venezuela yang sempat diculik muncul lagi setelah 48 jam."
+  },
+  {
+   "body": "Iran mengumumkan penutupan nasional karena lonjakan flu dan kelangkaan bahan bakar, bersamaan dengan pertanyaan soal relevansi OPEC dan taruhan bahwa tembaga akan bangkit setelah aksi jual saham AI."
+  },
+  {
+   "body": "Di teknologi, Vevo menutup layanan dan Chamath Palihapitiya bertaruh Arizona menjadi pusat data AI berikutnya, sedangkan riset AI ramai soal cara mengukur memori, persuasi, dan negosiasi agen."
+  },
+  {
+   "body": "Angka menonjol: repo awesome-claude-trading mencetak 2.987 bintang dan proyek google/anneal menembus 608 poin di Hacker News, dari total 76 kejadian hari ini."
+  }
+ ],
+ "highlights": [
+  {
+   "group": "dunia",
+   "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+   "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+   "why": "2 sumber, BBC World"
+  },
+  {
+   "group": "tech",
+   "title": "Vevo is shutting down",
+   "url": "https://www.theverge.com/entertainment/1052757/vevo-shutting-down-2027",
+   "why": "2 sumber, The Verge"
+  },
+  {
+   "group": "bisnis",
+   "title": "Iran orders nationwide shutdown amid flu surge and fuel shortages",
+   "url": "https://www.cnbc.com/2026/12/09/iran-shutdown-flu-fuel-shortage.html",
+   "why": "2 sumber, CNBC Markets"
+  },
+  {
+   "group": "dunia",
+   "title": "Hezbollah supporters block roads in latest protest",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/hezbollah-supporters-block-roads-in-latest-protest?traffic_source=rss",
+   "why": "2 sumber, Al Jazeera"
+  },
+  {
+   "group": "tech",
+   "title": "Anneal - Formal verification for Rust programs in Lean 4",
+   "url": "https://github.com/google/anneal",
+   "why": "608 poin HN, Hacker News"
+  },
+  {
+   "group": "repo",
+   "title": "RitOnchain/awesome-claude-trading",
+   "url": "https://github.com/RitOnchain/awesome-claude-trading",
+   "why": "2987 bintang, GitHub"
+  }
+ ]
+}
