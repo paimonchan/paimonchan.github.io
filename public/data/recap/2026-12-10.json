@@ -1,0 +1,1517 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T23:31:11+07:00",
+  "total": 76,
+  "sources": [
+    "Al Jazeera",
+    "Antara",
+    "Ars Technica",
+    "Astral Codex Ten",
+    "BBC World",
+    "Bloomberg",
+    "CNBC Markets",
+    "CNN Indonesia",
+    "GitHub",
+    "HF Blog",
+    "HF Daily Papers",
+    "Hacker News",
+    "NASA",
+    "NYT World",
+    "Nature",
+    "Simon Willison",
+    "SpaceNews",
+    "TechCrunch",
+    "The Verge",
+    "arXiv"
+  ],
+  "groups": [
+    {
+      "id": "dunia",
+      "label": "Dunia",
+      "note": "Peristiwa internasional dari kantor berita utama.",
+      "count": 12,
+      "items": [
+        {
+          "id": "feed:660410417426",
+          "group": "dunia",
+          "title": "Germany's far-right AfD now has a state government: What's next?",
+          "summary": "Resentment and deprivation are cited as factors driving Germany's far-right surge, experts say.",
+          "url": "https://www.aljazeera.com/news/2026/12/10/germanys-far-right-afd-now-has-a-state-government-whats-next?traffic_source=rss",
+          "sources": [
+            "Al Jazeera",
+            "NYT World"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-10T21:12:10+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "NYT World",
+                "url": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
+                "title": "The Far Right AfD's Win in Germany Rattles Europe"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:167609809484",
+          "group": "dunia",
+          "title": "Live Updates: Eisenkot Makes His Case to Israel's Parliament Before Vote on New Government",
+          "summary": "Gadi Eisenkot, the opposition leader, told lawmakers he would \"change the direction in which the country is racing\" before a vote that would clear the way for him to replace Benjamin Netanyahu, who defended his record as prime minister.",
+          "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+          "sources": [
+            "NYT World"
+          ],
+          "domain": "nytimes.com",
+          "time": "2026-12-10T23:30:19+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:69832718090",
+          "group": "dunia",
+          "title": "Canada Will Create Its First Foreign Spy Agency, Carney Says",
+          "summary": "The move is part of a plan to modernize the country's ability to collect intelligence at home and abroad as its relationship with the United States sours.",
+          "url": "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html",
+          "sources": [
+            "NYT World"
+          ],
+          "domain": "nytimes.com",
+          "time": "2026-12-10T23:26:56+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:666462085047",
+          "group": "dunia",
+          "title": "Here's the latest.",
+          "summary": "",
+          "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/heres-the-latest",
+          "sources": [
+            "NYT World"
+          ],
+          "domain": "nytimes.com",
+          "time": "2026-12-10T23:14:20+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:698839100102",
+          "group": "dunia",
+          "title": "ChatGPT spots man is having stroke in chat about tech support",
+          "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
+          "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+          "sources": [
+            "BBC World"
+          ],
+          "domain": "bbc.co.uk",
+          "time": "2026-12-10T23:09:02+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
+          "extra": {}
+        },
+        {
+          "id": "feed:180721451960",
+          "group": "dunia",
+          "title": "UK blocks visitor visas for Eritreans over refusal to 'take back' deportees",
+          "summary": "'Let this stand as a warning to other countries,' British Home Secretary Shabana Mahmood says about the ban.",
+          "url": "https://www.aljazeera.com/news/2026/12/10/uk-blocks-visitor-visas-for-eritreans-over-refusal-to-take-back-deportees?traffic_source=rss",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-10T22:55:26+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:429991585885",
+          "group": "dunia",
+          "title": "Eisenkot compromises on ultra-Orthodox military service in a coalition deal.",
+          "summary": "Israeli ultra-Orthodox protesters gathered in Jerusalem to demonstrate against military conscription among members of their community, in 2025.",
+          "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-compromises-on-ultra-orthodox-military-service-in-coalition-deal",
+          "sources": [
+            "NYT World"
+          ],
+          "domain": "nytimes.com",
+          "time": "2026-12-10T22:50:38+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:773808664814",
+          "group": "dunia",
+          "title": "CENTCOM chief's secret note shows how badly US got Iran war planning wrong",
+          "summary": "Memo reveals that sheer military superiority does not always lead to victory, nor can it predict political outcomes.",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/10/centcom-chiefs-secret-note-reveals-how-us-got-iran-war-planning-all-wrong?traffic_source=rss",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-10T22:43:29+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:56083823319",
+          "group": "dunia",
+          "title": "U.K. Bans Travel Visas for Eritreans Over Deportation Dispute",
+          "summary": "The visa ban is the first that Britain has imposed on an entire country. A cabinet minister said the African nation had refused to take back failed asylum seekers.",
+          "url": "https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html",
+          "sources": [
+            "NYT World"
+          ],
+          "domain": "nytimes.com",
+          "time": "2026-12-10T22:43:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:978367736784",
+          "group": "dunia",
+          "title": "Deadly Russian air strike hits northern Ukraine shopping centre",
+          "summary": "A Russian air attack on a shopping centre in the northern Ukrainian city of Chernihiv has killed at least one person.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/deadly-russian-air-strike-hits-northern-ukraine-shopping-centre?traffic_source=rss",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-10T22:41:14+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:14689107830",
+          "group": "dunia",
+          "title": "Qatar forecasts $5.4bn budget deficit as Iran war hits revenue",
+          "summary": "Qatar expects a $5.4bn budget deficit in 2027 due to conflicts in the Middle East and the Strait of Hormuz blockade.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/qatar-forecasts-5-4bn-budget-deficit-as-iran-war-hits-revenue?traffic_source=rss",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-10T22:36:52+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/12/10/qatar-targets-expanded-budget-deficit-in-2027-as-iran-war-hits-revenue?traffic_source=rss",
+                "title": "Qatar targets expanded budget deficit in 2027 as Iran war hits revenue"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:138862049962",
+          "group": "dunia",
+          "title": "How Assad weaponised sport",
+          "summary": "Two years since Assad's fall: how the regime weaponised sport over more than half a century of rule.",
+          "url": "https://www.aljazeera.com/video/game-theory/2026/12/10/how-assad-weaponised-sport?traffic_source=rss",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-10T22:28:27+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "indonesia",
+      "label": "Indonesia",
+      "note": "Berita dalam negeri.",
+      "count": 10,
+      "items": [
+        {
+          "id": "feed:219209610490",
+          "group": "indonesia",
+          "title": "Menteri PANRB: AI bantu evaluasi, keputusan tetap di tangan manusia",
+          "summary": "Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi Rini Widyantini menegaskan pemanfaatan kecerdasan",
+          "url": "https://www.antaranews.com/berita/5913639/menteri-panrb-ai-bantu-evaluasi-keputusan-tetap-di-tangan-manusia",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-10T23:27:08+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:361027611649",
+          "group": "indonesia",
+          "title": "DPR AS setujui larangan transaksi saham bagi presiden, legislator",
+          "summary": "Dewan Perwakilan Rakyat (DPR) Amerika Serikat telah mengesahkan Undang-Undang Larangan Perdagangan Saham oleh Orang",
+          "url": "https://www.antaranews.com/berita/5913635/dpr-as-setujui-larangan-transaksi-saham-bagi-presiden-legislator",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-10T23:26:34+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:94564117092",
+          "group": "indonesia",
+          "title": "Klasemen Super League: Persita Tangerang tempati posisi pertama",
+          "summary": "Persita Tangerang menempati posisi pertama klasemen sementara BRI Super League setelah rampungnya sebagian besar",
+          "url": "https://www.antaranews.com/berita/5913631/klasemen-super-league-persita-tangerang-tempati-posisi-pertama",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-10T23:22:42+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:685662851239",
+          "group": "indonesia",
+          "title": "Klasemen ASEAN Club Championship usai Persib Dihajar Lion City",
+          "summary": "Persib Bandung kalah 0-3 dari Lion City Sailors di ACC. Hasil ini membuat Persib tertahan di posisi kedua Grup B dengan 6 poin.",
+          "url": "https://www.cnnindonesia.com/olahraga/20261210225233-142-1437421/klasemen-asean-club-championship-usai-persib-dihajar-lion-city",
+          "sources": [
+            "CNN Indonesia"
+          ],
+          "domain": "cnnindonesia.com",
+          "time": "2026-12-10T23:21:58+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "CNN Indonesia",
+                "url": "https://www.cnnindonesia.com/olahraga/20261210194203-142-1437383/hasil-asean-club-2-gol-indah-persib-dianulir-lion-city-pesta-3-0",
+                "title": "Hasil ASEAN Club: 2 Gol Indah Persib Dianulir, Lion City Pesta 3-0"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:482008757159",
+          "group": "indonesia",
+          "title": "Local Heroes BRI Akuisisi 15 Ribu Lebih Nasabah, Himpun Dana Rp1,6 T",
+          "summary": "PT Bank Rakyat Indonesia (Persero) Tbk atau BRI mencatat program Local Heroes berhasil mengakuisisi sebanyak 15.951 nasabah sejak diluncurkan pada akhir 2025.",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261210195954-78-1437389/local-heroes-bri-akuisisi-15-ribu-lebih-nasabah-himpun-dana-rp16-t",
+          "sources": [
+            "CNN Indonesia"
+          ],
+          "domain": "cnnindonesia.com",
+          "time": "2026-12-10T23:21:47+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:872919966810",
+          "group": "indonesia",
+          "title": "Harga ponsel dan PC diperkirakan naik tahun depan",
+          "summary": "Perusahaan intelijen pasar International Data Corporation (IDC) memperkirakan harga ponsel pintar dan komputer",
+          "url": "https://www.antaranews.com/berita/5913627/harga-ponsel-dan-pc-diperkirakan-naik-tahun-depan",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-10T23:20:08+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:194164169624",
+          "group": "indonesia",
+          "title": "Kemenag luncurkan modul pendidikan antikorupsi bagi guru madrasah",
+          "summary": "Kementerian Agama meluncurkan modul pendidikan antikorupsi bagi guru madrasah sebagai upaya menanamkan nilai integritas",
+          "url": "https://www.antaranews.com/berita/5913623/kemenag-luncurkan-modul-pendidikan-antikorupsi-bagi-guru-madrasah",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-10T23:19:46+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:349010612307",
+          "group": "indonesia",
+          "title": "Tolic: Jadwal padat pengaruhi kekalahan Persib dari Lion City Sailors",
+          "summary": "Pelatih Persib Bandung Igor Tolic menyebut padatnya jadwal pertandingan menjadi salah satu faktor yang memengaruhi",
+          "url": "https://www.antaranews.com/berita/5913619/tolic-jadwal-padat-pengaruhi-kekalahan-persib-dari-lion-city-sailors",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-10T23:18:46+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "Antara",
+                "url": "https://www.antaranews.com/berita/5913567/persib-bandung-telan-kekalahan-0-3-dari-lion-city-sailors",
+                "title": "Persib Bandung telan kekalahan 0-3 dari Lion City Sailors"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:237576481818",
+          "group": "indonesia",
+          "title": "Parlemen Korsel sepakat makzulkan Ketua MA Joo Hee-de",
+          "summary": "Majelis Nasional Korea Selatan, Kamis, menyetujui mosi pemakzulan Ketua Mahkamah Agung Jo Hee-de sebagaimana diusulkan",
+          "url": "https://www.antaranews.com/berita/5913615/parlemen-korsel-sepakat-makzulkan-ketua-ma-joo-hee-de",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-10T23:17:47+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:597533259092",
+          "group": "indonesia",
+          "title": "Muhaimin: Tak boleh akses ekonomi hanya bergulir pada pengusaha besar",
+          "summary": "Menteri Koordinator Bidang Pemberdayaan Masyarakat (Menko PM) Abdul Muhaimin Iskandar menekankan pentingnya",
+          "url": "https://www.antaranews.com/berita/5913611/muhaimin-tak-boleh-akses-ekonomi-hanya-bergulir-pada-pengusaha-besar",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-10T23:17:40+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "bisnis",
+      "label": "Bisnis & Pasar",
+      "note": "Pasar, perusahaan, ekonomi.",
+      "count": 7,
+      "items": [
+        {
+          "id": "feed:628824872248",
+          "group": "bisnis",
+          "title": "Dow drops 1,000 points as sell-off intensifies on AI buildout and interest rate worries: Live updates",
+          "summary": "Stocks fell on Thursday after the latest consumer price index report showed inflation remains elevated, putting more pressure on the Federal Reserve to act in the new year.",
+          "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+          "sources": [
+            "CNBC Markets"
+          ],
+          "domain": "cnbc.com",
+          "time": "2026-12-10T23:28:43+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:311768761905",
+          "group": "bisnis",
+          "title": "Odd Lots: Bloomberg's Chief US Economist on a New Way to Track Inflation",
+          "summary": "Last month, Bloomberg Economics released the Bloomberg Price Project - a newly-created index that tracks inflation. Bloomberg's Chief US Economist Anna Wong joins Joe Weisenthal and Tracy Alloway on the Odd Lots podcast to discuss how the",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-10/bloomberg-s-chief-us-economist-on-new-inflation-tracker-video",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-10T23:24:02+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:519479295048",
+          "group": "bisnis",
+          "title": "Stocks making the biggest moves Thursday: Broadcom, Adobe, Target & more",
+          "summary": "Follow along as CNBC highlights the biggest moves in the stock market.",
+          "url": "https://www.cnbc.com/2026/12/10/stocks-moving-the-most-today-live-updates.html",
+          "sources": [
+            "CNBC Markets"
+          ],
+          "domain": "cnbc.com",
+          "time": "2026-12-10T23:23:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:686591158328",
+          "group": "bisnis",
+          "title": "Neocloud Operators Drop on Nscale News; Birkenstock Falls on Forecast | Stock Movers",
+          "summary": "On this episode of Stock Movers: - Shares of neocloud operators drop after Bloomberg News reported that Nscale is facing financing challenges, pulling out of a deal to buy software startup Anyscale following delays in a crucial credit",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-10/neocloud-operators-drop-birkenstock-falls-on-forecast-video",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-10T23:13:52+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:686416435756",
+          "group": "bisnis",
+          "title": "Expect 'Pause in January' from Fed, Says Tani Fukui",
+          "summary": "It's clear the majority of the FOMC has run out of patience with persistently elevated inflation. In addition to December's unanimous hike, almost half of the committee - just a hair short of majority - forecast 75 basis points of further",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-10/expect-pause-in-january-from-fed-says-tani-fukui-video",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-10T23:12:11+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:270907218080",
+          "group": "bisnis",
+          "title": "Inside Wealth: Wealthy New Yorkers could face a nearly 55% tax rate under Mamdani's plan",
+          "summary": "Emboldened by the midterm elections, New York Governor Kathy Hochul and New York City Mayor Zohran Mamdani are proposing new tax hikes on the wealthy.",
+          "url": "https://www.cnbc.com/2026/12/10/wealthy-new-yorkers-could-face-a-nearly-55percent-tax-rate.html",
+          "sources": [
+            "CNBC Markets"
+          ],
+          "domain": "cnbc.com",
+          "time": "2026-12-10T23:11:31+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:430365956270",
+          "group": "bisnis",
+          "title": "Trump wants the world's lowest interest rates. Here's how Switzerland is staying at zero",
+          "summary": "The Swiss National Bank held its key interest rate at 0% in its final monetary policy decision of 2026.",
+          "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
+          "sources": [
+            "CNBC Markets"
+          ],
+          "domain": "cnbc.com",
+          "time": "2026-12-10T23:11:12+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "label": "Tech",
+      "note": "Produk, industri, dan diskusi teknis.",
+      "count": 14,
+      "items": [
+        {
+          "id": "hn:50828924",
+          "group": "tech",
+          "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+          "summary": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
+          "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+          "sources": [
+            "Hacker News",
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2026-12-10T04:12:15+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 313
+          },
+          "tags": [],
+          "weight": 11,
+          "extra": {
+            "komentar": 74,
+            "diskusi": "https://news.ycombinator.com/item?id=50828924",
+            "lainnya": [
+              {
+                "source": "Ars Technica",
+                "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+                "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:873458398901",
+          "group": "tech",
+          "title": "The 2027 Rivian R2 is the best SUV we've driven this year",
+          "summary": "The electric midsize SUV goes right to the head of the pack.",
+          "url": "https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2026-12-10T23:19:39+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:332870720973",
+          "group": "tech",
+          "title": "I wore Google's trendy new AI glasses for a week",
+          "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops",
+          "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+          "sources": [
+            "The Verge"
+          ],
+          "domain": "theverge.com",
+          "time": "2026-12-10T23:17:04+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:517383501524",
+          "group": "tech",
+          "title": "Baseus' solar-powered dash cam watches your parked car for two weeks, inside and out",
+          "summary": "Last year, Baseus introduced a dash cam designed to record incidents outside your vehicle while it was left parked and unattended for an extended period of time.",
+          "url": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
+          "sources": [
+            "The Verge"
+          ],
+          "domain": "theverge.com",
+          "time": "2026-12-10T23:06:59+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:501694313542",
+          "group": "tech",
+          "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
+          "summary": "Meta video editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.",
+          "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+          "sources": [
+            "TechCrunch"
+          ],
+          "domain": "techcrunch.com",
+          "time": "2026-12-10T23:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:183044533577",
+          "group": "tech",
+          "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+          "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+          "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+          "sources": [
+            "TechCrunch"
+          ],
+          "domain": "techcrunch.com",
+          "time": "2026-12-10T23:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:27739371013",
+          "group": "tech",
+          "title": "Logitech's Pro X2 Superstrike is a great PC gaming gift that's $50 off",
+          "summary": "The G Pro X2 Superstrike from Logitech is one of the coolest gaming mice around, though its understated design doesn't really tease at what makes it special.",
+          "url": "https://www.theverge.com/gadgets/1053642/logitech-superstrike-mouse-pebblebee-hoto-deal-sale",
+          "sources": [
+            "The Verge"
+          ],
+          "domain": "theverge.com",
+          "time": "2026-12-10T22:58:54+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:696874511765",
+          "group": "tech",
+          "title": "Meet the man who designed Anthropic's wild corporate structure",
+          "summary": "Today, I'm talking with Noah Feldman, the Harvard Law professor who helped design Anthropic's extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single",
+          "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+          "sources": [
+            "The Verge"
+          ],
+          "domain": "theverge.com",
+          "time": "2026-12-10T22:22:40+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:323133106275",
+          "group": "tech",
+          "title": "Sunflower's AI email app is designed to make your inbox a calmer place",
+          "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+          "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+          "sources": [
+            "TechCrunch"
+          ],
+          "domain": "techcrunch.com",
+          "time": "2026-12-10T22:20:13+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:760850384432",
+          "group": "tech",
+          "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
+          "summary": "Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons.",
+          "url": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2026-12-10T22:15:14+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:70698951456",
+          "group": "tech",
+          "title": "The Verge's 2026 holiday gift guide for travelers",
+          "summary": "Everyone has that traveler in their life. That person who feels more at home on a 14-hour train ride than a quiet Sunday on the couch. They speak multiple languages, have a gut like a goat, and make friends wherever they go.",
+          "url": "https://www.theverge.com/gadgets/1021917/best-gifts-for-travelers-2026",
+          "sources": [
+            "The Verge"
+          ],
+          "domain": "theverge.com",
+          "time": "2026-12-10T22:00:25+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:906341090941",
+          "group": "tech",
+          "title": "Eric Schmidt bought a nearly bankrupt rocket company-now it has a $7 billion backlog",
+          "summary": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\"",
+          "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2026-12-10T22:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:549806708859",
+          "group": "tech",
+          "title": "Nscale's Anthropic data center on hold as Nvidia's austerity bites",
+          "summary": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.",
+          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+          "sources": [
+            "TechCrunch"
+          ],
+          "domain": "techcrunch.com",
+          "time": "2026-12-10T21:58:02+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:669523579409",
+          "group": "tech",
+          "title": "How do you capture a data center?",
+          "summary": "A few years ago - before data centers were the hot-button issue they are now - I saw photographs of these enormous gray boxes coming out of Loudoun County, Virginia. The images were striking, beautiful, strange.",
+          "url": "https://www.theverge.com/tech/1048448/data-center-photography-stephen-voss",
+          "sources": [
+            "The Verge"
+          ],
+          "domain": "theverge.com",
+          "time": "2026-12-10T21:36:58+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "label": "AI & Riset",
+      "note": "Model, paper, dan riset.",
+      "count": 12,
+      "items": [
+        {
+          "id": "arxiv:2612.15467v1",
+          "group": "ai",
+          "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+          "summary": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks.",
+          "url": "http://arxiv.org/abs/2612.15467v1",
+          "sources": [
+            "arXiv",
+            "HF Daily Papers"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-10T01:50:22+07:00",
+          "metric": {
+            "label": "upvote",
+            "value": 2
+          },
+          "tags": [
+            "cs.LG"
+          ],
+          "weight": 8,
+          "extra": {
+            "penulis": [
+              "Yongjun He",
+              "Boran Han",
+              "Annan Yu",
+              "Yu Huang"
+            ],
+            "lainnya": [
+              {
+                "source": "HF Daily Papers",
+                "url": "https://huggingface.co/papers/2612.13385",
+                "title": "Scaling Looped Language Models: Regularization and Efficiency in Depth"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:401158275880",
+          "group": "ai",
+          "title": "Training the next Olmo with Google Cloud TPUs",
+          "summary": "",
+          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "sources": [
+            "HF Blog"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-12-10T22:05:52+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:299946275323",
+          "group": "ai",
+          "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "summary": "",
+          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+          "sources": [
+            "HF Blog"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-12-10T16:18:08+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:749603927373",
+          "group": "ai",
+          "title": "Phonon TTS now speaks 15 languages",
+          "summary": "",
+          "url": "https://huggingface.co/blog/phonon-15-languages",
+          "sources": [
+            "HF Blog"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-12-10T07:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:755389666007",
+          "group": "ai",
+          "title": "Accelerating Color's beta development with open models",
+          "summary": "",
+          "url": "https://huggingface.co/blog/color-speech",
+          "sources": [
+            "HF Blog"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-12-10T07:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:652213596327",
+          "group": "ai",
+          "title": "Open, Standardized Reporting for the EU AI Office's Harmful Manipulation Evaluations",
+          "summary": "",
+          "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+          "sources": [
+            "HF Blog"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-12-10T07:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:100940383916",
+          "group": "ai",
+          "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "summary": "",
+          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+          "sources": [
+            "HF Blog"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-12-10T02:14:53+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "arxiv:2612.15491v1",
+          "group": "ai",
+          "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+          "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation.",
+          "url": "http://arxiv.org/abs/2612.15491v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-10T01:59:52+07:00",
+          "metric": null,
+          "tags": [
+            "cs.LG"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Yunjae Won",
+              "Hyeonbin Hwang",
+              "Minjoon Seo",
+              "Seong Joon Oh"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.15488v1",
+          "group": "ai",
+          "title": "On the science of autonomous research and discovery I",
+          "summary": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks.",
+          "url": "http://arxiv.org/abs/2612.15488v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-10T01:59:03+07:00",
+          "metric": null,
+          "tags": [
+            "cs.AI"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Tianze Jiang",
+              "Dayal Singh Kalra",
+              "Dhruva Karkada",
+              "Ethan Lake"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.15487v1",
+          "group": "ai",
+          "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+          "summary": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video.",
+          "url": "http://arxiv.org/abs/2612.15487v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-10T01:58:34+07:00",
+          "metric": null,
+          "tags": [
+            "cs.CV"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Congrong Xu",
+              "Siyuan Bian",
+              "Jun Gao"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.15475v1",
+          "group": "ai",
+          "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+          "summary": "As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts.",
+          "url": "http://arxiv.org/abs/2612.15475v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-10T01:54:52+07:00",
+          "metric": null,
+          "tags": [
+            "cs.AI"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Nidhal Jegham",
+              "Chan Young Koh",
+              "Boris Gamazaychikov",
+              "Sasha Luccioni"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.15470v1",
+          "group": "ai",
+          "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+          "summary": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads.",
+          "url": "http://arxiv.org/abs/2612.15470v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-10T01:51:44+07:00",
+          "metric": null,
+          "tags": [
+            "cs.RO"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Xvyuan Liu",
+              "Honglin Zhang",
+              "Zhiheng Zheng",
+              "Zhaolu Wang"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "sains",
+      "label": "Sains & Antariksa",
+      "note": "Temuan dan misi.",
+      "count": 9,
+      "items": [
+        {
+          "id": "feed:177349354277",
+          "group": "sains",
+          "title": "Replica Spacesuit at Embassy of Italy",
+          "summary": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an",
+          "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
+          "sources": [
+            "NASA"
+          ],
+          "domain": "nasa.gov",
+          "time": "2026-12-10T23:12:40+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:565811239251",
+          "group": "sains",
+          "title": "Space Force targets budget and procurement rules in next phase of reforms",
+          "summary": "Schiess outlines plans to delegate authority over technical requirements and seek greater flexibility from Congress. The post Space Force targets budget and procurement rules in next phase of reforms appeared first on SpaceNews .",
+          "url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
+          "sources": [
+            "SpaceNews"
+          ],
+          "domain": "spacenews.com",
+          "time": "2026-12-10T22:36:06+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:659503789514",
+          "group": "sains",
+          "title": "A new test for Space Force acquisition",
+          "summary": "In this episode, SpaceNews' Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference.",
+          "url": "https://spacenews.com/a-new-test-for-space-force-acquisition/",
+          "sources": [
+            "SpaceNews"
+          ],
+          "domain": "spacenews.com",
+          "time": "2026-12-10T22:03:03+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:368105328981",
+          "group": "sains",
+          "title": "NASA's HiCAM Project Advances Aircraft Manufacturing Technologies",
+          "summary": "NASA's Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrations",
+          "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
+          "sources": [
+            "NASA"
+          ],
+          "domain": "nasa.gov",
+          "time": "2026-12-10T21:40:16+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:235875142069",
+          "group": "sains",
+          "title": "APOD: 2026 December 10 - Toward the Galactic Center Roman",
+          "summary": "APOD Science APOD APOD: 2026 December 10 - Today's APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
+          "sources": [
+            "NASA"
+          ],
+          "domain": "science.nasa.gov",
+          "time": "2026-12-10T12:05:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:102371802032",
+          "group": "sains",
+          "title": "A Wet Turnaround for the Four Corners",
+          "summary": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
+          "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+          "sources": [
+            "NASA"
+          ],
+          "domain": "science.nasa.gov",
+          "time": "2026-12-10T12:01:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:962466569900",
+          "group": "sains",
+          "title": "The maggot makes the Malbec",
+          "summary": "",
+          "url": "https://www.nature.com/articles/d41586-026-03991-3",
+          "sources": [
+            "Nature"
+          ],
+          "domain": "nature.com",
+          "time": "2026-12-10T07:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:4752965535",
+          "group": "sains",
+          "title": "How to spot a sham scientific society - and protect your reputation",
+          "summary": "",
+          "url": "https://www.nature.com/articles/d41586-026-03758-w",
+          "sources": [
+            "Nature"
+          ],
+          "domain": "nature.com",
+          "time": "2026-12-10T07:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:611486282329",
+          "group": "sains",
+          "title": "I work with an astronaut on Earth-bound research - perhaps you could, too",
+          "summary": "",
+          "url": "https://www.nature.com/articles/d41586-026-04034-7",
+          "sources": [
+            "Nature"
+          ],
+          "domain": "nature.com",
+          "time": "2026-12-10T07:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "repo",
+      "label": "Repo & Tools",
+      "note": "Proyek yang baru naik.",
+      "count": 7,
+      "items": [
+        {
+          "id": "gh:51bodila/quant-trading-math",
+          "group": "repo",
+          "title": "51bodila/quant-trading-math",
+          "summary": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+          "url": "https://github.com/51bodila/quant-trading-math",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-09T22:03:13Z",
+          "metric": {
+            "label": "bintang",
+            "value": 2428
+          },
+          "tags": [
+            "Python"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:glycanprenac1987/dota-2-lanecall-overlay",
+          "group": "repo",
+          "title": "glycanprenac1987/dota-2-lanecall-overlay",
+          "summary": "Timer overlay for Dota 2: rune, stack, Roshan, Aegis, Tormentor and glyph timers with voice calls, plus draft and item hints. Official game feed, Windows.",
+          "url": "https://github.com/glycanprenac1987/dota-2-lanecall-overlay",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-09T19:38:00Z",
+          "metric": {
+            "label": "bintang",
+            "value": 288
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:preswithddragom1987/league-of-legends-queuehawk-tracker",
+          "group": "repo",
+          "title": "preswithddragom1987/league-of-legends-queuehawk-tracker",
+          "summary": "Real-time lobby tracker for League of Legends: auto-accept, auto pick and ban, live ranks and recent win rates for all 10 players, premade detection, player tags and respawn overlays.",
+          "url": "https://github.com/preswithddragom1987/league-of-legends-queuehawk-tracker",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-09T19:35:46Z",
+          "metric": {
+            "label": "bintang",
+            "value": 288
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:free-hwid-spoofer-2026/hwid-spoofer-cs2-dota2-rust-valorant-apexlegends-robrun-fortnite-warzone-callofduty-pubg",
+          "group": "repo",
+          "title": "free-hwid-spoofer-2026/hwid-spoofer-cs2-dota2-rust-valorant-apexlegends-robrun-fortnite-warzone-callofduty-pubg",
+          "summary": "Download HWID Spoofer 2026 Full Edition for Windows 10 & 11 - Free Hardware ID Manager Tool",
+          "url": "https://github.com/free-hwid-spoofer-2026/hwid-spoofer-cs2-dota2-rust-valorant-apexlegends-robrun-fortnite-warzone-callofduty-pubg",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-09T17:51:36Z",
+          "metric": {
+            "label": "bintang",
+            "value": 293
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:maobao-ai/banana3-25d-parallax",
+          "group": "repo",
+          "title": "maobao-ai/banana3-25d-parallax",
+          "summary": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition - real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+          "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-09T16:31:18Z",
+          "metric": {
+            "label": "bintang",
+            "value": 432
+          },
+          "tags": [
+            "Python"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:tiann/iDroid",
+          "group": "repo",
+          "title": "tiann/iDroid",
+          "summary": "Open an app. You're in iOS.",
+          "url": "https://github.com/tiann/iDroid",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-09T12:52:57Z",
+          "metric": {
+            "label": "bintang",
+            "value": 4128
+          },
+          "tags": [
+            "C++"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:marselnenaj/tachyon",
+          "group": "repo",
+          "title": "marselnenaj/tachyon",
+          "summary": "A world geocoder in a single Rust binary. 9.57 GiB planet, 3,250 req/s on 8 GB RAM, 625 req/s on 2 GB RAM, drop-in Photon API.",
+          "url": "https://github.com/marselnenaj/tachyon",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-09T12:31:06Z",
+          "metric": {
+            "label": "bintang",
+            "value": 323
+          },
+          "tags": [
+            "Rust"
+          ],
+          "weight": 7,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "tulisan",
+      "label": "Tulisan",
+      "note": "Esai dan catatan panjang.",
+      "count": 5,
+      "items": [
+        {
+          "id": "feed:406376766074",
+          "group": "tulisan",
+          "title": "Quoting Claude Model 4",
+          "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it.",
+          "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+          "sources": [
+            "Simon Willison"
+          ],
+          "domain": "simonwillison.net",
+          "time": "2026-12-10T14:35:15+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:521167947819",
+          "group": "tulisan",
+          "title": "PSF Fundraiser campaign for 2026",
+          "summary": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake!",
+          "url": "https://simonwillison.net/2026/Dec/10/donate/",
+          "sources": [
+            "Simon Willison"
+          ],
+          "domain": "simonwillison.net",
+          "time": "2026-12-10T08:39:20+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:363623922140",
+          "group": "tulisan",
+          "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+          "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that",
+          "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+          "sources": [
+            "Simon Willison"
+          ],
+          "domain": "simonwillison.net",
+          "time": "2026-12-10T06:56:27+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "Simon Willison",
+                "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+                "title": "The Datasette JSON API (Datasette Advent Day 8)"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:83944821924",
+          "group": "tulisan",
+          "title": "datasette-llama-server-mac 1.1.1a0",
+          "summary": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a",
+          "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+          "sources": [
+            "Simon Willison"
+          ],
+          "domain": "simonwillison.net",
+          "time": "2026-12-10T05:58:54+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "Simon Willison",
+                "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+                "title": "datasette-llama-server 0.1a0"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:346857555358",
+          "group": "tulisan",
+          "title": "Three Experiences I Didn't Learn Anything From",
+          "summary": "And one exception to each",
+          "url": "https://www.astralcodexten.com/p/three-experiences-i-didnt-learn-anything",
+          "sources": [
+            "Astral Codex Ten"
+          ],
+          "domain": "astralcodexten.com",
+          "time": "2026-12-10T05:01:26+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "narrative": [
+    {
+      "body": "Sorotan hari ini: AfD resmi memegang pemerintahan negara bagian di Jerman timur dan pertanyaan soal langkah berikutnya, bersamaan dengan vote pembentukan pemerintahan baru Israel dan pembentukan badan spionase luar negeri pertama Kanada."
+    },
+    {
+      "body": "Pasar bergolak: Dow turun 1.000 poin karena kekhawatiran belanja pusat data AI dan arah suku bunga, sementara saham operator neocloud turun setelah kabar Nscale."
+    },
+    {
+      "body": "Dua angka menonjol dari Hacker News: 1853 poin untuk kasus GitHub Sponsors yang memotong biaya 1.000 dolar dari donasi 1.000 dolar, dan 313 poin untuk tracking pixel Backblaze yang mengirim nama file pengguna ke LinkedIn."
+    },
+    {
+      "body": "Indonesia: Menteri PANRB menegaskan AI hanya membantu evaluasi sementara keputusan tetap di tangan manusia, dan harga ponsel serta PC diperkirakan naik tahun depan; iDroid dari tiann naik ke 4.128 bintang di GitHub."
+    }
+  ],
+  "highlights": [
+    {
+      "group": "tech",
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "why": "2 sumber, 313 poin HN, Hacker News"
+    },
+    {
+      "group": "dunia",
+      "title": "Germany's far-right AfD now has a state government: What's next?",
+      "url": "https://www.aljazeera.com/news/2026/12/10/germanys-far-right-afd-now-has-a-state-government-whats-next?traffic_source=rss",
+      "why": "2 sumber, Al Jazeera"
+    },
+    {
+      "group": "ai",
+      "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+      "url": "http://arxiv.org/abs/2612.15467v1",
+      "why": "2 sumber, 2 upvote, arXiv"
+    },
+    {
+      "group": "tech",
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "why": "1853 poin HN, Hacker News"
+    },
+    {
+      "group": "repo",
+      "title": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "why": "4128 bintang, GitHub"
+    },
+    {
+      "group": "ai",
+      "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+      "url": "https://huggingface.co/papers/2612.14607",
+      "why": "10 upvote, HF Daily Papers"
+    }
+  ]
+}
