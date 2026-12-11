@@ -1,0 +1,1540 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T23:31:25+07:00",
+  "total": 76,
+  "sources": [
+    "Al Jazeera",
+    "Antara",
+    "Ars Technica",
+    "Astral Codex Ten",
+    "BBC World",
+    "Bloomberg",
+    "CNBC Markets",
+    "CNN Indonesia",
+    "GitHub",
+    "HF Blog",
+    "Hacker News",
+    "Krebs on Security",
+    "NASA",
+    "NPR World",
+    "NYT World",
+    "Nature",
+    "Simon Willison",
+    "TechCrunch",
+    "The Verge",
+    "arXiv"
+  ],
+  "groups": [
+    {
+      "id": "dunia",
+      "label": "Dunia",
+      "note": "Peristiwa internasional dari kantor berita utama.",
+      "count": 12,
+      "items": [
+        {
+          "id": "feed:21363754063",
+          "group": "dunia",
+          "title": "Al Jazeera reports from scene of suspected Kyiv car bomb",
+          "summary": "Reports from Ukraine say three senior military figures were among four people killed in an explosion that struck Kyiv",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/al-jazeera-reports-from-scene-of-suspected-kyiv-car-bomb?traffic_source=rss",
+          "sources": [
+            "Al Jazeera",
+            "BBC World"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-11T22:03:03+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "BBC World",
+                "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+                "title": "'No siren, no warning': At scene of Kyiv car bomb attack"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:173847979959",
+          "group": "dunia",
+          "title": "Why is Canada launching its first foreign spy agency?",
+          "summary": "Analysts say strained ties with Trump's US are prompting Ottawa to rely less on US intelligence.",
+          "url": "https://www.aljazeera.com/news/2026/12/11/why-is-canada-launching-its-first-foreign-spy-agency?traffic_source=rss",
+          "sources": [
+            "Al Jazeera",
+            "BBC World"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-11T21:02:06+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "BBC World",
+                "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+                "title": "Canada has been quietly building its first ever foreign spy service, Carney says"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:391511992560",
+          "group": "dunia",
+          "title": "'The swearing-in was ugly': Can Eisenkot transform Netanyahu's Israel?",
+          "summary": "Much depends on how Israel's allies meet the moment, analysts say, as they expect little to change for Palestinians.",
+          "url": "https://www.aljazeera.com/news/2026/12/11/the-swearing-in-was-ugly-can-eisenkot-transform-netanyahus-israel?traffic_source=rss",
+          "sources": [
+            "Al Jazeera",
+            "BBC World"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-11T19:39:36+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "BBC World",
+                "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+                "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:277975593445",
+          "group": "dunia",
+          "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+          "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
+          "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+          "sources": [
+            "BBC World",
+            "NPR World"
+          ],
+          "domain": "bbc.co.uk",
+          "time": "2026-12-11T04:05:53+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 12,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "NPR World",
+                "url": "https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys",
+                "title": "Why Princess Diana's beloved revenge dress sold for $7.2 million"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:282219906538",
+          "group": "dunia",
+          "title": "Palestinians React to New Israeli Government and Netanyahu's Ouster",
+          "summary": "Residents of Gaza and the West Bank said they hoped Israel's new leader, Gadi Eisenkot, would improve their dire circumstances.",
+          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html",
+          "sources": [
+            "NYT World"
+          ],
+          "domain": "nytimes.com",
+          "time": "2026-12-11T23:16:45+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:284338265755",
+          "group": "dunia",
+          "title": "The Trump Ally Who Helped Bring MAGA to Latin America",
+          "summary": "Fernando Cerimedo has been feted at Mar-a-Lago and helped fuel a rightward shift in Latin America. Now, he is accused of ordering a hit on his former girlfriend.",
+          "url": "https://www.nytimes.com/2026/12/11/world/americas/fernando-cerimedo-trump-latin-america.html",
+          "sources": [
+            "NYT World"
+          ],
+          "domain": "nytimes.com",
+          "time": "2026-12-11T22:51:10+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:284719788729",
+          "group": "dunia",
+          "title": "What to Know About the U.S. Blockade of Cuba",
+          "summary": "The Trump administration has cut off oil imports for nearly a year, worsening a humanitarian crisis.",
+          "url": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
+          "sources": [
+            "NYT World"
+          ],
+          "domain": "nytimes.com",
+          "time": "2026-12-11T22:39:36+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:331938720055",
+          "group": "dunia",
+          "title": "Indonesia picks agriculture minister Amran Sulaiman as new vice president",
+          "summary": "Agriculture minister replaces Gibran as authorities probe alleged plot to undermine President Prabowo's administration.",
+          "url": "https://www.aljazeera.com/news/2026/12/11/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president?traffic_source=rss",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-11T22:29:14+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:661971423414",
+          "group": "dunia",
+          "title": "Punch the Monkey, Who Went Viral With His Stuffed Orangutan, Dies From Parasitic Infection",
+          "summary": "The endearing macaque had been suffering from a parasitic infection, zoo officials in Japan said. He was 16 months old.",
+          "url": "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html",
+          "sources": [
+            "NYT World"
+          ],
+          "domain": "nytimes.com",
+          "time": "2026-12-11T22:27:43+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:919207890892",
+          "group": "dunia",
+          "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+          "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
+          "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
+          "sources": [
+            "BBC World"
+          ],
+          "domain": "bbc.co.uk",
+          "time": "2026-12-11T22:11:21+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
+          "extra": {}
+        },
+        {
+          "id": "feed:292473450601",
+          "group": "dunia",
+          "title": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas",
+          "summary": "Escalating violence and lack of vaccine for Bundibugyo strain are hampering efforts to control the spread.",
+          "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-11T22:02:33+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:863257729767",
+          "group": "dunia",
+          "title": "'The era of colonial domination is over' says Ghana's president",
+          "summary": "Ghana's President John Mahama urged Africa to reap the rewards of its own mineral wealth.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/the-era-of-colonial-domination-is-over-says-ghanas-president?traffic_source=rss",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-11T21:55:38+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "indonesia",
+      "label": "Indonesia",
+      "note": "Berita dalam negeri.",
+      "count": 10,
+      "items": [
+        {
+          "id": "feed:833219438198",
+          "group": "indonesia",
+          "title": "Apakah Bayi Baru Lahir Bisa Bermimpi Saat Tidur?",
+          "summary": "Bayi kerap tersenyum dan bergerak saat tidur. Namun, apakah mereka benar-benar mengalami mimpi seperti orang dewasa?",
+          "url": "https://www.cnnindonesia.com/gaya-hidup/20261202115002-284-1434041/apakah-bayi-baru-lahir-bisa-bermimpi-saat-tidur",
+          "sources": [
+            "CNN Indonesia"
+          ],
+          "domain": "cnnindonesia.com",
+          "time": "2026-12-11T23:30:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:168643422286",
+          "group": "indonesia",
+          "title": "Penerima Bansos Rasakan Manfaat Perlinsos Digital: Akses Bantuan Semakin Luas, Penyaluran Lebih Cepat",
+          "summary": "Jakarta, (ANTARA) -- Selama bertahun-tahun, Arida Noordiana harus berjuang memenuhi kebutuhan keluarganya di",
+          "url": "https://www.antaranews.com/berita/5916383/penerima-bansos-rasakan-manfaat-perlinsos-digital-akses-bantuan-semakin-luas-penyaluran-lebih-cepat",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-11T23:29:03+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:355491160106",
+          "group": "indonesia",
+          "title": "Presiden Prabowo Beri Peringatan Kepala Desa: Jangan Kau Tipu Rakyatmu",
+          "summary": "Jakarta, (ANTARA) - Presiden RI Prabowo Subianto memberikan peringatan kepada para kepala desa agar mengelola",
+          "url": "https://www.antaranews.com/berita/5916379/presiden-prabowo-beri-peringatan-kepala-desa-jangan-kau-tipu-rakyatmu",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-11T23:28:01+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:256313234390",
+          "group": "indonesia",
+          "title": "Pemilihan Wapres, Presiden Prabowo Apresiasi MPR Jalankan Demokrasi Pancasila",
+          "summary": "Jakarta (ANTARA) - Presiden Republik Indonesia Prabowo Subianto menyampaikan apresiasi kepada Majelis",
+          "url": "https://www.antaranews.com/berita/5916375/pemilihan-wapres-presiden-prabowo-apresiasi-mpr-jalankan-demokrasi-pancasila",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-11T23:26:58+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:910305065290",
+          "group": "indonesia",
+          "title": "Cedera hamstring, Keldon Johnson absen bela Spurs pada final NBA Cup",
+          "summary": "San Antonio Spurs dipastikan kehilangan Keldon Johnson pada final Emirates NBA Cup 2026 melawan Boston Celtics setelah",
+          "url": "https://www.antaranews.com/berita/5916371/cedera-hamstring-keldon-johnson-absen-bela-spurs-pada-final-nba-cup",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-11T23:26:29+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:721393295640",
+          "group": "indonesia",
+          "title": "Prabowo tegur pejabat soal dana desa, ingatkan pemenuhan infrastruktur",
+          "summary": "ANTARA - Presiden Prabowo Subianto dalam sidang kabinet paripurna di Jakarta, Jumat (11/12), membantah tudingan",
+          "url": "https://www.antaranews.com/video/5916363/prabowo-tegur-pejabat-soal-dana-desa-ingatkan-pemenuhan-infrastruktur",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-11T23:25:37+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:388642702537",
+          "group": "indonesia",
+          "title": "BRAN dan Badan Bank Tanah sepakat kebut reforma agraria",
+          "summary": "Badan Reforma Agraria Nasional (BRAN) bersama Badan Bank Tanah bersepakat untuk percepatan reforma agraria di sejumlah",
+          "url": "https://www.antaranews.com/berita/5916367/bran-dan-badan-bank-tanah-sepakat-kebut-reforma-agraria",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-11T23:24:54+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:622710478894",
+          "group": "indonesia",
+          "title": "Hasil Drawing Semifinal World Tour Finals: Indonesia Jumpa Lawan Berat",
+          "summary": "Dua wakil Indonesia, Alwi Farhan dan ganda putri Tiwi/Fadia, siap hadapi tantangan berat di semifinal BWF World Tour Finals 2026.",
+          "url": "https://www.cnnindonesia.com/olahraga/20261211231248-170-1437954/hasil-drawing-semifinal-world-tour-finals-indonesia-jumpa-lawan-berat",
+          "sources": [
+            "CNN Indonesia"
+          ],
+          "domain": "cnnindonesia.com",
+          "time": "2026-12-11T23:22:48+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:88629922709",
+          "group": "indonesia",
+          "title": "Kediaman Wapres Andi Amran mulai dilakukan pengamanan",
+          "summary": "ANTARA - Kediaman Wakil Presiden Andi Amran Sulaiman di Jakarta Selatan, Jumat (11/12), diramaikan sejumlah personel",
+          "url": "https://www.antaranews.com/video/5916359/kediaman-wapres-andi-amran-mulai-dilakukan-pengamanan",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-11T23:19:48+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:524199368827",
+          "group": "indonesia",
+          "title": "Euforia Warga Makassar Rayakan Amran Sulaiman Jadi Wapres",
+          "summary": "Warga Makassar, Sulawesi Selatan, euforia dan menyampaikan harapannya menyambut Andi Amran Sulaiman yang terpilih sebagai wakil presiden sisa jabatan 2024-2029.",
+          "url": "https://www.cnnindonesia.com/nasional/20261211153948-20-1437740/euforia-warga-makassar-rayakan-amran-sulaiman-jadi-wapres",
+          "sources": [
+            "CNN Indonesia"
+          ],
+          "domain": "cnnindonesia.com",
+          "time": "2026-12-11T23:15:47+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "CNN Indonesia",
+                "url": "https://www.cnnindonesia.com/tv/20261211205608-400-1437935/video-amran-terpilih-jadi-wapres-harapan-warga-mengemuka",
+                "title": "VIDEO: Amran Terpilih Jadi Wapres, Harapan Warga Mengemuka"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "bisnis",
+      "label": "Bisnis & Pasar",
+      "note": "Pasar, perusahaan, ekonomi.",
+      "count": 7,
+      "items": [
+        {
+          "id": "feed:507242287489",
+          "group": "bisnis",
+          "title": "Who is Gadi Eisenkot, Israel's new prime minister?",
+          "summary": "Former military chief Gadi Eisenkot is Israel's new prime minister, replacing Benjamin Netanyahu after a narrow Knesset vote.",
+          "url": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html",
+          "sources": [
+            "CNBC Markets",
+            "NYT World",
+            "BBC World"
+          ],
+          "domain": "cnbc.com",
+          "time": "2026-12-11T21:28:19+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 12,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "NYT World",
+                "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
+                "title": "Eisenkot, Israel's New Prime Minister, Faces Pressure to Change Course Quickly"
+              },
+              {
+                "source": "BBC World",
+                "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+                "title": "Gadi Eisenkot is Israel's new PM - how could it change the country?"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:852896450262",
+          "group": "bisnis",
+          "title": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts",
+          "summary": "Anthropic co-founder Tom Brown will donate shares to nearly 20 million children via Trump Accounts. Here's what families need to know.",
+          "url": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html",
+          "sources": [
+            "CNBC Markets"
+          ],
+          "domain": "cnbc.com",
+          "time": "2026-12-11T23:26:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:200294246100",
+          "group": "bisnis",
+          "title": "Nasdaq rallies 1%, but stocks still head for losing week after brutal sell-off: Live updates",
+          "summary": "The artificial intelligence trade came under pressure again on Thursday, with Nvidia losing more than 5%.",
+          "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
+          "sources": [
+            "CNBC Markets"
+          ],
+          "domain": "cnbc.com",
+          "time": "2026-12-11T23:24:01+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:640525697531",
+          "group": "bisnis",
+          "title": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
+          "summary": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
+          "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+          "sources": [
+            "CNBC Markets"
+          ],
+          "domain": "cnbc.com",
+          "time": "2026-12-11T23:23:44+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:88281529337",
+          "group": "bisnis",
+          "title": "Software stocks are breaking from the pack. This AI winner could lead the way",
+          "summary": "Software stocks are showing renewed strength, with Palantir poised for a potential breakout.",
+          "url": "https://www.cnbc.com/2026/12/11/software-stocks-are-breaking-from-the-pack-this-ai-winner-could-lead-the-way.html",
+          "sources": [
+            "CNBC Markets"
+          ],
+          "domain": "cnbc.com",
+          "time": "2026-12-11T23:22:05+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:106368137662",
+          "group": "bisnis",
+          "title": "Historian On \"Dangerous\" Collapse Of Postwar Order",
+          "summary": "\"It's dangerous.\" Historian Margaret MacMillan tells Mishal Husain that the post-WWII order is breaking down before our eyes. (Source: Bloomberg)",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-11/historian-on-dangerous-collapse-of-postwar-order-video",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-11T23:18:32+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:764926035865",
+          "group": "bisnis",
+          "title": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
+          "summary": "The restrictions threaten an industry for hemp-based THC products that grew rapidly in recent years.",
+          "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
+          "sources": [
+            "CNBC Markets"
+          ],
+          "domain": "cnbc.com",
+          "time": "2026-12-11T23:07:17+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "label": "Tech",
+      "note": "Produk, industri, dan diskusi teknis.",
+      "count": 14,
+      "items": [
+        {
+          "id": "feed:760543682204",
+          "group": "tech",
+          "title": "Mosquitoes seem to have a taste for people who party hard",
+          "summary": "\"If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen.\"",
+          "url": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2026-12-11T23:25:10+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:727129397593",
+          "group": "tech",
+          "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+          "summary": "Heat pump startup Karman Industries landed a massive $320 million Series B after pivoting to data center cooling.",
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "sources": [
+            "TechCrunch"
+          ],
+          "domain": "techcrunch.com",
+          "time": "2026-12-11T23:10:27+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:163000839804",
+          "group": "tech",
+          "title": "We may have spotted the first exomoons",
+          "summary": "We're not sure if the planet they're orbiting orbits a star.",
+          "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2026-12-11T23:08:58+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:917715962806",
+          "group": "tech",
+          "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+          "summary": "U.S. officials are exploring \"soft nationalization\" of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley's most sought-after frontier AI researchers.",
+          "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+          "sources": [
+            "TechCrunch"
+          ],
+          "domain": "techcrunch.com",
+          "time": "2026-12-11T23:05:06+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:369065645207",
+          "group": "tech",
+          "title": "Jensen Huang had another bad day in Congress",
+          "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+          "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+          "sources": [
+            "TechCrunch"
+          ],
+          "domain": "techcrunch.com",
+          "time": "2026-12-11T22:59:27+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "hn:50854703",
+          "group": "tech",
+          "title": "Stop the STOP CSAM Act",
+          "summary": "",
+          "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "blog.cryptographyengineering.com",
+          "time": "2026-12-11T22:49:40+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 210
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 30,
+            "diskusi": "https://news.ycombinator.com/item?id=50854703"
+          }
+        },
+        {
+          "id": "feed:672455230248",
+          "group": "tech",
+          "title": "The Alexa Photo Frame is a great gift now that it's nearly 50 percent off",
+          "summary": "If you're looking for a sentimental gift this holiday season, Amazon's new Alexa Photo Frame makes it easy to revisit old photos without having to regularly update the frame yourself.",
+          "url": "https://www.theverge.com/gadgets/1054043/amazon-alexa-photo-frame-govee-floor-lamp-3-deal-sale",
+          "sources": [
+            "The Verge"
+          ],
+          "domain": "theverge.com",
+          "time": "2026-12-11T22:42:37+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:122942248919",
+          "group": "tech",
+          "title": "Nintendo game cartridges just joined the vibe-coding party thanks to Epilogue",
+          "summary": "I've been listening to amazing Game Boy chiptunes for hours - by playing them off my actual Nintendo cartridges as if they were CDs.",
+          "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
+          "sources": [
+            "The Verge"
+          ],
+          "domain": "theverge.com",
+          "time": "2026-12-11T22:41:50+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:985076992917",
+          "group": "tech",
+          "title": "Marvel's Wolverine for PS5 is half off for the next several hours",
+          "summary": "Amazon is offering a limited time deal for Prime members looking to score the best price yet on Marvel's Wolverine, the third-person slash-em-up by Insomniac Games.",
+          "url": "https://www.theverge.com/gadgets/1054737/marvel-wolverine-playstation-5-deal-sale",
+          "sources": [
+            "The Verge"
+          ],
+          "domain": "theverge.com",
+          "time": "2026-12-11T22:04:43+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:439116525247",
+          "group": "tech",
+          "title": "Android Auto's big redesign is starting to roll out",
+          "summary": "The big Android Auto redesign that Google first teased in May is finally starting to roll out. Several users on Reddit, who say they're enrolled in the Android Auto beta, spotted the new design taking over their car's infotainment system",
+          "url": "https://www.theverge.com/tech/1054724/android-auto-redesign-beta",
+          "sources": [
+            "The Verge"
+          ],
+          "domain": "theverge.com",
+          "time": "2026-12-11T22:00:08+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:596543279294",
+          "group": "tech",
+          "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+          "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison.",
+          "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+          "sources": [
+            "The Verge"
+          ],
+          "domain": "theverge.com",
+          "time": "2026-12-11T21:24:25+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:258892678880",
+          "group": "tech",
+          "title": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
+          "summary": "A party contending in next year's French presidential election wants to nationalize ArianeGroup.",
+          "url": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2026-12-11T20:34:23+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "hn:50852005",
+          "group": "tech",
+          "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+          "summary": "",
+          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "impidev.substack.com",
+          "time": "2026-12-11T19:28:05+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 1277
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 569,
+            "diskusi": "https://news.ycombinator.com/item?id=50852005"
+          }
+        },
+        {
+          "id": "hn:50851912",
+          "group": "tech",
+          "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+          "summary": "",
+          "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "matduggan.com",
+          "time": "2026-12-11T19:16:48+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 329
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 133,
+            "diskusi": "https://news.ycombinator.com/item?id=50851912"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "label": "AI & Riset",
+      "note": "Model, paper, dan riset.",
+      "count": 12,
+      "items": [
+        {
+          "id": "feed:810904461087",
+          "group": "ai",
+          "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+          "summary": "",
+          "url": "https://huggingface.co/blog/training-swarms-part-2",
+          "sources": [
+            "HF Blog"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-12-11T07:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:284340862072",
+          "group": "ai",
+          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "summary": "",
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "sources": [
+            "HF Blog"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-12-11T07:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:759283493196",
+          "group": "ai",
+          "title": "The Open Data Behind Nemotron Models",
+          "summary": "",
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "sources": [
+            "HF Blog"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-12-11T02:15:09+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "arxiv:2612.17347v1",
+          "group": "ai",
+          "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+          "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning.",
+          "url": "http://arxiv.org/abs/2612.17347v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-11T01:59:59+07:00",
+          "metric": null,
+          "tags": [
+            "cs.CV"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Kartik Narayan",
+              "Tian Cao",
+              "Zhen Yang",
+              "Peng Zhou"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.17344v1",
+          "group": "ai",
+          "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+          "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions.",
+          "url": "http://arxiv.org/abs/2612.17344v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-11T01:59:55+07:00",
+          "metric": null,
+          "tags": [
+            "cs.CV"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Md Haider Zama",
+              "David Romero",
+              "Salman Khan",
+              "Ivan Laptev"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.17340v1",
+          "group": "ai",
+          "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+          "summary": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and",
+          "url": "http://arxiv.org/abs/2612.17340v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-11T01:59:51+07:00",
+          "metric": null,
+          "tags": [
+            "physics.chem-ph"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Alejandro J. Garza",
+              "Duccio Malinverni",
+              "Nidhin Thomas",
+              "Franco Pellegrini"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.17336v1",
+          "group": "ai",
+          "title": "Agentic Video Motion Editing with Point Tracks",
+          "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact.",
+          "url": "http://arxiv.org/abs/2612.17336v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-11T01:59:33+07:00",
+          "metric": null,
+          "tags": [
+            "cs.CV"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Cheng-De Fan",
+              "Mian-Heng Shan",
+              "Ming-Lun Lee",
+              "Kun-Ru Wu"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.17333v1",
+          "group": "ai",
+          "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+          "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability.",
+          "url": "http://arxiv.org/abs/2612.17333v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-11T01:59:30+07:00",
+          "metric": null,
+          "tags": [
+            "cs.AI"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Jiacheng Zhu",
+              "Yuxiang Wei",
+              "Fred Zhang",
+              "Kilian Lieret"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.17326v1",
+          "group": "ai",
+          "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+          "summary": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency.",
+          "url": "http://arxiv.org/abs/2612.17326v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-11T01:58:48+07:00",
+          "metric": null,
+          "tags": [
+            "cs.HC"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Nataliya Kosmyna",
+              "Eugene Hauptmann",
+              "Diane Balallo",
+              "Pattie Maes"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.17324v1",
+          "group": "ai",
+          "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+          "summary": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check.",
+          "url": "http://arxiv.org/abs/2612.17324v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-11T01:58:45+07:00",
+          "metric": null,
+          "tags": [
+            "cs.RO"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Jieneng Chen",
+              "Ruihong Shen",
+              "Chengxin Qian",
+              "Evans Han"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.17322v1",
+          "group": "ai",
+          "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+          "summary": "We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another.",
+          "url": "http://arxiv.org/abs/2612.17322v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-11T01:58:23+07:00",
+          "metric": null,
+          "tags": [
+            "cs.RO"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Yulun Zhang",
+              "Ren-jian Wang",
+              "Zixiang Jiang",
+              "Haopu Shang"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.17321v1",
+          "group": "ai",
+          "title": "A reliable AI-powered Kaplan-Meier estimator",
+          "summary": "A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adverse event, such as a cardiac event or cancer",
+          "url": "http://arxiv.org/abs/2612.17321v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-11T01:58:07+07:00",
+          "metric": null,
+          "tags": [
+            "stat.ML"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Rebecca Farina",
+              "Allen Goodman",
+              "Nikita Makarov",
+              "Clara Fannjiang"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "sains",
+      "label": "Sains & Antariksa",
+      "note": "Temuan dan misi.",
+      "count": 9,
+      "items": [
+        {
+          "id": "feed:234149454463",
+          "group": "sains",
+          "title": "Range Summary",
+          "summary": "BEGINNER'S GUIDE TO AERONAUTICS Range Summary Cruise Conditions of an Aircraft's Range Let's summarize the information necessary to do a preliminary calculation of an aircraft's range under cruise conditions.",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/range-summary/",
+          "sources": [
+            "NASA"
+          ],
+          "domain": "nasa.gov",
+          "time": "2026-12-11T23:05:10+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:35081878559",
+          "group": "sains",
+          "title": "Internal Combustion Engine",
+          "summary": "BEGINNER'S GUIDE TO AERONAUTICS Internal Combustion Engine Combustion Engines For the forty years following the first flight of the Wright brothers, airplanes used internal combustion engines to turn propellers to generate thrust.",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/internal-combustion-engine/",
+          "sources": [
+            "NASA"
+          ],
+          "domain": "nasa.gov",
+          "time": "2026-12-11T23:04:49+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:167831430190",
+          "group": "sains",
+          "title": "Engine Stages",
+          "summary": "BEGINNER'S GUIDE TO AERONAUTICS Engine Stages To move an airplane through the air, thrust is generated by some kind of propulsion system.",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/engine-stages/",
+          "sources": [
+            "NASA"
+          ],
+          "domain": "nasa.gov",
+          "time": "2026-12-11T23:04:32+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:641583109241",
+          "group": "sains",
+          "title": "Propeller Analysis",
+          "summary": "BEGINNER'S GUIDE TO AERONAUTICS Propeller Analysis Most general aviation or private airplanes are powered by internal combustion engines which turn propellers to generate thrust.",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/propeller-analysis/",
+          "sources": [
+            "NASA"
+          ],
+          "domain": "nasa.gov",
+          "time": "2026-12-11T22:59:35+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:715262880177",
+          "group": "sains",
+          "title": "Power Turbine Thermodynamics",
+          "summary": "BEGINNER'S GUIDE TO AERONAUTICS Power Turbine Thermodynamics Most modern passenger and military aircraft are powered by gas turbine engines, which are also called jet engines.",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/power-turbine-thermo/",
+          "sources": [
+            "NASA"
+          ],
+          "domain": "nasa.gov",
+          "time": "2026-12-11T22:58:39+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:833913969046",
+          "group": "sains",
+          "title": "Interactive Nozzle",
+          "summary": "BEGINNER'S GUIDE TO AERONAUTICS Interactive Nozzle With this simulation you can investigate how a turbojet or rocket nozzle produces thrust by changing the values of different factors that affect thrust.",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/interactive-nozzle/",
+          "sources": [
+            "NASA"
+          ],
+          "domain": "nasa.gov",
+          "time": "2026-12-11T22:58:02+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:922142353180",
+          "group": "sains",
+          "title": "Let's Be Specific!",
+          "summary": "BEGINNER'S GUIDE TO AERONAUTICS Let's Be Specific! Specific Labels In the study of propulsion systems, we often encounter the term \"specific\" (specific fuel consumption, specific thrust, specific impulse, etc.).",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lets-be-specific/",
+          "sources": [
+            "NASA"
+          ],
+          "domain": "nasa.gov",
+          "time": "2026-12-11T22:57:10+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:88781841622",
+          "group": "sains",
+          "title": "Functions",
+          "summary": "BEGINNER'S GUIDE TO AERONAUTICS Functions What Is a Function? A function is a mathematical object that uniquely relates the value of one variable to the value of another variable in the problem.",
+          "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/functions/",
+          "sources": [
+            "NASA"
+          ],
+          "domain": "nasa.gov",
+          "time": "2026-12-11T22:56:50+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:527318317628",
+          "group": "sains",
+          "title": "Three maths problems AI is yet to crack: 'twin primes', polynomials and well-behaved shapes",
+          "summary": "",
+          "url": "https://www.nature.com/articles/d41586-026-03914-2",
+          "sources": [
+            "Nature"
+          ],
+          "domain": "nature.com",
+          "time": "2026-12-11T07:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "repo",
+      "label": "Repo & Tools",
+      "note": "Proyek yang baru naik.",
+      "count": 7,
+      "items": [
+        {
+          "id": "gh:Archivelyafill/ludusavi-Enhanced",
+          "group": "repo",
+          "title": "Archivelyafill/ludusavi-Enhanced",
+          "summary": "Unofficial enhanced fork of ludusavi 0.25.0 (MIT). Automatic encrypted save backups, dedup store, WebDAV/S3/SFTP sync, diff-verified restores. Windows x64.",
+          "url": "https://github.com/Archivelyafill/ludusavi-Enhanced",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-10T23:55:25Z",
+          "metric": {
+            "label": "bintang",
+            "value": 472
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:AdmiralForum50/QuickLook-Enhanced",
+          "group": "repo",
+          "title": "AdmiralForum50/QuickLook-Enhanced",
+          "summary": "Unofficial enhanced fork of QuickLook 4.1.0 (GPL-3.0). Space-bar previews for 180+ formats incl. RAW, HEIC, archives, fonts. Low-RAM mode, GPU video, plugin SDK. Windows x64.",
+          "url": "https://github.com/AdmiralForum50/QuickLook-Enhanced",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-10T23:55:25Z",
+          "metric": {
+            "label": "bintang",
+            "value": 471
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:agentassistantrouter/r2modman-Enhanced",
+          "group": "repo",
+          "title": "agentassistantrouter/r2modman-Enhanced",
+          "summary": "Unofficial enhanced fork of r2modmanPlus 3.1.44 (MIT). Snapshots with diff restore, dependency graph, offline cache, share codes. Thunderstore client for Windows x64.",
+          "url": "https://github.com/agentassistantrouter/r2modman-Enhanced",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-10T23:55:25Z",
+          "metric": {
+            "label": "bintang",
+            "value": 470
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:Archmorattle/ExplorerPatcher-Enhanced",
+          "group": "repo",
+          "title": "Archmorattle/ExplorerPatcher-Enhanced",
+          "summary": "Unofficial enhanced fork of ExplorerPatcher 26100.6 (GPL-2.0). Settings GUI over the INI, presets, crash guard, one-command rollback, update channels. Windows 11 22H2+ x64.",
+          "url": "https://github.com/Archmorattle/ExplorerPatcher-Enhanced",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-10T23:55:24Z",
+          "metric": {
+            "label": "bintang",
+            "value": 476
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:ampdonortrolley/antimicrox-Enhanced",
+          "group": "repo",
+          "title": "ampdonortrolley/antimicrox-Enhanced",
+          "summary": "Unofficial enhanced fork of AntiMicroX 3.4.1 (GPL-3.0). Per-game auto profiles, gyro aiming, macro recorder, 1 000 Hz polling, latency monitor. Windows x64.",
+          "url": "https://github.com/ampdonortrolley/antimicrox-Enhanced",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-10T23:55:23Z",
+          "metric": {
+            "label": "bintang",
+            "value": 477
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:ActivistHide/BorderlessGaming-Enhanced",
+          "group": "repo",
+          "title": "ActivistHide/BorderlessGaming-Enhanced",
+          "summary": "Unofficial enhanced fork of Borderless Gaming 9.5.9 (GPL-2.0). Rule engine, profiles, HDR10, DPI scaling, anti-cheat safe mode. Windows 10/11 x64, installer and portable ZIP.",
+          "url": "https://github.com/ActivistHide/BorderlessGaming-Enhanced",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-10T23:55:23Z",
+          "metric": {
+            "label": "bintang",
+            "value": 475
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:AmberVendorRuminate/btcrecover-Enhanced",
+          "group": "repo",
+          "title": "AmberVendorRuminate/btcrecover-Enhanced",
+          "summary": "Unofficial enhanced fork of btcrecover 0.17.13 (GPL-2.0). Wizard instead of CLI, wallet/KDF auto-detect, checkpointed GPU runs, seed-typo model, reports. Windows x64, offline.",
+          "url": "https://github.com/AmberVendorRuminate/btcrecover-Enhanced",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-10T23:55:23Z",
+          "metric": {
+            "label": "bintang",
+            "value": 474
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "tulisan",
+      "label": "Tulisan",
+      "note": "Esai dan catatan panjang.",
+      "count": 5,
+      "items": [
+        {
+          "id": "feed:352577185740",
+          "group": "tulisan",
+          "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+          "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation.",
+          "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+          "sources": [
+            "Krebs on Security"
+          ],
+          "domain": "krebsonsecurity.com",
+          "time": "2026-12-11T20:07:34+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:785334503912",
+          "group": "tulisan",
+          "title": "Unpatched critical vulnerabilities in orjson",
+          "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version.",
+          "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+          "sources": [
+            "Simon Willison"
+          ],
+          "domain": "simonwillison.net",
+          "time": "2026-12-11T15:30:19+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:996630859287",
+          "group": "tulisan",
+          "title": "The \"Paradoxes Of Utilitarianism\" Aren't Uniquely Utilitarian",
+          "summary": "",
+          "url": "https://www.astralcodexten.com/p/the-paradoxes-of-utilitarianism-arent",
+          "sources": [
+            "Astral Codex Ten"
+          ],
+          "domain": "astralcodexten.com",
+          "time": "2026-12-11T08:31:38+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:243539945960",
+          "group": "tulisan",
+          "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+          "summary": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new",
+          "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+          "sources": [
+            "Simon Willison"
+          ],
+          "domain": "simonwillison.net",
+          "time": "2026-12-11T06:29:13+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:382214845010",
+          "group": "tulisan",
+          "title": "sqlite-utils 4.3",
+          "summary": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI .",
+          "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+          "sources": [
+            "Simon Willison"
+          ],
+          "domain": "simonwillison.net",
+          "time": "2026-12-11T06:17:18+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "narrative": [
+    {
+      "body": "Pergantian kekuasaan di Israel jadi sorotan utama: Gadi Eisenkot naik sebagai perdana menteri baru dan Netanyahu tersingkir, berdampingan dengan ledakan mobil di Kyiv yang menewaskan tiga perwira tinggi serta rencana Kanada membuka badan spionase luar negerinya."
+    },
+    {
+      "body": "Di dalam negeri, MPR memilih menteri pertanian Amran Sulaiman sebagai wakil presiden, Prabowo menegur kepala desa soal dana desa, dan pengamanan kediaman wapres baru mulai dipasang di Makassar."
+    },
+    {
+      "body": "Pasar masih rapuh meski Nasdaq naik 1 persen, indeks tetap menuju pekan merah setelah sell-off besar, dan Presiden Fed Chicago mengaku khawatir inflasi makin memburuk."
+    },
+    {
+      "body": "Angka paling menonjol datang dari Hacker News: 1.277 poin untuk tuduhan bahwa Dario Amodei ingin mematikan LLM terbuka lewat TRACE Act, sementara tujuh repo bertema Enhanced muncul serentak di kisaran 470 bintang."
+    }
+  ],
+  "highlights": [
+    {
+      "group": "bisnis",
+      "title": "Who is Gadi Eisenkot, Israel's new prime minister?",
+      "url": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html",
+      "why": "3 sumber, CNBC Markets"
+    },
+    {
+      "group": "dunia",
+      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+      "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+      "why": "2 sumber, BBC World"
+    },
+    {
+      "group": "dunia",
+      "title": "Al Jazeera reports from scene of suspected Kyiv car bomb",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/al-jazeera-reports-from-scene-of-suspected-kyiv-car-bomb?traffic_source=rss",
+      "why": "2 sumber, Al Jazeera"
+    },
+    {
+      "group": "tech",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "why": "1277 poin HN, Hacker News"
+    },
+    {
+      "group": "repo",
+      "title": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "why": "4143 bintang, GitHub"
+    },
+    {
+      "group": "ai",
+      "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
+      "url": "https://huggingface.co/papers/2612.16694",
+      "why": "21 upvote, HF Daily Papers"
+    }
+  ]
+}
