@@ -503,6 +503,46 @@ def score_of(e: dict, attention: dict[str, float] | None = None) -> float:
     return base
 
 
+# Batas item dari satu sumber di dalam satu kelompok. Tanpa ini, kelompok yang
+# didominasi satu sumber menghabiskan seluruh jatah slotnya sendiri.
+PER_SOURCE_CAP = 4
+
+
+def pick_group(events: list[dict], gid: str, limit: int,
+               attention: dict[str, float] | None = None,
+               per_source: int = PER_SOURCE_CAP) -> list[dict]:
+    """Ambil item satu kelompok: pilih pakai skor, tampilkan urut waktu.
+
+    Seleksinya memakai skor (jumlah sumber, perhatian publik, bobot sumber),
+    bukan waktu. Sebelumnya yang dipakai waktu terbit, akibatnya cerita yang
+    ramai dibahas kalah dari item ringan yang kebetulan baru: pada 11 Des 2026
+    sebuah cerita HN 1.120 poin terbuang demi item hiburan yang terbit dua jam
+    lebih baru. Batas per sumber menjaga komposisinya tetap beragam, dan urutan
+    tampil tetap dari yang terbaru supaya enak dibaca.
+    """
+    pool = [e for e in events if e["group"] == gid]
+    pool.sort(key=lambda e: (len(e["sources"]), score_of(e, attention), e["time"] or ""),
+              reverse=True)
+    picked: list[dict] = []
+    sisa: list[dict] = []
+    tally: dict[str, int] = {}
+    for e in pool:
+        src = e["sources"][0] if e["sources"] else ""
+        if len(picked) < limit and tally.get(src, 0) < per_source:
+            picked.append(e)
+            tally[src] = tally.get(src, 0) + 1
+        else:
+            sisa.append(e)
+    # Kalau sumbernya kurang beragam, slot sisa diisi kandidat terbaik
+    # berikutnya supaya jumlah item tidak berkurang dari sebelumnya.
+    for e in sisa:
+        if len(picked) >= limit:
+            break
+        picked.append(e)
+    picked.sort(key=lambda e: e["time"] or "", reverse=True)
+    return picked
+
+
 def build_highlights(events: list[dict], limit: int = 6) -> list[dict]:
     attention = attention_map(events)
     ranked = sorted(events, key=lambda e: score_of(e, attention), reverse=True)
@@ -580,11 +620,10 @@ def build(day: date, keep_previous: bool = True) -> dict:
     merged = cluster(events)
     print(f"  {'cluster':16} {len(events)} -> {len(merged)}", file=sys.stderr)
 
+    attention = attention_map(merged)
     groups = []
     for gid, label, note in GROUPS:
-        items = [e for e in merged if e["group"] == gid]
-        items.sort(key=lambda e: (len(e["sources"]), e["time"] or "", e["weight"]), reverse=True)
-        items = items[:GROUP_LIMIT.get(gid, 8)]
+        items = pick_group(merged, gid, GROUP_LIMIT.get(gid, 8), attention)
         if items:
             groups.append({"id": gid, "label": label, "note": note, "count": len(items),
                            "items": items})
