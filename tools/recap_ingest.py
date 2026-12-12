@@ -503,8 +503,8 @@ def score_of(e: dict, attention: dict[str, float] | None = None) -> float:
     return base
 
 
-# Batas item dari satu sumber di dalam satu kelompok. Tanpa ini, kelompok yang
-# didominasi satu sumber menghabiskan seluruh jatah slotnya sendiri.
+# Batas item dari satu sumber di dalam satu kelompok. Tanpa ini, satu sumber
+# bisa menyapu habis jatah slot kelompoknya sendiri.
 PER_SOURCE_CAP = 4
 
 
@@ -513,32 +513,56 @@ def pick_group(events: list[dict], gid: str, limit: int,
                per_source: int = PER_SOURCE_CAP) -> list[dict]:
     """Ambil item satu kelompok: pilih pakai skor, tampilkan urut waktu.
 
-    Seleksinya memakai skor (jumlah sumber, perhatian publik, bobot sumber),
-    bukan waktu. Sebelumnya yang dipakai waktu terbit, akibatnya cerita yang
-    ramai dibahas kalah dari item ringan yang kebetulan baru: pada 11 Des 2026
-    sebuah cerita HN 1.120 poin terbuang demi item hiburan yang terbit dua jam
-    lebih baru. Batas per sumber menjaga komposisinya tetap beragam, dan urutan
-    tampil tetap dari yang terbaru supaya enak dibaca.
+    Dua aturan, keduanya lahir dari kasus nyata:
+
+    1. Skor, bukan waktu. Urutan lama memakai waktu terbit, jadi bobot cerita
+       tidak pernah dihitung: pada 11 Des 2026 sebuah cerita HN 1.120 poin
+       terbuang demi item hiburan yang terbit dua jam lebih baru, dan pada 12 Des
+       cerita HN 1.459 poin juga ikut terbuang. Skornya dari score_of: jumlah
+       sumber, perhatian publik, bobot sumber.
+    2. Giliran per sumber, dibatasi per_source. Penyeleksian murni skor membuat
+       arXiv hilang sama sekali dari AI dan Riset pada 12 Des (0 dari 12 slot,
+       digantikan enam sumber Hugging Face), karena paper arXiv tidak punya angka
+       upvote sementara item HF punya ribuan suka. Dengan giliran, tiap sumber
+       mengisi satu slot per putaran, urut skor, jadi tidak ada sumber yang hilang
+       selama masih ada slot. Sisa slot setelah cap terpakai diisi kandidat
+       terbaik apa pun supaya kelompok yang sumbernya cuma satu tetap penuh.
+
+    Urutan tampil tetap dari yang terbaru supaya enak dibaca.
     """
     pool = [e for e in events if e["group"] == gid]
     pool.sort(key=lambda e: (len(e["sources"]), score_of(e, attention), e["time"] or ""),
               reverse=True)
-    picked: list[dict] = []
-    sisa: list[dict] = []
-    tally: dict[str, int] = {}
+
+    by_source: dict[str, list[dict]] = {}
     for e in pool:
-        src = e["sources"][0] if e["sources"] else ""
-        if len(picked) < limit and tally.get(src, 0) < per_source:
-            picked.append(e)
-            tally[src] = tally.get(src, 0) + 1
-        else:
-            sisa.append(e)
-    # Kalau sumbernya kurang beragam, slot sisa diisi kandidat terbaik
-    # berikutnya supaya jumlah item tidak berkurang dari sebelumnya.
-    for e in sisa:
+        by_source.setdefault(e["sources"][0] if e["sources"] else "", []).append(e)
+    # Sumber terkuat duluan, supaya yang layak dapat giliran lebih awal.
+    urut = sorted(by_source.items(), key=lambda kv: score_of(kv[1][0], attention), reverse=True)
+
+    picked: list[dict] = []
+    tally: dict[str, int] = {}
+    putaran = 0
+    while len(picked) < limit:
+        nambah = False
+        for src, items in urut:
+            if len(picked) >= limit:
+                break
+            if putaran < len(items) and tally.get(src, 0) < per_source:
+                picked.append(items[putaran])
+                tally[src] = tally.get(src, 0) + 1
+                nambah = True
+        if not nambah:
+            break
+        putaran += 1
+
+    # Cap dilepas hanya kalau kelompok belum penuh, misalnya GitHub di Repo.
+    for e in pool:
         if len(picked) >= limit:
             break
-        picked.append(e)
+        if e not in picked:
+            picked.append(e)
+
     picked.sort(key=lambda e: e["time"] or "", reverse=True)
     return picked
 
