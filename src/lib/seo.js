@@ -220,6 +220,20 @@ export const SITES = [
     features: ['424 techniques', 'Motion demos', 'Ready prompts'],
     slug: 'cinematic-bible',
   },
+  {
+    id: 'upskill',
+    name: 'Upskill',
+    category: 'Apps',
+    tagline: 'A staged learning path for systems engineering',
+    description:
+      'A staged learning path for systems engineering, built from university-grade sources (MIT 6.5840 distributed systems, CMU 15-445 database internals, the PostgreSQL manual, Google SRE books, PortSwigger Web Security Academy, Hugging Face agent courses and more). The material for every module is written out on the site itself, with key points, practice work, a per-module progress marker and a compact reading mode. No backend, 100% client-side.',
+    url: 'https://paimonchan.github.io/upskill/',
+    repo: 'https://github.com/paimonchan/upskill',
+    status: 'live',
+    keywords: ['learn', 'study', 'upskill', 'curriculum', 'roadmap', 'system design', 'distributed', 'database', 'postgresql', 'sql', 'security', 'web security', 'sre', 'reliability', 'cloud', 'agents', 'mcp', 'staff engineer'],
+    features: ['11 sources', '167 modules written out', 'Progress tracker'],
+    slug: 'upskill',
+  },
 ]
 
 /* --- Home page meta --- */

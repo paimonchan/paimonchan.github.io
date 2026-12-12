@@ -26,6 +26,7 @@ import {
   Scan,
   Clapperboard,
   CalendarDays,
+  GraduationCap,
   Globe,
   type LucideProps,
 } from 'lucide-react'
@@ -81,6 +82,7 @@ const ICONS: Record<string, ComponentType<LucideProps>> = {
   'short-draft': Clapperboard,
   'daily-recap': CalendarDays,
   paimonitor: Activity,
+  upskill: GraduationCap,
 }
 
 /** Fallback icon for entries that haven't been mapped yet. */
