@@ -1468,7 +1468,7 @@
      "id": "feed:720113044601",
      "group": "tulisan",
      "title": "GPT-6.3 Astra",
-     "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‐6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable",
+     "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT-6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable",
      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
      "sources": [
       "Simon Willison"
