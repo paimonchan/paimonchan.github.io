@@ -1,0 +1,1601 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T23:31:22+07:00",
+  "total": 76,
+  "sources": [
+    "Al Jazeera",
+    "Antara",
+    "Ars Technica",
+    "Astral Codex Ten",
+    "BBC World",
+    "Bloomberg",
+    "CNN Indonesia",
+    "GitHub",
+    "HF Blog",
+    "HF Daily Papers",
+    "HF Trending",
+    "Hacker News",
+    "Jim Nielsen",
+    "Krebs on Security",
+    "NASA",
+    "NPR World",
+    "NYT World",
+    "Nature",
+    "Phys.org",
+    "ScienceDaily",
+    "Simon Willison",
+    "SpaceNews",
+    "TechCrunch",
+    "The Verge",
+    "arXiv"
+  ],
+  "groups": [
+    {
+      "id": "dunia",
+      "label": "Dunia",
+      "note": "Peristiwa internasional dari kantor berita utama.",
+      "count": 12,
+      "items": [
+        {
+          "id": "feed:188160087325",
+          "group": "dunia",
+          "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+          "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements\".",
+          "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+          "sources": [
+            "BBC World"
+          ],
+          "domain": "bbc.co.uk",
+          "time": "2026-12-17T22:55:52+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
+          "extra": {}
+        },
+        {
+          "id": "feed:891260562664",
+          "group": "dunia",
+          "title": "Sicily to offer €500 a month to stop young people leaving",
+          "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
+          "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+          "sources": [
+            "BBC World"
+          ],
+          "domain": "bbc.co.uk",
+          "time": "2026-12-17T22:54:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
+          "extra": {}
+        },
+        {
+          "id": "feed:334713802424",
+          "group": "dunia",
+          "title": "How the Ebola Response Collapsed in This Congolese Town",
+          "summary": "Declan Walsh, our chief Africa correspondent, visited the Congolese town of Bafwasende where the ebola response effectively collapsed after a nurse was killed and the new treatment center firebombed.",
+          "url": "https://www.nytimes.com/video/world/africa/100000011263367/how-the-ebola-response-collapsed-in-this-congolese-town.html",
+          "sources": [
+            "NYT World"
+          ],
+          "domain": "nytimes.com",
+          "time": "2026-12-17T22:42:20+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:834499297857",
+          "group": "dunia",
+          "title": "Israel's New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says",
+          "summary": "The meeting, which is expected to take place on Tuesday, would be Gadi Eisenkot's first face-to-face with the president.",
+          "url": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html",
+          "sources": [
+            "NYT World"
+          ],
+          "domain": "nytimes.com",
+          "time": "2026-12-17T22:31:27+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:1251881216",
+          "group": "dunia",
+          "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+          "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+          "sources": [
+            "BBC World"
+          ],
+          "domain": "bbc.co.uk",
+          "time": "2026-12-17T21:55:05+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
+          "extra": {}
+        },
+        {
+          "id": "feed:932187679187",
+          "group": "dunia",
+          "title": "UK's Burnham announces plan to replace House of Lords with elected senate",
+          "summary": "Prime Minister Andy Burnham reveals 10-year national plan to shift power from London to regions and communities.",
+          "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss",
+          "sources": [
+            "Al Jazeera",
+            "NYT World"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-17T21:26:48+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "NYT World",
+                "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+                "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:23822255980",
+          "group": "dunia",
+          "title": "LIVE: US House overwhelmingly votes to override Trump veto of Epstein bill",
+          "summary": "The House voted 415-5 to override Trump's veto of bill seeking to force the release of more records on Jeffrey Epstein.",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
+          "sources": [
+            "Al Jazeera",
+            "BBC World"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-17T21:00:16+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "BBC World",
+                "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+                "title": "What's in the new Epstein bill and why is Trump trying to block it?"
+              },
+              {
+                "source": "BBC World",
+                "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+                "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:423319714570",
+          "group": "dunia",
+          "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+          "summary": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
+          "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+          "sources": [
+            "NPR World"
+          ],
+          "domain": "npr.org",
+          "time": "2026-12-17T19:13:24+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:191609252813",
+          "group": "dunia",
+          "title": "Will the 'mother of all deals' solve all tensions between the EU and India?",
+          "summary": "Some trade analysts remain sceptical about whether the agreement will meaningfully strengthen EU-India ties.",
+          "url": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india?traffic_source=rss",
+          "sources": [
+            "Al Jazeera",
+            "BBC World"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-17T18:56:50+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "BBC World",
+                "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+                "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:691951586965",
+          "group": "dunia",
+          "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+          "summary": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+          "sources": [
+            "NPR World"
+          ],
+          "domain": "npr.org",
+          "time": "2026-12-17T17:22:33+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:896416439993",
+          "group": "dunia",
+          "title": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
+          "summary": "As U.S. pressure on Cuba intensifies and speculation grows about possible military action, Havana is making a diplomatic overture by agreeing to release more than 700 prisoners.",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners",
+          "sources": [
+            "NPR World"
+          ],
+          "domain": "npr.org",
+          "time": "2026-12-17T16:21:11+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "NPR World",
+                "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+                "title": "Cuba frees 700 prisoners as Trump turns up pressure"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:393662156128",
+          "group": "dunia",
+          "title": "World Leaders Push Back on Trump Policies at G20 Summit",
+          "summary": "There was a subtle but notable shift in the interactions among President Trump and his guests at the G20 summit, many of whom made it clear they believed the United States was on the wrong course.",
+          "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
+          "sources": [
+            "NYT World",
+            "NPR World"
+          ],
+          "domain": "nytimes.com",
+          "time": "2026-12-17T05:41:31+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 11,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "NPR World",
+                "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+                "title": "Takeaways from the Trump-hosted G20 summit"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "indonesia",
+      "label": "Indonesia",
+      "note": "Berita dalam negeri.",
+      "count": 10,
+      "items": [
+        {
+          "id": "feed:575221345368",
+          "group": "indonesia",
+          "title": "Polda Banten Siapkan 2.443 Personel Gabungan Amankan Nataru",
+          "summary": "Polda Banten siapkan 2.443 personel untuk pengamanan Natal dan Tahun Baru di jalur lalu lintas, tempat ibadah, dan objek wisata.",
+          "url": "https://www.cnnindonesia.com/nasional/20261217214116-12-1440244/polda-banten-siapkan-2443-personel-gabungan-amankan-nataru",
+          "sources": [
+            "CNN Indonesia"
+          ],
+          "domain": "cnnindonesia.com",
+          "time": "2026-12-17T23:30:13+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:426783265179",
+          "group": "indonesia",
+          "title": "Menteri UMKM minta pembinaan UMKM disesuaikan tahap perkembangan usaha",
+          "summary": "Menteri Usaha Mikro, Kecil, dan Menengah (UMKM) Maman Abdurrahman meminta lembaga inkubator menyesuaikan pembinaan",
+          "url": "https://www.antaranews.com/berita/5926481/menteri-umkm-minta-pembinaan-umkm-disesuaikan-tahap-perkembangan-usaha",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-17T23:19:37+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:303334037298",
+          "group": "indonesia",
+          "title": "Polres Bintan gagalkan upaya pengedaran 10 kilogram sabu-sabu",
+          "summary": "Kepolisian Resor (Polres) Bintan di Provinsi Kepulauan Riau menggagalkan upaya pengedaran 10 kilogram sabu-sabu",
+          "url": "https://www.antaranews.com/berita/5926478/polres-bintan-gagalkan-upaya-pengedaran-10-kilogram-sabu-sabu",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-17T23:18:07+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:442086377156",
+          "group": "indonesia",
+          "title": "Pabrik Kimia di Houston Terbakar, Warga Diimbau Berlindung",
+          "summary": "Kebakaran melanda pabrik bahan kimia seluas 4.000 hektar milik LyondellBasell di Channelview, Texas pada Rabu (16/12).",
+          "url": "https://www.cnnindonesia.com/internasional/20261217123051-139-1439973/pabrik-kimia-di-houston-terbakar-warga-diimbau-berlindung",
+          "sources": [
+            "CNN Indonesia"
+          ],
+          "domain": "cnnindonesia.com",
+          "time": "2026-12-17T23:15:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:226398428258",
+          "group": "indonesia",
+          "title": "KPK limpahkan berkas perkara dan dakwaan 4 tersangka kasus Bank BJB",
+          "summary": "Komisi Pemberantasan Korupsi (KPK) melimpahkan berkas perkara dan surat dakwaan empat tersangka kasus dugaan korupsi",
+          "url": "https://www.antaranews.com/berita/5926475/kpk-limpahkan-berkas-perkara-dan-dakwaan-4-tersangka-kasus-bank-bjb",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-17T23:13:09+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:97338979642",
+          "group": "indonesia",
+          "title": "Polres Cilegon siapkan pengalihan penyeberangan antisipasi banjir",
+          "summary": "ANTARA - Satlantas Polres Cilegon menyiapkan pengalihan penyeberangan untuk mengantisipasi banjir dan kepadatan di",
+          "url": "https://www.antaranews.com/video/5926466/polres-cilegon-siapkan-pengalihan-penyeberangan-antisipasi-banjir",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-17T23:10:01+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:645042555721",
+          "group": "indonesia",
+          "title": "Raul Fernandez Resmi Gabung Ducati di MotoGP 2027",
+          "summary": "Pembalap asal Spanyol, Raul Fernandez, resmi bergabung dengan Ducati Lenovo Team untuk MotoGP 2026, Kamis (17/12).",
+          "url": "https://www.cnnindonesia.com/olahraga/20261217230012-156-1440252/raul-fernandez-resmi-gabung-ducati-di-motogp-2027",
+          "sources": [
+            "CNN Indonesia"
+          ],
+          "domain": "cnnindonesia.com",
+          "time": "2026-12-17T23:07:10+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:681730684696",
+          "group": "indonesia",
+          "title": "Pemerintah targetkan 1,67 juta lapangan kerja dari wirausaha baru",
+          "summary": "Pemerintah menargetkan penciptaan 835.000 wirausaha baru hingga 2029 yang berpotensi membuka sekitar 1,67 juta lapangan",
+          "url": "https://www.antaranews.com/berita/5926472/pemerintah-targetkan-167-juta-lapangan-kerja-dari-wirausaha-baru",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-17T23:04:18+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:919410713145",
+          "group": "indonesia",
+          "title": "Jadwal Tayang dan Sinopsis Red, White dan Royal Wedding",
+          "summary": "Red, White dan Royal Wedding tayang 10 Februari 2027, cek sinopsisnya.",
+          "url": "https://www.cnnindonesia.com/hiburan/20261217082946-220-1439859/sekuel-rwrb-red-white-and-royal-wedding-tayang-10-februari",
+          "sources": [
+            "CNN Indonesia"
+          ],
+          "domain": "cnnindonesia.com",
+          "time": "2026-12-17T23:00:23+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:745689401725",
+          "group": "indonesia",
+          "title": "DJP catat setoran Rp1,4 triliun dari penerapan pajak minimum global",
+          "summary": "Direktorat Jenderal Pajak (DJP) Kementerian Keuangan mencatat penerimaan pajak sebesar Rp1,4 triliun dari penerapan",
+          "url": "https://www.antaranews.com/berita/5926469/djp-catat-setoran-rp14-triliun-dari-penerapan-pajak-minimum-global",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-17T22:55:07+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "bisnis",
+      "label": "Bisnis & Pasar",
+      "note": "Pasar, perusahaan, ekonomi.",
+      "count": 7,
+      "items": [
+        {
+          "id": "feed:151107970794",
+          "group": "bisnis",
+          "title": "Foreign Demand for Canadian Government Bonds Sets Record High",
+          "summary": "Foreign investors purchased a record amount of Canadian government bonds this year as Prime Minister Mark Carney ramps up public spending and seeks to attract global capital to finance the country's investment ambitions.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/foreign-demand-for-canadian-government-bonds-sets-record-high",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-17T22:40:31+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:583982855111",
+          "group": "bisnis",
+          "title": "Brazil Seeks to Move Master-Linked Liabilities Off BRB's Books",
+          "summary": "Brazil's government will propose stripping liabilities linked to the collapse of Banco Master SA from Banco de Brasilia SA's balance sheet in a bid to rescue the struggling lender without resorting to a federal takeover.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/brazil-seeks-to-move-master-linked-liabilities-off-brb-s-books",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-17T22:25:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:234857082585",
+          "group": "bisnis",
+          "title": "Bailey Says BOE 'Can't Rule Out' Rate Hikes in Future",
+          "summary": "Bank of England Governor Andrew Bailey speaks about inflation and the outlook for interest rates following today's decision by the Monetary Policy Committee to leave rates unchanged at 4%.",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-17/bailey-says-boe-can-t-rule-out-rate-hikes-in-future-video",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-17T22:23:36+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:555705946177",
+          "group": "bisnis",
+          "title": "Struggling Wittenberg University Gets Bond Lifeline With Strings Attached",
+          "summary": "Wittenberg University just got a lifeline, courtesy of the municipal-bond market.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/struggling-wittenberg-university-gets-bond-lifeline-with-strings-attached",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-17T21:30:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:937835541029",
+          "group": "bisnis",
+          "title": "Julius Baer Settles With Staffer Who Alleged Iran, Russia Ties",
+          "summary": "Julius Baer Group Ltd. has settled a labor court lawsuit with a staffer who claimed he was dismissed after raising the alarm about alleged sanctions violations linked to the taking on of clients from Iran and Russia.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/julius-baer-settles-with-staffer-who-alleged-iran-russia-ties",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-17T21:18:24+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:546122333698",
+          "group": "bisnis",
+          "title": "Bolivia Passes Investment Bill to Move Away From State-Led Model",
+          "summary": "Bolivia's senate approved an investment bill Wednesday evening as President Rodrigo Paz seeks to shift the economy away from a state-led model and attract private capital.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/bolivia-passes-investment-bill-to-move-away-from-state-led-model",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-17T21:11:07+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:288410346786",
+          "group": "bisnis",
+          "title": "Highland Spring Taps Bridge Lender as Owner's Debt Sours",
+          "summary": "Highland Spring Ltd., the bottled-water company controlled by the Emirati Al Tajir family, has turned to a bridge lender to help refinance its bank debt as some of the dynasty's prized London properties come under pressure.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/highland-spring-taps-bridge-lender-as-owner-s-debt-sours",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-17T20:46:59+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "label": "Tech",
+      "note": "Produk, industri, dan diskusi teknis.",
+      "count": 14,
+      "items": [
+        {
+          "id": "feed:827065208619",
+          "group": "tech",
+          "title": "The Halide camera app is now faster at capturing photos",
+          "summary": "Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday.",
+          "url": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
+          "sources": [
+            "The Verge"
+          ],
+          "domain": "theverge.com",
+          "time": "2026-12-17T23:02:44+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:679698780212",
+          "group": "tech",
+          "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+          "summary": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
+          "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
+          "sources": [
+            "TechCrunch"
+          ],
+          "domain": "techcrunch.com",
+          "time": "2026-12-17T23:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:572613968385",
+          "group": "tech",
+          "title": "Signal's Meredith Whittaker warns AI could end private messaging within two years",
+          "summary": "Today, I'm talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal.",
+          "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+          "sources": [
+            "The Verge"
+          ],
+          "domain": "theverge.com",
+          "time": "2026-12-17T22:57:44+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:922726599981",
+          "group": "tech",
+          "title": "Spotify will let you stream your own uploaded music and podcast files anywhere",
+          "summary": "Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like your phone, smart home speaker, TV, or",
+          "url": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
+          "sources": [
+            "The Verge"
+          ],
+          "domain": "theverge.com",
+          "time": "2026-12-17T22:41:55+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:71236659710",
+          "group": "tech",
+          "title": "Frontier labs aren't opening up AI chatbots for user safety testing",
+          "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+          "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+          "sources": [
+            "TechCrunch"
+          ],
+          "domain": "techcrunch.com",
+          "time": "2026-12-17T22:21:16+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:838597378336",
+          "group": "tech",
+          "title": "TikTok fined $2B by EU over harmful impact of its 'addictive design'",
+          "summary": "Regulators are demanding changes to features such as infinite scrolling and autoplay, which lead to \"excessive and compulsive use of its service,\" the commission said in its announcement on Thursday.",
+          "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+          "sources": [
+            "TechCrunch",
+            "Hacker News"
+          ],
+          "domain": "techcrunch.com",
+          "time": "2026-12-17T22:14:50+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 156
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "Hacker News",
+                "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+                "title": "TikTok Fined a Record $2B in Europe over 'Addictive Design'"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:669486843584",
+          "group": "tech",
+          "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
+          "summary": "Demand for electricity is rising at unprecedented rates, which helped energy finance platform Crux raise $100 million.",
+          "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+          "sources": [
+            "TechCrunch"
+          ],
+          "domain": "techcrunch.com",
+          "time": "2026-12-17T22:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:751386575059",
+          "group": "tech",
+          "title": "Hands-on with Microsoft's faster, lighter, Rust-based Xbox PC app",
+          "summary": "Microsoft's Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
+          "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2026-12-17T21:10:45+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:395908840928",
+          "group": "tech",
+          "title": "Science Corp. is making a \"living\" brain implant",
+          "summary": "Company is working on device to treat Parkinson's with living brain cells, electronic components.",
+          "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2026-12-17T20:00:01+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:71422969231",
+          "group": "tech",
+          "title": "ESA member states approve 1% of funding required for human spaceflight program",
+          "summary": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
+          "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2026-12-17T19:15:24+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "hn:50928210",
+          "group": "tech",
+          "title": "Linux privilege escalation on every kernel from v4.20",
+          "summary": "https://agus.red/DirtyWrap",
+          "url": "https://seclists.org/oss-sec/2026/q4/1214",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "seclists.org",
+          "time": "2026-12-17T07:04:32+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 569
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 243,
+            "diskusi": "https://news.ycombinator.com/item?id=50928210"
+          }
+        },
+        {
+          "id": "hn:50927980",
+          "group": "tech",
+          "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+          "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service-your messaging apps, smart home devices, your laptop or your phone-to build surveillance",
+          "url": "https://news.ycombinator.com/item?id=50927980",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "news.ycombinator.com",
+          "time": "2026-12-17T06:44:46+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 2276
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 909,
+            "diskusi": "https://news.ycombinator.com/item?id=50927980"
+          }
+        },
+        {
+          "id": "hn:50927814",
+          "group": "tech",
+          "title": "I don't want your goddamn Claude output",
+          "summary": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive.",
+          "url": "https://news.ycombinator.com/item?id=50927814",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "news.ycombinator.com",
+          "time": "2026-12-17T06:28:40+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 1717
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 770,
+            "diskusi": "https://news.ycombinator.com/item?id=50927814"
+          }
+        },
+        {
+          "id": "hn:50926931",
+          "group": "tech",
+          "title": "Windscribe Is Leaving Canada",
+          "summary": "",
+          "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "windscribe.com",
+          "time": "2026-12-17T05:05:48+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 742
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 154,
+            "diskusi": "https://news.ycombinator.com/item?id=50926931"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "label": "AI & Riset",
+      "note": "Model, paper, dan riset.",
+      "count": 12,
+      "items": [
+        {
+          "id": "feed:27683460974",
+          "group": "ai",
+          "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+          "summary": "",
+          "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+          "sources": [
+            "HF Blog"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-12-17T07:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:824471711350",
+          "group": "ai",
+          "title": "SmolSwarm: learning to collaborate through self-distillation",
+          "summary": "",
+          "url": "https://huggingface.co/blog/smolswarm",
+          "sources": [
+            "HF Blog"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-12-17T07:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "arxiv:2612.27231v1",
+          "group": "ai",
+          "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+          "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma.",
+          "url": "http://arxiv.org/abs/2612.27231v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-17T01:59:56+07:00",
+          "metric": null,
+          "tags": [
+            "cs.CV"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Shilong Zhang",
+              "Shoufa Chen",
+              "Yatai Ji",
+              "Hui Ding"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.27227v1",
+          "group": "ai",
+          "title": "Sampling a Language Model by Perturbing Its Weights",
+          "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed.",
+          "url": "http://arxiv.org/abs/2612.27227v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-17T01:59:34+07:00",
+          "metric": null,
+          "tags": [
+            "cs.AI"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Akshat Gupta",
+              "Alexander Lu",
+              "Janice May Lin",
+              "Marquita Ellis"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.27220v1",
+          "group": "ai",
+          "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+          "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments.",
+          "url": "http://arxiv.org/abs/2612.27220v1",
+          "sources": [
+            "arXiv",
+            "HF Daily Papers"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-17T01:59:00+07:00",
+          "metric": {
+            "label": "upvote",
+            "value": 9
+          },
+          "tags": [
+            "cs.SD"
+          ],
+          "weight": 8,
+          "extra": {
+            "penulis": [
+              "Or Tal",
+              "Yossi Adi"
+            ],
+            "lainnya": [
+              {
+                "source": "HF Daily Papers",
+                "url": "https://huggingface.co/papers/2612.27220",
+                "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:928646783863",
+          "group": "ai",
+          "title": "Hugging Face Memo Series",
+          "summary": "",
+          "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+          "sources": [
+            "HF Blog"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-12-16T19:20:44+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "hfp:2611.09218",
+          "group": "ai",
+          "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
+          "summary": "Automated harness optimization improves agents by learning from trajectories and task feedback. Existing offline methods use reference answers to optimize harnesses for reuse on held-out tasks.",
+          "url": "https://huggingface.co/papers/2611.09218",
+          "sources": [
+            "HF Daily Papers"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "upvote",
+            "value": 27
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {
+            "penulis": [
+              "Yuhao Tan",
+              "Hanyun Jiang",
+              "Fangkai Yang",
+              "Yuan Yao"
+            ]
+          }
+        },
+        {
+          "id": "hfm:Qwen/Qwen4-35B-A3B",
+          "group": "ai",
+          "title": "Qwen/Qwen4-35B-A3B",
+          "summary": "",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "sources": [
+            "HF Trending"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "suka",
+            "value": 10318
+          },
+          "tags": [
+            "image-text-to-text"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 378565,
+            "lainnya": [
+              {
+                "source": "HF Trending",
+                "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+                "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+              },
+              {
+                "source": "HF Trending",
+                "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+                "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+              },
+              {
+                "source": "HF Trending",
+                "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+                "title": "unsloth/Qwen4-35B-A3B-GGUF"
+              },
+              {
+                "source": "HF Trending",
+                "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+                "title": "ukisai/Swift-Qwen4-35B-A3B"
+              }
+            ]
+          }
+        },
+        {
+          "id": "hfp:2612.26249",
+          "group": "ai",
+          "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
+          "summary": "Consumer dual-fisheye panoramic cameras have made panoramic capture widely accessible, yet existing pipelines typically require stitching images before passing them to separate downstream models, each of which must independently handle the inherent panoramic",
+          "url": "https://huggingface.co/papers/2612.26249",
+          "sources": [
+            "HF Daily Papers"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "upvote",
+            "value": 12
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {
+            "penulis": [
+              "Junsong Zhang",
+              "Ziyang Wang",
+              "Zhijie Shen",
+              "Yinxi He"
+            ]
+          }
+        },
+        {
+          "id": "hfm:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "group": "ai",
+          "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "summary": "",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sources": [
+            "HF Trending"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "suka",
+            "value": 3483
+          },
+          "tags": [
+            "image-text-to-text"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 66827
+          }
+        },
+        {
+          "id": "hfp:2612.26601",
+          "group": "ai",
+          "title": "Implicit Neural Tokenizers",
+          "summary": "We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers. While training the tokenizer end-to-end alongside the language model has so far required a dedicated architecture (e.g., via latent tokenization as in DTP and H-Net)",
+          "url": "https://huggingface.co/papers/2612.26601",
+          "sources": [
+            "HF Daily Papers"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "upvote",
+            "value": 3
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {
+            "penulis": [
+              "Benjamin Minixhofer",
+              "Clara Meister",
+              "Omer Goldman",
+              "Anna Korhonen"
+            ]
+          }
+        },
+        {
+          "id": "hfm:ideogram-ai/Ideogram-4.6-dev",
+          "group": "ai",
+          "title": "ideogram-ai/Ideogram-4.6-dev",
+          "summary": "",
+          "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+          "sources": [
+            "HF Trending"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "suka",
+            "value": 1329
+          },
+          "tags": [
+            "image-to-image"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 9175
+          }
+        }
+      ]
+    },
+    {
+      "id": "sains",
+      "label": "Sains & Antariksa",
+      "note": "Temuan dan misi.",
+      "count": 9,
+      "items": [
+        {
+          "id": "feed:894354340516",
+          "group": "sains",
+          "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
+          "summary": "PHOENIX, AZ, 17 December 2026 - Spirit Electronics, a vertically integrated electronics design and manufacturing solutions provider, today announced a strategic collaboration with ForwardEdge ASIC to further expand its domestic [ ] The",
+          "url": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/",
+          "sources": [
+            "SpaceNews"
+          ],
+          "domain": "spacenews.com",
+          "time": "2026-12-17T23:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:29450952158",
+          "group": "sains",
+          "title": "Moog to Provide Cruise Stage Thrusters for NASA's SkyFall Mars Mission",
+          "summary": "East Aurora, NY - Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA's Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency's [ ] The post Moog to Provide Cruise Stage Thrusters for",
+          "url": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
+          "sources": [
+            "SpaceNews"
+          ],
+          "domain": "spacenews.com",
+          "time": "2026-12-17T22:52:56+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:182920690994",
+          "group": "sains",
+          "title": "APOD: 2026 December 17 - Geminids Between Winter Walnut Trees",
+          "summary": "APOD Science APOD APOD: 2026 December 17 - Today's APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+          "sources": [
+            "NASA"
+          ],
+          "domain": "science.nasa.gov",
+          "time": "2026-12-17T12:05:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:710923779066",
+          "group": "sains",
+          "title": "Terra's Parting Shot",
+          "summary": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth's land, oceans, and atmosphere.",
+          "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+          "sources": [
+            "NASA"
+          ],
+          "domain": "science.nasa.gov",
+          "time": "2026-12-17T12:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:282435129701",
+          "group": "sains",
+          "title": "Peptide cuts weight and appetite - without side effects of GLP-1 drugs",
+          "summary": "",
+          "url": "https://www.nature.com/articles/d41586-026-04072-1",
+          "sources": [
+            "Nature"
+          ],
+          "domain": "nature.com",
+          "time": "2026-12-17T07:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:179794611345",
+          "group": "sains",
+          "title": "What does Jason Arday's death mean for sociology?",
+          "summary": "",
+          "url": "https://www.nature.com/articles/d41586-026-03873-8",
+          "sources": [
+            "Nature"
+          ],
+          "domain": "nature.com",
+          "time": "2026-12-17T07:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:305566073696",
+          "group": "sains",
+          "title": "Part of the pituitary gland originated as a paired organ in the mouth, fish fossils suggest",
+          "summary": "Uncovering fundamental new insights into the anatomy and evolutionary history of a key organ in vertebrates, including humans, is a rare feat in 21st-century biology. A Czech-led international research team has just achieved that.",
+          "url": "https://phys.org/news/2026-12-pituitary-gland-paired-mouth-fish.html",
+          "sources": [
+            "Phys.org"
+          ],
+          "domain": "phys.org",
+          "time": null,
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:770542331742",
+          "group": "sains",
+          "title": "Ancient \"penis worms\" hold genetic secrets from the dawn of animal life",
+          "summary": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years.",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+          "sources": [
+            "ScienceDaily"
+          ],
+          "domain": "sciencedaily.com",
+          "time": null,
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:992566908306",
+          "group": "sains",
+          "title": "Weather systems increase heat release from the ocean to the atmosphere worldwide",
+          "summary": "Heat exchange between the ocean and atmosphere is a key process that regulates the Earth's climate. Areas where warm and cold currents converge are known for particularly strong heat exchange owing to large amounts of heat released from",
+          "url": "https://phys.org/news/2026-12-weather-ocean-atmosphere-worldwide.html",
+          "sources": [
+            "Phys.org"
+          ],
+          "domain": "phys.org",
+          "time": null,
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "repo",
+      "label": "Repo & Tools",
+      "note": "Proyek yang baru naik.",
+      "count": 7,
+      "items": [
+        {
+          "id": "gh:xzx34/PaperDraw",
+          "group": "repo",
+          "title": "xzx34/PaperDraw",
+          "summary": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+          "url": "https://github.com/xzx34/PaperDraw",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-16T21:50:17Z",
+          "metric": {
+            "label": "bintang",
+            "value": 522
+          },
+          "tags": [
+            "Python"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:SirilLM/siri-llm",
+          "group": "repo",
+          "title": "SirilLM/siri-llm",
+          "summary": "Siri 大模型:把 Siri 的通用问答和画图改成你自己的大模型",
+          "url": "https://github.com/SirilLM/siri-llm",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-16T14:01:50Z",
+          "metric": {
+            "label": "bintang",
+            "value": 1361
+          },
+          "tags": [
+            "JavaScript"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:TiElixir/blender-anything",
+          "group": "repo",
+          "title": "TiElixir/blender-anything",
+          "summary": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+          "url": "https://github.com/TiElixir/blender-anything",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-16T12:56:18Z",
+          "metric": {
+            "label": "bintang",
+            "value": 502
+          },
+          "tags": [
+            "Python"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:Send-from-my-Claude/AI-book",
+          "group": "repo",
+          "title": "Send-from-my-Claude/AI-book",
+          "summary": "",
+          "url": "https://github.com/Send-from-my-Claude/AI-book",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-16T12:01:38Z",
+          "metric": {
+            "label": "bintang",
+            "value": 344
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:huizhi-ai/AI-IAM",
+          "group": "repo",
+          "title": "huizhi-ai/AI-IAM",
+          "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+          "url": "https://github.com/huizhi-ai/AI-IAM",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-16T08:59:17Z",
+          "metric": {
+            "label": "bintang",
+            "value": 436
+          },
+          "tags": [
+            "Java"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:yushu-ing/MacOverseas",
+          "group": "repo",
+          "title": "yushu-ing/MacOverseas",
+          "summary": "【Mac外区伴侣】专为中国大陆 Mac 打造的原生外区生态体检与解锁启动台(Liquid Glass)",
+          "url": "https://github.com/yushu-ing/MacOverseas",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-16T07:40:07Z",
+          "metric": {
+            "label": "bintang",
+            "value": 423
+          },
+          "tags": [
+            "Swift"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:naklecha/caramel-2",
+          "group": "repo",
+          "title": "naklecha/caramel-2",
+          "summary": "Caramel-2, a voice model that runs on your MacBook",
+          "url": "https://github.com/naklecha/caramel-2",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-16T01:37:29Z",
+          "metric": {
+            "label": "bintang",
+            "value": 617
+          },
+          "tags": [
+            "Python"
+          ],
+          "weight": 7,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "tulisan",
+      "label": "Tulisan",
+      "note": "Esai dan catatan panjang.",
+      "count": 5,
+      "items": [
+        {
+          "id": "feed:179978613099",
+          "group": "tulisan",
+          "title": "Supplements I've Stuck With",
+          "summary": "",
+          "url": "https://www.astralcodexten.com/p/supplements-ive-stuck-with",
+          "sources": [
+            "Astral Codex Ten"
+          ],
+          "domain": "astralcodexten.com",
+          "time": "2026-12-17T08:58:39+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:834316233570",
+          "group": "tulisan",
+          "title": "Datasette Enrichments (Datasette Advent Day 16)",
+          "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions.",
+          "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+          "sources": [
+            "Simon Willison"
+          ],
+          "domain": "simonwillison.net",
+          "time": "2026-12-17T06:54:15+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "Simon Willison",
+                "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+                "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:834316233570",
+          "group": "tulisan",
+          "title": "datasette-enrichments 0.7a0",
+          "summary": "Release: datasette-enrichments 0.7a0 Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding.",
+          "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+          "sources": [
+            "Simon Willison"
+          ],
+          "domain": "simonwillison.net",
+          "time": "2026-12-17T05:37:40+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:375620940424",
+          "group": "tulisan",
+          "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+          "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks.",
+          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+          "sources": [
+            "Krebs on Security"
+          ],
+          "domain": "krebsonsecurity.com",
+          "time": "2026-12-16T10:00:29+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:864355072218",
+          "group": "tulisan",
+          "title": "re: Motivated Explanations",
+          "summary": "I really enjoyed \" If math is more than proof, we need to better celebrate the rest of it \" by Grant Sanderson. The thrust of his idea is that the work of a mathematician can be so much more than just writing proofs.",
+          "url": "https://blog.jim-nielsen.com/2026/motivated-explanations/",
+          "sources": [
+            "Jim Nielsen"
+          ],
+          "domain": "blog.jim-nielsen.com",
+          "time": "2026-12-16T02:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "narrative": [
+    {
+      "body": "Politik Amerika mendominasi: DPR AS membatalkan veto Trump atas RUU keterbukaan berkas Epstein dengan suara 415-5, sementara KTT G20 di Miami justru jadi panggung kritik para pemimpin dunia terhadap kebijakan Trump, dan Zelensky menyebut ucapan Trump soal Ukraina sebagai omong kosong."
+    },
+    {
+      "body": "Tema privasi dan regulasi platform muncul berulang: Bill C-22 Kanada yang disebut membongkar privasi memuncaki Hacker News dengan 2.276 poin, Windscribe menyatakan hengkang dari Kanada (742 poin), dan Uni Eropa mendenda TikTok 2 miliar dolar karena desain yang dianggap adiktif."
+    },
+    {
+      "body": "Di dunia AI dan perangkat lunak, dua keluhan praktis paling ramai: luapan keluaran Claude (1.717 poin) dan celah eskalasi hak akses Linux yang disebut berdampak sejak kernel v4.20 (569 poin). Di sisi model, Qwen4-35B-A3B masih yang paling banyak disukai di Hugging Face (10.318 suka)."
+    },
+    {
+      "body": "Dari dalam negeri, pengamanan Natal dan Tahun Baru disiapkan dengan 2.443 personel di Banten, KPK melimpahkan berkas dan dakwaan empat tersangka kasus Bank BJB, dan DJP mencatat setoran Rp1,4 triliun dari penerapan pajak minimum global."
+    }
+  ],
+  "highlights": [
+    {
+      "group": "dunia",
+      "title": "World Leaders Push Back on Trump Policies at G20 Summit",
+      "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
+      "why": "2 sumber, NYT World"
+    },
+    {
+      "group": "ai",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "url": "http://arxiv.org/abs/2612.27220v1",
+      "why": "2 sumber, 9 upvote, arXiv"
+    },
+    {
+      "group": "dunia",
+      "title": "UK's Burnham announces plan to replace House of Lords with elected senate",
+      "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss",
+      "why": "2 sumber, Al Jazeera"
+    },
+    {
+      "group": "tech",
+      "title": "TikTok fined $2B by EU over harmful impact of its 'addictive design'",
+      "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+      "why": "2 sumber, 156 poin HN, TechCrunch"
+    },
+    {
+      "group": "tech",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "why": "2276 poin HN, Hacker News"
+    },
+    {
+      "group": "repo",
+      "title": "SirilLM/siri-llm",
+      "url": "https://github.com/SirilLM/siri-llm",
+      "why": "1361 bintang, GitHub"
+    }
+  ]
+}
