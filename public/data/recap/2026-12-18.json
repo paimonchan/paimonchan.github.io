@@ -1,0 +1,1551 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T23:31:11+07:00",
+  "total": 76,
+  "sources": [
+    "Al Jazeera",
+    "Antara",
+    "Ars Technica",
+    "Astral Codex Ten",
+    "BBC World",
+    "Bloomberg",
+    "CNN Indonesia",
+    "GitHub",
+    "HF Blog",
+    "HF Daily Papers",
+    "HF Trending",
+    "Hacker News",
+    "Jim Nielsen",
+    "Krebs on Security",
+    "NASA",
+    "NPR World",
+    "NYT World",
+    "Nature",
+    "Phys.org",
+    "ScienceDaily",
+    "Simon Willison",
+    "SpaceNews",
+    "TechCrunch",
+    "The Verge",
+    "arXiv"
+  ],
+  "groups": [
+    {
+      "id": "dunia",
+      "label": "Dunia",
+      "note": "Peristiwa internasional dari kantor berita utama.",
+      "count": 12,
+      "items": [
+        {
+          "id": "feed:133939018461",
+          "group": "dunia",
+          "title": "We have never seen this many cyber-attacks. This is why they're happening",
+          "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+          "sources": [
+            "BBC World"
+          ],
+          "domain": "bbc.co.uk",
+          "time": "2026-12-18T23:25:48+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
+          "extra": {}
+        },
+        {
+          "id": "feed:689347033885",
+          "group": "dunia",
+          "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+          "summary": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
+          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+          "sources": [
+            "BBC World"
+          ],
+          "domain": "bbc.co.uk",
+          "time": "2026-12-18T23:24:32+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
+          "extra": {}
+        },
+        {
+          "id": "feed:303223537055",
+          "group": "dunia",
+          "title": "Sex Is Not a 'Marital Duty,' New French Law Makes Clear",
+          "summary": "France's civil code never explicitly said that spouses were obliged to have sex with each other, but French courts had often interpreted it that way.",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/france-sex-marital-duty-law.html",
+          "sources": [
+            "NYT World"
+          ],
+          "domain": "nytimes.com",
+          "time": "2026-12-18T23:21:48+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:392940772648",
+          "group": "dunia",
+          "title": "The UK's House of Lords Survived Centuries. Is This How It Ends?",
+          "summary": "The British prime minister's plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
+          "sources": [
+            "NYT World"
+          ],
+          "domain": "nytimes.com",
+          "time": "2026-12-18T23:08:02+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:492076005204",
+          "group": "dunia",
+          "title": "German states back commission to assess possible ban on far-right AfD",
+          "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+          "sources": [
+            "BBC World"
+          ],
+          "domain": "bbc.co.uk",
+          "time": "2026-12-18T22:51:58+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
+          "extra": {}
+        },
+        {
+          "id": "feed:391756222378",
+          "group": "dunia",
+          "title": "Argentine lawmaker tears UK flag during Falklands debate",
+          "summary": "An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-18T22:38:16+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:832513839644",
+          "group": "dunia",
+          "title": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here's What Really Happened.",
+          "summary": "Colossal Biosciences, a $10 billion start-up, says it can solve the planet's extinction crisis. But the animals it engineered as proof weren't what the company claimed.",
+          "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+          "sources": [
+            "NYT World"
+          ],
+          "domain": "nytimes.com",
+          "time": "2026-12-18T22:35:20+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:800441335307",
+          "group": "dunia",
+          "title": "WHO chief urges end to conflict complicating Congo's bid to beat Ebola",
+          "summary": "Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.",
+          "url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-18T22:33:47+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:85192963911",
+          "group": "dunia",
+          "title": "Boat sinks off Italy's Lampedusa killing at least 15 migrants",
+          "summary": "Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.",
+          "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-18T21:55:45+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:995715694258",
+          "group": "dunia",
+          "title": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
+          "summary": "Outgoing U.N. Secretary-General António Guterres says despite his deep concerns about the state of the world, he leaves office with an \"abiding faith in the power of multilateralism.\"",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+          "sources": [
+            "NPR World"
+          ],
+          "domain": "npr.org",
+          "time": "2026-12-18T18:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:257906210005",
+          "group": "dunia",
+          "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
+          "summary": "Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards.",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
+          "sources": [
+            "NPR World"
+          ],
+          "domain": "npr.org",
+          "time": "2026-12-18T17:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:562646607015",
+          "group": "dunia",
+          "title": "After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait'",
+          "summary": "World Central Kitchen founder José Andrés reflects on his latest visit to Gaza and what it will take to rebuild.",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account",
+          "sources": [
+            "NPR World"
+          ],
+          "domain": "npr.org",
+          "time": "2026-12-18T16:11:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "indonesia",
+      "label": "Indonesia",
+      "note": "Berita dalam negeri.",
+      "count": 10,
+      "items": [
+        {
+          "id": "feed:32193136829",
+          "group": "indonesia",
+          "title": "Bareskrim Ungkap 5 Sosok Pemberi Info Prabowo: Pekerja di Hambalang",
+          "summary": "Bareskrim Polri ungkap identitas pemberi informasi kepada tersangka makar terkait Presiden Prabowo. Lima pekerja di kediaman Prabowo diperiksa tanpa paksaan.",
+          "url": "https://www.cnnindonesia.com/nasional/20261218223611-12-1440715/bareskrim-ungkap-5-sosok-pemberi-info-prabowo-pekerja-di-hambalang",
+          "sources": [
+            "CNN Indonesia"
+          ],
+          "domain": "cnnindonesia.com",
+          "time": "2026-12-18T23:30:36+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:447685892833",
+          "group": "indonesia",
+          "title": "Robert Pattinson-Matt Reeves produseri remake film \"The Hidden\"",
+          "summary": "Aktor Robert Pattinson dan sutradara Matt Reeves kembali berkolaborasi dalam proyek film terbaru dengan menjadi",
+          "url": "https://www.antaranews.com/berita/5928305/robert-pattinson-matt-reeves-produseri-remake-film-the-hidden",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-18T23:26:50+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:427855961468",
+          "group": "indonesia",
+          "title": "KAI petakan 106 titik rawan di Jawa, 50 persen di Daop 2 Bandung",
+          "summary": "ANTARA - PT Kereta Api Indonesia (KAI) memetakan sekitar 106 titik rawan gangguan cuaca ekstrem di Pulau Jawa menjelang",
+          "url": "https://www.antaranews.com/video/5928296/kai-petakan-106-titik-rawan-di-jawa-50-persen-di-daop-2-bandung",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-18T23:19:15+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:737806692838",
+          "group": "indonesia",
+          "title": "Pelatih Hillstate usai Digilas IBK: Ini Pertandingan Terburuk Kami",
+          "summary": "Pelatih Hyundai Hillstate Kang Sung Hyung mengatakan kekalahan dari IBK Altos dalam Liga Voli Korea jadi yang terburuk bagi timnya, Jumat (18/12).",
+          "url": "https://www.cnnindonesia.com/olahraga/20261218224103-178-1440716/pelatih-hillstate-usai-digilas-ibk-ini-pertandingan-terburuk-kami",
+          "sources": [
+            "CNN Indonesia"
+          ],
+          "domain": "cnnindonesia.com",
+          "time": "2026-12-18T23:15:07+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:40755973381",
+          "group": "indonesia",
+          "title": "Tarif nol persen IEU-CEPA, RI bidik dagang Eropa naik 30 persen",
+          "summary": "ANTARA - Menteri Koordinator Bidang Perekonomian Airlangga Hartarto menyatakan Indonesia menargetkan pertumbuhan",
+          "url": "https://www.antaranews.com/video/5928290/tarif-nol-persen-ieu-cepa-ri-bidik-dagang-eropa-naik-30-persen",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-18T23:13:36+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:741881129205",
+          "group": "indonesia",
+          "title": "Tangki 50 tahun diduga bocor, gas amonia paksa sepuluh KK mengungsi",
+          "summary": "ANTARA - Kebocoran gas amonia yang diduga akibat tangki berusia sekitar 50 tahun di bekas pabrik es KUD Makaryo Mina,",
+          "url": "https://www.antaranews.com/video/5928278/tangki-50-tahun-diduga-bocor-gas-amonia-paksa-sepuluh-kk-mengungsi",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-18T23:12:07+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:268293588709",
+          "group": "indonesia",
+          "title": "MLBB putri Indonesia juara IESF WEC 2026",
+          "summary": "Tim nasional Mobile Legends: Bang Bang (MLBB) putri Indonesia berhasil menjadi juara dalam kejuaraan dunia esports",
+          "url": "https://www.antaranews.com/berita/5928293/mlbb-putri-indonesia-juara-iesf-wec-2026",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-18T23:11:57+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:847528641213",
+          "group": "indonesia",
+          "title": "6 Kasus Mistis Liao Zhai, Pertemukan Zhang Miaoyi dan Chang Huasen",
+          "summary": "Sinopsis Liao Zhai tentang perjalanan siluman rubah Xi Yue dan pemburu iblis Xia Feixue melewati enam kasus supranatural.",
+          "url": "https://www.cnnindonesia.com/hiburan/20261214163824-220-1438727/sinopsis-liao-zhai-kisah-cinta-siluman-rubah-dan-pemburu-iblis",
+          "sources": [
+            "CNN Indonesia"
+          ],
+          "domain": "cnnindonesia.com",
+          "time": "2026-12-18T23:00:23+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:545527083917",
+          "group": "indonesia",
+          "title": "Airlangga Pastikan IEU-CEPA Berlaku 1 Januari 2027 Tanpa Jeda",
+          "summary": "Menteri Airlangga Hartarto mengumumkan IEU-CEPA mulai berlaku 1 Januari 2027, memberikan bea masuk nol persen untuk 90,4% produk Indonesia.",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261218221657-92-1440712/airlangga-pastikan-ieu-cepa-berlaku-1-januari-2027-tanpa-jeda",
+          "sources": [
+            "CNN Indonesia"
+          ],
+          "domain": "cnnindonesia.com",
+          "time": "2026-12-18T22:55:20+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:959641774791",
+          "group": "indonesia",
+          "title": "Rahmat Erwin pemegang gelar Guinness World Records terbanyak di RI",
+          "summary": "Lifter Rahmat Erwin Abdullah menjadi pemegang gelar Guinness World Records (GWR) terbanyak di Indonesia setelah dua",
+          "url": "https://www.antaranews.com/berita/5928269/rahmat-erwin-pemegang-gelar-guinness-world-records-terbanyak-di-ri",
+          "sources": [
+            "Antara",
+            "CNN Indonesia"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-18T22:51:58+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 11,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "CNN Indonesia",
+                "url": "https://www.cnnindonesia.com/olahraga/20261218223633-178-1440714/rekor-rahmat-erwin-di-asian-games-2026-masuk-guinness-world-records",
+                "title": "Rekor Rahmat Erwin di Asian Games 2026 Masuk Guinness World Records"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "bisnis",
+      "label": "Bisnis & Pasar",
+      "note": "Pasar, perusahaan, ekonomi.",
+      "count": 7,
+      "items": [
+        {
+          "id": "feed:873121248688",
+          "group": "bisnis",
+          "title": "US Stocks Extend Gains as Traders Look Past Micron",
+          "summary": "US stocks pushed higher for a third day as traders looked past Micron Technology Inc.'s underwhelming outlook and cheered the largely positive updates on artificial intelligence projects they've been receiving throughout the week.",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-18/us-stocks-extend-gains-as-traders-look-past-micron-video",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-18T23:18:10+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "Bloomberg",
+                "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
+                "title": "US Stocks Extend Gains as Traders Look Past Micron: Markets Wrap"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:715299164957",
+          "group": "bisnis",
+          "title": "Novo Wins Approval for Stronger Obesity Shot",
+          "summary": "Novo Nordisk has won US approval for its stronger next-generation weight-loss jab. Ashleigh Furlong explains what it means for the rivalry with Mounjaro-maker Eli Lilly. (Source: Bloomberg)",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-18/novo-wins-approval-for-stronger-obesity-shot-video",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-18T22:59:50+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:986192753300",
+          "group": "bisnis",
+          "title": "US Senate Passes Long-Delayed Farm Bill in Win for Biofuels",
+          "summary": "The US Senate passed the farm bill that allows year-round, nationwide sales of higher-ethanol gasoline in a long-awaited victory for agricultural groups eager to boost demand for swelling corn supplies.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-senate-passes-long-delayed-farm-bill-in-win-for-biofuels",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-18T22:50:10+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:531335355011",
+          "group": "bisnis",
+          "title": "Nike Slumps on Weak Sales; Mining Cycle Renews Caterpillar Hopes | Stock Movers",
+          "summary": "On this episode of Stock Movers: - Nike's (NKE) sales slump deepened with weakness spreading beyond troubled areas to the company's products for specific sports.",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-18/nike-weak-sales-mining-cycle-renews-caterpillar-hopes-video",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-18T22:47:04+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:749893191204",
+          "group": "bisnis",
+          "title": "Goldman's Kaplan Says Fed Must Face Inflation Before AI Pays Off",
+          "summary": "Goldman Sachs Group Inc.'s Robert Kaplan, a former president of the Dallas Federal Reserve, said the central bank must prioritize fighting inflation now because the productivity gains from artificial intelligence have yet to arrive.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/goldman-s-kaplan-says-fed-must-face-inflation-before-ai-pays-off",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-18T22:32:29+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:69470170225",
+          "group": "bisnis",
+          "title": "Micron Tempers AI Optimism, Novo's New Obesity Shot Gets US Nod",
+          "summary": "US equities are poised to give back some of the gains from an extraordinary rally after a lackluster outlook from Micron Technology Inc. cooled enthusiasm for artificial intelligence stocks.",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-18/the-opening-trade-12-18-2026-video",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-18T22:06:55+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:627585382218",
+          "group": "bisnis",
+          "title": "US Consumer Sentiment Rises to 10-Month High, Tops Forecasts",
+          "summary": "US consumer sentiment rose to a 10-month high in December, bolstered by growing optimism about the outlook for household finances and the economy.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-consumer-sentiment-climbs-to-10-month-high-exceeds-forecasts",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-18T22:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "label": "Tech",
+      "note": "Produk, industri, dan diskusi teknis.",
+      "count": 14,
+      "items": [
+        {
+          "id": "feed:231808489688",
+          "group": "tech",
+          "title": "OpenAI adds live video chat to ChatGPT",
+          "summary": "The feature is powered by a new model called GPT-Live-1.2",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "sources": [
+            "TechCrunch"
+          ],
+          "domain": "techcrunch.com",
+          "time": "2026-12-18T23:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:283206043266",
+          "group": "tech",
+          "title": "Smartphones have been two-handed devices for years-wide foldables make it official",
+          "summary": "Is one-handed use obsolete?",
+          "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2026-12-18T22:47:52+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:50707860079",
+          "group": "tech",
+          "title": "Amazon's latest streaming sticks are over 50 percent off right now",
+          "summary": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon's midrange streaming sticks for less than $30.",
+          "url": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+          "sources": [
+            "The Verge"
+          ],
+          "domain": "theverge.com",
+          "time": "2026-12-18T22:42:36+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:627359038225",
+          "group": "tech",
+          "title": "007 First Light is getting a sequel",
+          "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that",
+          "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
+          "sources": [
+            "The Verge"
+          ],
+          "domain": "theverge.com",
+          "time": "2026-12-18T22:22:32+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:311644904935",
+          "group": "tech",
+          "title": "The Snap Specs are a disaster",
+          "summary": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere.",
+          "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
+          "sources": [
+            "The Verge"
+          ],
+          "domain": "theverge.com",
+          "time": "2026-12-18T22:09:21+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "hn:50951237",
+          "group": "tech",
+          "title": "Long Live Anna's Archive",
+          "summary": "",
+          "url": "https://murugappan.com/long-live-annas-archive/",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "murugappan.com",
+          "time": "2026-12-18T20:33:32+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 490
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 151,
+            "diskusi": "https://news.ycombinator.com/item?id=50951237"
+          }
+        },
+        {
+          "id": "hn:50950460",
+          "group": "tech",
+          "title": "Everything Is Shit Now",
+          "summary": "",
+          "url": "https://enshittification.peng.ly/",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "enshittification.peng.ly",
+          "time": "2026-12-18T19:24:05+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 736
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 408,
+            "diskusi": "https://news.ycombinator.com/item?id=50950460"
+          }
+        },
+        {
+          "id": "feed:257016355918",
+          "group": "tech",
+          "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+          "summary": "\"Could there be a spot that could do that without putting the population at risk?\"",
+          "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2026-12-18T19:00:01+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "hn:50947421",
+          "group": "tech",
+          "title": "NoModem - LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+          "summary": "",
+          "url": "https://github.com/jonathanmuller/NoModem",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-18T12:40:48+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 479
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 140,
+            "diskusi": "https://news.ycombinator.com/item?id=50947421"
+          }
+        },
+        {
+          "id": "hn:50947153",
+          "group": "tech",
+          "title": "The Hacker News community in your city",
+          "summary": "Previously: Show HN: Meet.hn - Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments)",
+          "url": "https://meet.hn",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "meet.hn",
+          "time": "2026-12-18T11:55:30+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 667
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 237,
+            "diskusi": "https://news.ycombinator.com/item?id=50947153"
+          }
+        },
+        {
+          "id": "feed:332565623645",
+          "group": "tech",
+          "title": "Thinking Machines launches its real-time AI model in limited preview",
+          "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+          "sources": [
+            "TechCrunch"
+          ],
+          "domain": "techcrunch.com",
+          "time": "2026-12-18T08:32:25+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:694264646100",
+          "group": "tech",
+          "title": "India's deep tech ambitions collide with its VCs' risk appetite",
+          "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+          "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+          "sources": [
+            "TechCrunch"
+          ],
+          "domain": "techcrunch.com",
+          "time": "2026-12-18T08:02:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:878295268373",
+          "group": "tech",
+          "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+          "summary": "OpenAI canceled plans to unveil the gadget this year.",
+          "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2026-12-18T04:45:45+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:876226716369",
+          "group": "tech",
+          "title": "Celebrate the holidays with this nanoscale Christmas tree",
+          "summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
+          "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2026-12-18T03:51:14+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "label": "AI & Riset",
+      "note": "Model, paper, dan riset.",
+      "count": 12,
+      "items": [
+        {
+          "id": "feed:708093976538",
+          "group": "ai",
+          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "summary": "",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+          "sources": [
+            "HF Blog"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-12-18T12:00:13+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:145467558904",
+          "group": "ai",
+          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "summary": "",
+          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "sources": [
+            "HF Blog"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-12-18T07:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:734194617333",
+          "group": "ai",
+          "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "summary": "",
+          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "sources": [
+            "HF Blog"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-12-18T02:24:18+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "arxiv:2612.29450v1",
+          "group": "ai",
+          "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+          "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search.",
+          "url": "http://arxiv.org/abs/2612.29450v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-18T01:59:59+07:00",
+          "metric": null,
+          "tags": [
+            "cs.CL"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Konstantinos Kalyfommatos",
+              "Andrianos Michail",
+              "Marius Huber",
+              "Bill Psomas"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.29447v1",
+          "group": "ai",
+          "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+          "summary": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity.",
+          "url": "http://arxiv.org/abs/2612.29447v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-18T01:59:58+07:00",
+          "metric": null,
+          "tags": [
+            "cs.CV"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Shravan Venkatraman",
+              "Abdelrahman Shaker",
+              "Rao Muhammad Anwer",
+              "Salman Khan"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.29437v1",
+          "group": "ai",
+          "title": "Joint Discrete Diffusion",
+          "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution.",
+          "url": "http://arxiv.org/abs/2612.29437v1",
+          "sources": [
+            "arXiv",
+            "HF Daily Papers"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-18T01:59:35+07:00",
+          "metric": {
+            "label": "upvote",
+            "value": 3
+          },
+          "tags": [
+            "cs.LG"
+          ],
+          "weight": 8,
+          "extra": {
+            "penulis": [
+              "Andreas Bjerregaard",
+              "Ole Winther"
+            ],
+            "lainnya": [
+              {
+                "source": "HF Daily Papers",
+                "url": "https://huggingface.co/papers/2612.29437",
+                "title": "Joint Discrete Diffusion"
+              }
+            ]
+          }
+        },
+        {
+          "id": "hfp:2612.28817",
+          "group": "ai",
+          "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+          "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of",
+          "url": "https://huggingface.co/papers/2612.28817",
+          "sources": [
+            "HF Daily Papers"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "upvote",
+            "value": 37
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {
+            "penulis": [
+              "Haoyuan Chen",
+              "Shuo Liang",
+              "Hexin Wang",
+              "Yixing Ma"
+            ]
+          }
+        },
+        {
+          "id": "hfm:Qwen/Qwen4-35B-A3B",
+          "group": "ai",
+          "title": "Qwen/Qwen4-35B-A3B",
+          "summary": "",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "sources": [
+            "HF Trending"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "suka",
+            "value": 10489
+          },
+          "tags": [
+            "image-text-to-text"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 403520,
+            "lainnya": [
+              {
+                "source": "HF Trending",
+                "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+                "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+              },
+              {
+                "source": "HF Trending",
+                "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+                "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+              },
+              {
+                "source": "HF Trending",
+                "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+                "title": "unsloth/Qwen4-35B-A3B-GGUF"
+              },
+              {
+                "source": "HF Trending",
+                "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+                "title": "ukisai/Swift-Qwen4-35B-A3B"
+              }
+            ]
+          }
+        },
+        {
+          "id": "hfp:2612.28528",
+          "group": "ai",
+          "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+          "summary": "Joint-embedding predictive architecture (JEPA) world models have proven effective for goal-conditioned planning in latent space. However, they are often trained on expert demonstrations, limiting their ability to generalize to goals beyond expert",
+          "url": "https://huggingface.co/papers/2612.28528",
+          "sources": [
+            "HF Daily Papers"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "upvote",
+            "value": 3
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {
+            "penulis": [
+              "Jin Li",
+              "Yijun Shen",
+              "Mingxi Huang",
+              "Boyao Yang"
+            ]
+          }
+        },
+        {
+          "id": "hfm:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "group": "ai",
+          "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "summary": "",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sources": [
+            "HF Trending"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "suka",
+            "value": 3727
+          },
+          "tags": [
+            "image-text-to-text"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 90338
+          }
+        },
+        {
+          "id": "hfp:2612.29445",
+          "group": "ai",
+          "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+          "summary": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics.",
+          "url": "https://huggingface.co/papers/2612.29445",
+          "sources": [
+            "HF Daily Papers"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "upvote",
+            "value": 3
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {
+            "penulis": [
+              "Tahira Kazimi",
+              "Connor Dunlop",
+              "Shubhankar Borse",
+              "Munawar Hayat"
+            ]
+          }
+        },
+        {
+          "id": "hfm:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "group": "ai",
+          "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "summary": "",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "sources": [
+            "HF Trending"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "suka",
+            "value": 1305
+          },
+          "tags": [
+            "image-text-to-text"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 6081
+          }
+        }
+      ]
+    },
+    {
+      "id": "sains",
+      "label": "Sains & Antariksa",
+      "note": "Temuan dan misi.",
+      "count": 9,
+      "items": [
+        {
+          "id": "feed:826865577211",
+          "group": "sains",
+          "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+          "summary": "NASA's Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space",
+          "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+          "sources": [
+            "NASA"
+          ],
+          "domain": "nasa.gov",
+          "time": "2026-12-18T22:42:24+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:573090671545",
+          "group": "sains",
+          "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+          "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets.",
+          "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+          "sources": [
+            "NASA"
+          ],
+          "domain": "nasa.gov",
+          "time": "2026-12-18T22:27:54+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:206291246377",
+          "group": "sains",
+          "title": "Magical leaves and dug-up poetry: Books in brief",
+          "summary": "",
+          "url": "https://www.nature.com/articles/d41586-026-04046-3",
+          "sources": [
+            "Nature"
+          ],
+          "domain": "nature.com",
+          "time": "2026-12-18T07:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:394748687031",
+          "group": "sains",
+          "title": "The nostalgia trap",
+          "summary": "",
+          "url": "https://www.nature.com/articles/d41586-026-04091-y",
+          "sources": [
+            "Nature"
+          ],
+          "domain": "nature.com",
+          "time": "2026-12-18T07:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:877664429524",
+          "group": "sains",
+          "title": "Using space to fix the weather forecast with Rei Goffer",
+          "summary": "In this episode, SpaceNews' Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io.",
+          "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
+          "sources": [
+            "SpaceNews"
+          ],
+          "domain": "spacenews.com",
+          "time": "2026-12-18T01:31:12+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:673022940896",
+          "group": "sains",
+          "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
+          "summary": "PHOENIX, AZ, 17 December 2026 - Spirit Electronics, a vertically integrated electronics design and manufacturing solutions provider, today announced a strategic collaboration with ForwardEdge ASIC to further expand its domestic [ ] The",
+          "url": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/",
+          "sources": [
+            "SpaceNews"
+          ],
+          "domain": "spacenews.com",
+          "time": "2026-12-17T23:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:673740831614",
+          "group": "sains",
+          "title": "European and Siberian roe deer: Genetically different despite interbreeding",
+          "summary": "An international research team led by Senckenberg scientists Professor Dr. Axel Janke and Dr. Menno de Jong has investigated why European and Siberian roe deer remain genetically distinct species, even though they can interbreed.",
+          "url": "https://phys.org/news/2026-12-european-siberian-roe-deer-genetically.html",
+          "sources": [
+            "Phys.org"
+          ],
+          "domain": "phys.org",
+          "time": null,
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:818442379194",
+          "group": "sains",
+          "title": "Ancient \"penis worms\" hold genetic secrets from the dawn of animal life",
+          "summary": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years.",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+          "sources": [
+            "ScienceDaily"
+          ],
+          "domain": "sciencedaily.com",
+          "time": null,
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:585083125673",
+          "group": "sains",
+          "title": "Ancient galaxy offers clues to how the universe's first stars formed",
+          "summary": "An international team of astronomers, including researchers from the University of Cambridge, may have provided the first look at some of the earliest stars in the universe-\"pristine\" stars without elements heavier than hydrogen and",
+          "url": "https://phys.org/news/2026-12-ancient-galaxy-clues-universe-stars.html",
+          "sources": [
+            "Phys.org"
+          ],
+          "domain": "phys.org",
+          "time": null,
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "repo",
+      "label": "Repo & Tools",
+      "note": "Proyek yang baru naik.",
+      "count": 7,
+      "items": [
+        {
+          "id": "gh:erlansandi76/AI-Futa-Manhwa-Generator",
+          "group": "repo",
+          "title": "erlansandi76/AI-Futa-Manhwa-Generator",
+          "summary": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only.",
+          "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-17T18:20:29Z",
+          "metric": {
+            "label": "bintang",
+            "value": 500
+          },
+          "tags": [
+            "Python"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:arkanapatrick/AI-Waifu-Generator",
+          "group": "repo",
+          "title": "arkanapatrick/AI-Waifu-Generator",
+          "summary": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+          "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-17T18:14:39Z",
+          "metric": {
+            "label": "bintang",
+            "value": 502
+          },
+          "tags": [
+            "Python"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:51bodila/101-percent-of-astra-6.3",
+          "group": "repo",
+          "title": "51bodila/101-percent-of-astra-6.3",
+          "summary": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+          "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-17T17:43:09Z",
+          "metric": {
+            "label": "bintang",
+            "value": 847
+          },
+          "tags": [
+            "PowerShell"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:anthropics/rattle",
+          "group": "repo",
+          "title": "anthropics/rattle",
+          "summary": "",
+          "url": "https://github.com/anthropics/rattle",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-17T15:10:54Z",
+          "metric": {
+            "label": "bintang",
+            "value": 556
+          },
+          "tags": [
+            "Rust"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:jonathanmuller/NoModem",
+          "group": "repo",
+          "title": "jonathanmuller/NoModem",
+          "summary": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+          "url": "https://github.com/jonathanmuller/NoModem",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-17T08:51:46Z",
+          "metric": {
+            "label": "bintang",
+            "value": 1364
+          },
+          "tags": [
+            "C"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:jd-opensource/AnyDive",
+          "group": "repo",
+          "title": "jd-opensource/AnyDive",
+          "summary": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
+          "url": "https://github.com/jd-opensource/AnyDive",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-17T05:47:05Z",
+          "metric": {
+            "label": "bintang",
+            "value": 651
+          },
+          "tags": [
+            "JavaScript"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:web-casa/divemakeup",
+          "group": "repo",
+          "title": "web-casa/divemakeup",
+          "summary": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux - real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) &",
+          "url": "https://github.com/web-casa/divemakeup",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-17T04:27:51Z",
+          "metric": {
+            "label": "bintang",
+            "value": 599
+          },
+          "tags": [
+            "Go"
+          ],
+          "weight": 7,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "tulisan",
+      "label": "Tulisan",
+      "note": "Esai dan catatan panjang.",
+      "count": 5,
+      "items": [
+        {
+          "id": "feed:739889703452",
+          "group": "tulisan",
+          "title": "Quoting Hang Xu",
+          "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down.",
+          "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+          "sources": [
+            "Simon Willison"
+          ],
+          "domain": "simonwillison.net",
+          "time": "2026-12-18T15:03:51+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:143414128197",
+          "group": "tulisan",
+          "title": "llm-openai-via-codex 0.1a1",
+          "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription.",
+          "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+          "sources": [
+            "Simon Willison"
+          ],
+          "domain": "simonwillison.net",
+          "time": "2026-12-18T14:10:13+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:563228224594",
+          "group": "tulisan",
+          "title": "Load-Bearing",
+          "summary": "",
+          "url": "https://www.astralcodexten.com/p/load-bearing",
+          "sources": [
+            "Astral Codex Ten"
+          ],
+          "domain": "astralcodexten.com",
+          "time": "2026-12-18T05:42:33+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:985508936020",
+          "group": "tulisan",
+          "title": "If We're Not Being Honest, This Whole Thing Is Stupid",
+          "summary": "Here's Dave Rupert on episode 744 of The ShopTalk Show : I landed 30 PRs in one week with agents. Sounds like a huge flex, right? It was stressful dude! I'm so wiped by it.",
+          "url": "https://blog.jim-nielsen.com/2026/be-honest-or-this-is-stupid/",
+          "sources": [
+            "Jim Nielsen"
+          ],
+          "domain": "blog.jim-nielsen.com",
+          "time": "2026-12-18T02:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:51429358863",
+          "group": "tulisan",
+          "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+          "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks.",
+          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+          "sources": [
+            "Krebs on Security"
+          ],
+          "domain": "krebsonsecurity.com",
+          "time": "2026-12-16T10:00:29+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "narrative": [
+    {
+      "body": "Tema terkuat hari ini keamanan siber: BBC melaporkan ledakan serangan peretasan dua bulan terakhir, Krebs menyoroti tool AI yang memperbesar utang teknis, dan dua pos Hacker News soal enshittification serta komunitas HN lokal menembus 736 dan 667 poin."
+    },
+    {
+      "body": "Dari Indonesia, sorotan pada IEU-CEPA yang dipastikan berlaku 1 Januari 2027 tanpa jeda dengan target dagang ke Eropa naik 30 persen, pemetaan 106 titik rawan KAI (50 persen di Daop 2 Bandung), dan kebocoran tangki gas amonia yang memaksa sepuluh KK mengungsi; satu judul dibawa dua sumber, Rahmat Erwin pemegang Guinness World Records terbanyak di RI."
+    },
+    {
+      "body": "Pasar campur: Micron meredam optimisme AI, Novo dapat izin suntikan obesitas lebih kuat, Nike lesu karena penjualan lemah, sementara sentimen konsumen AS naik ke level tertinggi 10 bulan."
+    },
+    {
+      "body": "Angka menonjol lainnya: 1364 bintang untuk repo NoModem, 37 upvote untuk benchmark ARC-AGI-3D, dan 15 migran tewas saat perahu tenggelam di dekat Lampedusa."
+    }
+  ],
+  "highlights": [
+    {
+      "group": "indonesia",
+      "title": "Rahmat Erwin pemegang gelar Guinness World Records terbanyak di RI",
+      "url": "https://www.antaranews.com/berita/5928269/rahmat-erwin-pemegang-gelar-guinness-world-records-terbanyak-di-ri",
+      "why": "2 sumber, Antara"
+    },
+    {
+      "group": "tech",
+      "title": "Everything Is Shit Now",
+      "url": "https://enshittification.peng.ly/",
+      "why": "736 poin HN, Hacker News"
+    },
+    {
+      "group": "ai",
+      "title": "Joint Discrete Diffusion",
+      "url": "http://arxiv.org/abs/2612.29437v1",
+      "why": "2 sumber, 3 upvote, arXiv"
+    },
+    {
+      "group": "tech",
+      "title": "The Hacker News community in your city",
+      "url": "https://meet.hn",
+      "why": "667 poin HN, Hacker News"
+    },
+    {
+      "group": "repo",
+      "title": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "why": "1364 bintang, GitHub"
+    },
+    {
+      "group": "ai",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "url": "https://huggingface.co/papers/2612.28817",
+      "why": "37 upvote, HF Daily Papers"
+    }
+  ]
+}
