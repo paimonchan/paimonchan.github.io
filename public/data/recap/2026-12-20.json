@@ -1,0 +1,1538 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T23:31:09+07:00",
+  "total": 76,
+  "sources": [
+    "Al Jazeera",
+    "Antara",
+    "Ars Technica",
+    "Astral Codex Ten",
+    "BBC World",
+    "Bloomberg",
+    "CNN Indonesia",
+    "GitHub",
+    "HF Blog",
+    "HF Daily Papers",
+    "HF Trending",
+    "Hacker News",
+    "Jim Nielsen",
+    "Krebs on Security",
+    "NASA",
+    "NPR World",
+    "NYT World",
+    "Nature",
+    "Phys.org",
+    "ScienceDaily",
+    "Simon Willison",
+    "SpaceNews",
+    "TechCrunch",
+    "Tempo",
+    "The Verge",
+    "arXiv"
+  ],
+  "groups": [
+    {
+      "id": "dunia",
+      "label": "Dunia",
+      "note": "Peristiwa internasional dari kantor berita utama.",
+      "count": 12,
+      "items": [
+        {
+          "id": "feed:8927686031",
+          "group": "dunia",
+          "title": "Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak",
+          "summary": "The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.",
+          "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+          "sources": [
+            "NYT World"
+          ],
+          "domain": "nytimes.com",
+          "time": "2026-12-20T23:23:06+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:825661013660",
+          "group": "dunia",
+          "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu's policies",
+          "summary": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
+          "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-20T23:17:54+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:548118172608",
+          "group": "dunia",
+          "title": "Fourth baby dies from severe cold in Gaza",
+          "summary": "NGOs warn that Israel's obstruction of humanitarian aid into Gaza is putting children and families at risk.",
+          "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-20T23:02:09+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:923674717116",
+          "group": "dunia",
+          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+          "sources": [
+            "BBC World",
+            "NPR World",
+            "NYT World"
+          ],
+          "domain": "bbc.co.uk",
+          "time": "2026-12-20T22:59:49+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 14,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "NPR World",
+                "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+                "title": "Hezbollah supporters stream into Beirut for anti-government protest"
+              },
+              {
+                "source": "NYT World",
+                "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+                "title": "Hezbollah Supporters Protest Lebanese Government in Beirut"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:602714753221",
+          "group": "dunia",
+          "title": "Hidden In Plain Sight | True Crime Reports",
+          "summary": "A house fire leads to a shocking discovery: a 32-year-old man who says his parents hid him away for nearly 20 years.",
+          "url": "https://www.aljazeera.com/video/true-crime-reports/2026/12/20/hidden-in-plain-sight-true-crime-reports?traffic_source=rss",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-20T22:58:26+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:699969956888",
+          "group": "dunia",
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "sources": [
+            "BBC World"
+          ],
+          "domain": "bbc.co.uk",
+          "time": "2026-12-20T22:50:30+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
+          "extra": {}
+        },
+        {
+          "id": "feed:13005529299",
+          "group": "dunia",
+          "title": "Vance calls out hecklers as he's booed at conservative conference",
+          "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+          "sources": [
+            "BBC World"
+          ],
+          "domain": "bbc.co.uk",
+          "time": "2026-12-20T22:29:13+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
+          "extra": {}
+        },
+        {
+          "id": "feed:832915492245",
+          "group": "dunia",
+          "title": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms",
+          "summary": "Health officials are racing to stop the virus from traveling down the Congo River to Kinshasa, a city of 17 million people. But their efforts are faltering.",
+          "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
+          "sources": [
+            "NYT World"
+          ],
+          "domain": "nytimes.com",
+          "time": "2026-12-20T22:26:39+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:619814348349",
+          "group": "dunia",
+          "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+          "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
+          "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+          "sources": [
+            "NPR World"
+          ],
+          "domain": "npr.org",
+          "time": "2026-12-20T21:12:40+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:395483127514",
+          "group": "dunia",
+          "title": "Eisenkot Vows No 'Surrender' as Israeli Protests Turn Violent Again",
+          "summary": "Right-wing activists against the new government of Gadi Eisenkot clashed with the police. Since losing power, Benjamin Netanyahu has urged supporters onto the streets.",
+          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
+          "sources": [
+            "NYT World",
+            "BBC World"
+          ],
+          "domain": "nytimes.com",
+          "time": "2026-12-20T20:17:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 11,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "BBC World",
+                "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+                "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:717454665176",
+          "group": "dunia",
+          "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+          "summary": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+          "sources": [
+            "NPR World"
+          ],
+          "domain": "npr.org",
+          "time": "2026-12-20T13:27:11+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:118223803901",
+          "group": "dunia",
+          "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
+          "summary": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
+          "sources": [
+            "NPR World"
+          ],
+          "domain": "npr.org",
+          "time": "2026-12-20T05:27:10+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "indonesia",
+      "label": "Indonesia",
+      "note": "Berita dalam negeri.",
+      "count": 10,
+      "items": [
+        {
+          "id": "feed:211683458428",
+          "group": "indonesia",
+          "title": "Gunung Merapi Erupsi 4 Kali, Luncurkan Awan Panas 2,5 Km",
+          "summary": "Gunung Merapi yang berada di perbatasan Provinsi Daerah Istimewa Yogyakarta (DIY) dan Jawa Tengah dilaporkan empat kali memuntahkan awan panas.",
+          "url": "https://www.cnnindonesia.com/nasional/20261220231830-20-1441184/gunung-merapi-erupsi-4-kali-luncurkan-awan-panas-25-km",
+          "sources": [
+            "CNN Indonesia"
+          ],
+          "domain": "cnnindonesia.com",
+          "time": "2026-12-20T23:29:22+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:395696583733",
+          "group": "indonesia",
+          "title": "Tuan rumah WEC berpindah dari Indonesia ke Kazakhstan untuk edisi 2027",
+          "summary": "Tuan rumah International Esports Federation (IESF) World Esports Championship (WEC) 2027 akan berpindah dari Indonesia",
+          "url": "https://www.antaranews.com/berita/5930033/tuan-rumah-wec-berpindah-dari-indonesia-ke-kazakhstan-untuk-edisi-2027",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-20T23:28:38+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:553821247680",
+          "group": "indonesia",
+          "title": "DKI Jakarta akhiri dominasi Jawa Barat pada Kejurnas Equestrian 2026",
+          "summary": "DKI Jakarta mengakhiri dominasi Jawa Barat selama empat tahun terakhir setelah keluar sebagai juara umum Kejuaraan",
+          "url": "https://www.antaranews.com/berita/5930030/dki-jakarta-akhiri-dominasi-jawa-barat-pada-kejurnas-equestrian-2026",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-20T23:26:48+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:810920487574",
+          "group": "indonesia",
+          "title": "Tren bersepeda gravel berkembang dari eksplorasi hingga kompetisi",
+          "summary": "Perkembangan ajang balap gravel di berbagai negara menambah ragam aktivitas bersepeda yang sebelumnya banyak dikaitkan",
+          "url": "https://www.antaranews.com/berita/5930027/tren-bersepeda-gravel-berkembang-dari-eksplorasi-hingga-kompetisi",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-20T23:21:09+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:14435212941",
+          "group": "indonesia",
+          "title": "Menbud: Inovasi digital jadikan budaya relevan bagi generasi muda",
+          "summary": "Menteri Kebudayaan Fadli Zon mengatakan inovasi digital salah satu cara menjaga relevansi kebudayaan Indonesia di",
+          "url": "https://www.antaranews.com/berita/5930024/menbud-inovasi-digital-jadikan-budaya-relevan-bagi-generasi-muda",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-20T23:20:26+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:85618344702",
+          "group": "indonesia",
+          "title": "MU Juru Kunci Liga Inggris usai Crystal Palace Petik Hasil Imbang",
+          "summary": "Manchester United turun ke posisi juru kunci Liga Inggris setelah Crystal Palace meraih satu poin saat tandang ke markas Sunderland.",
+          "url": "https://www.cnnindonesia.com/olahraga/20261220231453-142-1441183/mu-juru-kunci-liga-inggris-usai-crystal-palace-petik-hasil-imbang",
+          "sources": [
+            "CNN Indonesia"
+          ],
+          "domain": "cnnindonesia.com",
+          "time": "2026-12-20T23:17:28+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:389245917753",
+          "group": "indonesia",
+          "title": "Prabowo Ratas di Hambalang Bahas Kesiapan Pasokan Energi Saat Nataru",
+          "summary": "Presiden Prabowo Subianto gelar rapat terbatas (ratas) bersama Wakil Presiden Andi Amran Sulaiman beserta sejumlah menteri Kabinet Merah Putih, Minggu (20/12).",
+          "url": "https://www.cnnindonesia.com/nasional/20261220221840-32-1441180/prabowo-ratas-di-hambalang-bahas-kesiapan-pasokan-energi-saat-nataru",
+          "sources": [
+            "CNN Indonesia",
+            "Antara"
+          ],
+          "domain": "cnnindonesia.com",
+          "time": "2026-12-20T23:00:11+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "Antara",
+                "url": "https://www.antaranews.com/berita/5929988/prabowo-ratas-di-hambalang-pastikan-pasokan-energi-siap-jelang-nataru",
+                "title": "Prabowo ratas di Hambalang pastikan pasokan energi siap jelang Nataru"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:309048854417",
+          "group": "indonesia",
+          "title": "Verdonk Cadangan, Gol Giroud dan Ueda Bawa Lille Menang",
+          "summary": "Lille meraih kemenangan 3-1 atas Valenciennes pada babak 64 besar Coupe de France di Stade du Hainaut, Minggu (20/12) malam WIB.",
+          "url": "https://www.cnnindonesia.com/olahraga/20261220225337-142-1441182/verdonk-cadangan-gol-giroud-dan-ueda-bawa-lille-menang",
+          "sources": [
+            "CNN Indonesia"
+          ],
+          "domain": "cnnindonesia.com",
+          "time": "2026-12-20T22:55:51+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:13723908193",
+          "group": "indonesia",
+          "title": "Perkuat Perlindungan Mangrove, KKP Siapkan Tata Kelola Proyek Karbon Biru 2027",
+          "summary": "KKP memperkuat perlindungan mangrove serta menyiapkan tata kelola proyek karbon biru untuk mendukung target perdagangan karbon 2027.",
+          "url": "https://nasional.tempo.co/read/2126037/perkuat-perlindungan-mangrove-kkp-siapkan-tata-kelola-proyek-karbon-biru-2027",
+          "sources": [
+            "Tempo"
+          ],
+          "domain": "nasional.tempo.co",
+          "time": "2026-12-20T18:55:59+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:86268839670",
+          "group": "indonesia",
+          "title": "Pemkot Surabaya Umumkan Pemenang Kampung Pancasila 2026",
+          "summary": "Pemkot Surabaya mengumumkan pemenang Kampung Pancasila 2026 dengan penilaian lingkungan, sosial budaya, ekonomi, dan kemasyarakatan.",
+          "url": "https://nasional.tempo.co/read/2126002/pemkot-surabaya-umumkan-pemenang-kampung-pancasila-2026",
+          "sources": [
+            "Tempo"
+          ],
+          "domain": "nasional.tempo.co",
+          "time": "2026-12-20T10:50:46+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "bisnis",
+      "label": "Bisnis & Pasar",
+      "note": "Pasar, perusahaan, ekonomi.",
+      "count": 7,
+      "items": [
+        {
+          "id": "feed:393964007684",
+          "group": "bisnis",
+          "title": "US Employers Rethink Spousal Health Benefits",
+          "summary": "Bloomberg's Taylor Nicole Rogers joins Bloomberg This Weekend to discuss how rising health care costs are prompting nearly a third of large US employers to impose surcharges or restrict coverage for spouses who have access to insurance",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-20/us-employers-rethink-spousal-health-benefits-video",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-20T23:20:42+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:308806850656",
+          "group": "bisnis",
+          "title": "South East Water Mulls Funding Options Including New Investors",
+          "summary": "South East Water's shareholders are exploring options including introducing new investors into the business, the company said on Sunday.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/south-east-water-mulls-funding-options-including-new-investors",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-20T23:05:59+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:417017296492",
+          "group": "bisnis",
+          "title": "What It Takes to Rebuild Black Wall Street",
+          "summary": "More than a century after the destruction of Black Wall Street, North Tulsa is trying to reverse generations of disinvestment through housing, business development, philanthropy and entrepreneurship.",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-20/what-it-takes-to-rebuild-black-wall-street-video",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-20T23:02:45+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:360662912716",
+          "group": "bisnis",
+          "title": "PIMCO Sees Strong Outlook for Bonds in 2027",
+          "summary": "PIMCO Executive Vice President and Portfolio Manager Tony Crescenzi joins Bloomberg This Weekend to discuss his favorable outlook for bonds in 2027, citing expectations for slower economic growth, easing inflation and confidence in Federal",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-20/pimco-sees-strong-outlook-for-bonds-in-2027-video",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-20T22:48:04+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:645100016391",
+          "group": "bisnis",
+          "title": "Jeeves of New York on the Hidden Cost of Luxury Fashion",
+          "summary": "Jeeves of New York's Jerry and Zach Pozniak join Bloomberg This Weekend to discuss declining garment durability, the challenges of cleaning increasingly complex luxury clothing and why higher prices don't necessarily translate into better",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-20/jeeves-of-new-york-on-the-hidden-cost-of-luxury-fashion-video",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-20T22:30:29+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:142419578430",
+          "group": "bisnis",
+          "title": "What We Learned About AI in 2026",
+          "summary": "From unprecedented spending to market volatility and growing fears of a bubble, 2026 was a topsy-turvy year in AI. Harvard Economics Professor Jason Furman explains why he's getting nervous about the US jobs market and would push the pause",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-20/what-we-learned-about-ai-in-2026-video",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-20T22:04:11+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:402825120182",
+          "group": "bisnis",
+          "title": "US Senate Confirms New Wall Street Regulators, CFPB Director",
+          "summary": "The US Senate confirmed a new head of the Consumer Financial Protection Bureau in addition to members of the Securities and Exchange Commission and the Commodity Futures Trading Commission, shoring up financial regulators that have been",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/us-senate-confirms-new-wall-street-regulators-cfpb-director",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-20T21:33:51+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "label": "Tech",
+      "note": "Produk, industri, dan diskusi teknis.",
+      "count": 14,
+      "items": [
+        {
+          "id": "feed:388317677992",
+          "group": "tech",
+          "title": "a16z's Martin Casado has been so successful in AI, he's building his own Westworld",
+          "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+          "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+          "sources": [
+            "TechCrunch"
+          ],
+          "domain": "techcrunch.com",
+          "time": "2026-12-20T23:10:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "hn:50976255",
+          "group": "tech",
+          "title": "Block Anthropic traffic from your websites",
+          "summary": "",
+          "url": "https://github.com/LEXUGE/robotic",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-20T19:37:23+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 827
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 365,
+            "diskusi": "https://news.ycombinator.com/item?id=50976255"
+          }
+        },
+        {
+          "id": "feed:432722025169",
+          "group": "tech",
+          "title": "What drove 2026's extraordinary heat and storms? El Niño is only part of the answer.",
+          "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+          "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2026-12-20T19:05:36+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:420772226473",
+          "group": "tech",
+          "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+          "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades.",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "sources": [
+            "The Verge"
+          ],
+          "domain": "theverge.com",
+          "time": "2026-12-20T18:59:15+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:358097499024",
+          "group": "tech",
+          "title": "The year AI got better, and the backlash got worse",
+          "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.",
+          "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+          "sources": [
+            "The Verge"
+          ],
+          "domain": "theverge.com",
+          "time": "2026-12-20T07:06:08+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "hn:50971112",
+          "group": "tech",
+          "title": "Don't pay Claude API rates",
+          "summary": "",
+          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "lukasschwab.me",
+          "time": "2026-12-20T05:47:07+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 907
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 407,
+            "diskusi": "https://news.ycombinator.com/item?id=50971112"
+          }
+        },
+        {
+          "id": "feed:254154907433",
+          "group": "tech",
+          "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+          "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+          "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2026-12-20T04:46:30+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:757489477591",
+          "group": "tech",
+          "title": "Kathy Hochul's veto looks like good news for NYC surveillance pricing ban",
+          "summary": "NYC passed a separate ban on December 12.",
+          "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+          "sources": [
+            "TechCrunch"
+          ],
+          "domain": "techcrunch.com",
+          "time": "2026-12-20T04:26:42+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:178031899844",
+          "group": "tech",
+          "title": "FAA whistleblower says AI rollout is leaving air traffic controllers 'confused and frustrated'",
+          "summary": "An air traffic controller with the Federal Aviation Administration said the \"hasty integration\" of an AI tool called the SMART system has left his colleagues \"confused and frustrated.\"",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+          "sources": [
+            "TechCrunch"
+          ],
+          "domain": "techcrunch.com",
+          "time": "2026-12-20T03:43:28+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "hn:50968901",
+          "group": "tech",
+          "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+          "summary": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary.",
+          "url": "https://news.ycombinator.com/item?id=50968901",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "news.ycombinator.com",
+          "time": "2026-12-20T02:18:21+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 776
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 136,
+            "diskusi": "https://news.ycombinator.com/item?id=50968901"
+          }
+        },
+        {
+          "id": "feed:436734450848",
+          "group": "tech",
+          "title": "Our favorite Installer things of 2026",
+          "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been",
+          "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+          "sources": [
+            "The Verge"
+          ],
+          "domain": "theverge.com",
+          "time": "2026-12-20T01:42:05+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "hn:50968353",
+          "group": "tech",
+          "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+          "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.",
+          "url": "https://news.ycombinator.com/item?id=50968353",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "news.ycombinator.com",
+          "time": "2026-12-20T01:29:30+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 1689
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 504,
+            "diskusi": "https://news.ycombinator.com/item?id=50968353"
+          }
+        },
+        {
+          "id": "feed:294521946940",
+          "group": "tech",
+          "title": "Trump aims to cement lax methane rules for oil and gas",
+          "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+          "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2026-12-19T19:15:32+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:879375061403",
+          "group": "tech",
+          "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+          "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
+          "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2026-12-19T06:23:02+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "label": "AI & Riset",
+      "note": "Model, paper, dan riset.",
+      "count": 12,
+      "items": [
+        {
+          "id": "feed:353939508905",
+          "group": "ai",
+          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "summary": "",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+          "sources": [
+            "HF Blog"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-12-18T12:00:13+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:236901542311",
+          "group": "ai",
+          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "summary": "",
+          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "sources": [
+            "HF Blog"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-12-18T07:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:862375153021",
+          "group": "ai",
+          "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "summary": "",
+          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "sources": [
+            "HF Blog"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-12-18T02:24:18+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "arxiv:2612.29450v1",
+          "group": "ai",
+          "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+          "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search.",
+          "url": "http://arxiv.org/abs/2612.29450v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-18T01:59:59+07:00",
+          "metric": null,
+          "tags": [
+            "cs.CL"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Konstantinos Kalyfommatos",
+              "Andrianos Michail",
+              "Marius Huber",
+              "Bill Psomas"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.29447v1",
+          "group": "ai",
+          "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+          "summary": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity.",
+          "url": "http://arxiv.org/abs/2612.29447v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-18T01:59:58+07:00",
+          "metric": null,
+          "tags": [
+            "cs.CV"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Shravan Venkatraman",
+              "Abdelrahman Shaker",
+              "Rao Muhammad Anwer",
+              "Salman Khan"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.29444v1",
+          "group": "ai",
+          "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+          "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped.",
+          "url": "http://arxiv.org/abs/2612.29444v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-18T01:59:57+07:00",
+          "metric": null,
+          "tags": [
+            "cs.CV"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Umair Nawaz",
+              "Ufaq Khan",
+              "Abdelrahman M. Shaker",
+              "Muhammad Haris Khan"
+            ]
+          }
+        },
+        {
+          "id": "hfp:2612.28290",
+          "group": "ai",
+          "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+          "summary": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill",
+          "url": "https://huggingface.co/papers/2612.28290",
+          "sources": [
+            "HF Daily Papers"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "upvote",
+            "value": 12
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {
+            "penulis": [
+              "Siqi Miao",
+              "Xuehan Xiong",
+              "Youbao Tang",
+              "Bo Wu"
+            ]
+          }
+        },
+        {
+          "id": "hfm:Qwen/Qwen4-35B-A3B",
+          "group": "ai",
+          "title": "Qwen/Qwen4-35B-A3B",
+          "summary": "",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "sources": [
+            "HF Trending"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "suka",
+            "value": 10862
+          },
+          "tags": [
+            "image-text-to-text"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 439362,
+            "lainnya": [
+              {
+                "source": "HF Trending",
+                "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+                "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+              }
+            ]
+          }
+        },
+        {
+          "id": "hfp:2612.29445",
+          "group": "ai",
+          "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+          "summary": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics.",
+          "url": "https://huggingface.co/papers/2612.29445",
+          "sources": [
+            "HF Daily Papers"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "upvote",
+            "value": 11
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {
+            "penulis": [
+              "Tahira Kazimi",
+              "Connor Dunlop",
+              "Shubhankar Borse",
+              "Munawar Hayat"
+            ]
+          }
+        },
+        {
+          "id": "hfm:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "group": "ai",
+          "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "summary": "",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sources": [
+            "HF Trending"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "suka",
+            "value": 4225
+          },
+          "tags": [
+            "image-text-to-text"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 121760
+          }
+        },
+        {
+          "id": "hfp:2612.29393",
+          "group": "ai",
+          "title": "Benchmarking Embodied Fluid Intelligence",
+          "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments.",
+          "url": "https://huggingface.co/papers/2612.29393",
+          "sources": [
+            "HF Daily Papers"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "upvote",
+            "value": 10
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {
+            "penulis": [
+              "Boyang Deng",
+              "Carl Vondrick",
+              "Raja Giryes",
+              "Santhosh Kumar Ramakrishnan"
+            ]
+          }
+        },
+        {
+          "id": "hfm:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "group": "ai",
+          "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "summary": "",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "sources": [
+            "HF Trending"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "suka",
+            "value": 1889
+          },
+          "tags": [
+            "image-text-to-text"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 20465
+          }
+        }
+      ]
+    },
+    {
+      "id": "sains",
+      "label": "Sains & Antariksa",
+      "note": "Temuan dan misi.",
+      "count": 9,
+      "items": [
+        {
+          "id": "feed:299996984401",
+          "group": "sains",
+          "title": "APOD: 2026 December 20 - Solstice: A Year of California Sunsets",
+          "summary": "APOD Science APOD APOD: 2026 December 20 - Today's APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+          "sources": [
+            "NASA"
+          ],
+          "domain": "science.nasa.gov",
+          "time": "2026-12-20T12:05:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:347342723117",
+          "group": "sains",
+          "title": "APOD: 2026 December 19 - Pinhole Panorama Solargraph",
+          "summary": "APOD Science APOD APOD: 2026 December 19 - Today's APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+          "sources": [
+            "NASA"
+          ],
+          "domain": "science.nasa.gov",
+          "time": "2026-12-19T12:05:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:389321581859",
+          "group": "sains",
+          "title": "100 Years of Attenborough: a festive song by Nature",
+          "summary": "",
+          "url": "https://www.nature.com/articles/d41586-026-04164-y",
+          "sources": [
+            "Nature"
+          ],
+          "domain": "nature.com",
+          "time": "2026-12-19T07:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:253294080135",
+          "group": "sains",
+          "title": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+          "summary": "",
+          "url": "https://www.nature.com/articles/s41586-026-11216-w",
+          "sources": [
+            "Nature"
+          ],
+          "domain": "nature.com",
+          "time": "2026-12-18T07:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:520243931749",
+          "group": "sains",
+          "title": "Using space to fix the weather forecast with Rei Goffer",
+          "summary": "In this episode, SpaceNews' Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io.",
+          "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
+          "sources": [
+            "SpaceNews"
+          ],
+          "domain": "spacenews.com",
+          "time": "2026-12-18T01:31:12+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:239301716766",
+          "group": "sains",
+          "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
+          "summary": "PHOENIX, AZ, 17 December 2026 - Spirit Electronics, a vertically integrated electronics design and manufacturing solutions provider, today announced a strategic collaboration with ForwardEdge ASIC to further expand its domestic [ ] The",
+          "url": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/",
+          "sources": [
+            "SpaceNews"
+          ],
+          "domain": "spacenews.com",
+          "time": "2026-12-17T23:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:914623826923",
+          "group": "sains",
+          "title": "The cursed cow and the unlucky charm: The conviction of England's last 'witch'",
+          "summary": "The last witchcraft execution to take place in England might have been almost half a century later than previously thought, according to new research by emeritus Professor Bernard Capp of the University of Warwick.",
+          "url": "https://phys.org/news/2026-12-cursed-cow-unlucky-charm-conviction.html",
+          "sources": [
+            "Phys.org"
+          ],
+          "domain": "phys.org",
+          "time": null,
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:556099483192",
+          "group": "sains",
+          "title": "Honeybee semen contains a secret weapon against a deadly parasite",
+          "summary": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide.",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+          "sources": [
+            "ScienceDaily"
+          ],
+          "domain": "sciencedaily.com",
+          "time": null,
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:492293687364",
+          "group": "sains",
+          "title": "Wetlands in the Murray-Darling Basin aren't getting enough water: New research",
+          "summary": "The Murray-Darling Basin is brimming with impressive and diverse landscapes. This geographical region covers more than 1 million square kilometers (386,000 square miles) of southern Australia-an area bigger than South Australia-from",
+          "url": "https://phys.org/news/2026-12-wetlands-murray-darling-basin.html",
+          "sources": [
+            "Phys.org"
+          ],
+          "domain": "phys.org",
+          "time": null,
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "repo",
+      "label": "Repo & Tools",
+      "note": "Proyek yang baru naik.",
+      "count": 7,
+      "items": [
+        {
+          "id": "gh:UrbanChameleon/Lossless-Scaling-2026",
+          "group": "repo",
+          "title": "UrbanChameleon/Lossless-Scaling-2026",
+          "summary": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+          "url": "https://github.com/UrbanChameleon/Lossless-Scaling-2026",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-20T12:09:24Z",
+          "metric": {
+            "label": "bintang",
+            "value": 546
+          },
+          "tags": [
+            "HTML"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:LossIess-Scaling-Download-Port/.github",
+          "group": "repo",
+          "title": "LossIess-Scaling-Download-Port/.github",
+          "summary": "Lossless Scaling is a powerful Windows gaming utility that enhances visual quality and improves perceived gameplay smoothness through advanced image scaling.",
+          "url": "https://github.com/LossIess-Scaling-Download-Port/.github",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-19T22:27:28Z",
+          "metric": {
+            "label": "bintang",
+            "value": 424
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:soci-art/3uFPSync-iOS",
+          "group": "repo",
+          "title": "soci-art/3uFPSync-iOS",
+          "summary": "移植上游3uFPSync项目,可以在iOS上永久性安装LocalDevVPN,内置回环,安装的时候需要WIFI,连接内置回环 Ported from the upstream 3uFPSync project: permanently install LocalDevVPN on iOS with a built-in loopback; Wi-Fi is required during",
+          "url": "https://github.com/soci-art/3uFPSync-iOS",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-19T19:41:53Z",
+          "metric": {
+            "label": "bintang",
+            "value": 559
+          },
+          "tags": [
+            "Swift"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:RitOnchain/opentick",
+          "group": "repo",
+          "title": "RitOnchain/opentick",
+          "summary": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+          "url": "https://github.com/RitOnchain/opentick",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-19T18:23:00Z",
+          "metric": {
+            "label": "bintang",
+            "value": 847
+          },
+          "tags": [
+            "HTML"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:the-shop/mitnc",
+          "group": "repo",
+          "title": "the-shop/mitnc",
+          "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+          "url": "https://github.com/the-shop/mitnc",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-19T13:24:49Z",
+          "metric": {
+            "label": "bintang",
+            "value": 9815
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:andrianapoplavskaya923-arch/ai-video-training",
+          "group": "repo",
+          "title": "andrianapoplavskaya923-arch/ai-video-training",
+          "summary": "Best And Realistic AI Image And Video Generators of 2026. No Signup, free lists. https://huggingface.co/nsfw-ai-generator. https://huggingface.co/undres-ai-apps",
+          "url": "https://github.com/andrianapoplavskaya923-arch/ai-video-training",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-19T10:54:22Z",
+          "metric": {
+            "label": "bintang",
+            "value": 373
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:khanhduytran0/3uFPSync",
+          "group": "repo",
+          "title": "khanhduytran0/3uFPSync",
+          "summary": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+          "url": "https://github.com/khanhduytran0/3uFPSync",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-19T10:07:18Z",
+          "metric": {
+            "label": "bintang",
+            "value": 1370
+          },
+          "tags": [
+            "Python"
+          ],
+          "weight": 7,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "tulisan",
+      "label": "Tulisan",
+      "note": "Esai dan catatan panjang.",
+      "count": 5,
+      "items": [
+        {
+          "id": "feed:315519948793",
+          "group": "tulisan",
+          "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+          "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages",
+          "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+          "sources": [
+            "Simon Willison"
+          ],
+          "domain": "simonwillison.net",
+          "time": "2026-12-20T06:56:01+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:342928159682",
+          "group": "tulisan",
+          "title": "Quoting Maciej Cegłowski",
+          "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text.",
+          "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+          "sources": [
+            "Simon Willison"
+          ],
+          "domain": "simonwillison.net",
+          "time": "2026-12-20T04:53:24+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:194528650438",
+          "group": "tulisan",
+          "title": "ACX Survey Results 2026",
+          "summary": "",
+          "url": "https://www.astralcodexten.com/p/acx-survey-results-2026",
+          "sources": [
+            "Astral Codex Ten"
+          ],
+          "domain": "astralcodexten.com",
+          "time": "2026-12-19T05:13:43+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:756135648580",
+          "group": "tulisan",
+          "title": "If We're Not Being Honest, This Whole Thing Is Stupid",
+          "summary": "Here's Dave Rupert on episode 744 of The ShopTalk Show : I landed 30 PRs in one week with agents. Sounds like a huge flex, right? It was stressful dude! I'm so wiped by it.",
+          "url": "https://blog.jim-nielsen.com/2026/be-honest-or-this-is-stupid/",
+          "sources": [
+            "Jim Nielsen"
+          ],
+          "domain": "blog.jim-nielsen.com",
+          "time": "2026-12-18T02:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:217599406552",
+          "group": "tulisan",
+          "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+          "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks.",
+          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+          "sources": [
+            "Krebs on Security"
+          ],
+          "domain": "krebsonsecurity.com",
+          "time": "2026-12-16T10:00:29+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "narrative": [
+    {
+      "body": "Sorotan hari ini tetap Timur Tengah: puluhan ribu pendukung Hezbollah turun ke jalan di pusat Beirut, protes anti pemerintah Israel kembali berujung kericuhan, dan seorang bayi keempat meninggal karena dingin ekstrem di Gaza."
+    },
+    {
+      "body": "Garis keras politik AS ikut mencuat, Senat memblokir rancangan anggaran pertahanan 1,15 triliun dolar, memutus rentetan enam dekade pengesahan rutin, sementara Gedung Putih mengonfirmasi regulator Wall Street dan direktur CFPB yang baru."
+    },
+    {
+      "body": "Tema yang berulang di kanal teknologi dan AI adalah gelombang penolakan yang mengeras, dari keluhan bahwa kualitas model justru menurun sampai keluhan pengembang soal penolakan model pada kode terkait biologi, ditambah tuduhan praktik penjualan premium LinkedIn yang curang."
+    },
+    {
+      "body": "Dari dalam negeri, Prabowo memimpin rapat terbatas di Hambalang soal kesiapan pasokan energi libur Nataru, sementara Gunung Merapi erupsi empat kali dan meluncurkan awan panas sejauh 2,5 kilometer."
+    }
+  ],
+  "highlights": [
+    {
+      "group": "dunia",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "why": "3 sumber, BBC World"
+    },
+    {
+      "group": "dunia",
+      "title": "Eisenkot Vows No 'Surrender' as Israeli Protests Turn Violent Again",
+      "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
+      "why": "2 sumber, NYT World"
+    },
+    {
+      "group": "indonesia",
+      "title": "Prabowo Ratas di Hambalang Bahas Kesiapan Pasokan Energi Saat Nataru",
+      "url": "https://www.cnnindonesia.com/nasional/20261220221840-32-1441180/prabowo-ratas-di-hambalang-bahas-kesiapan-pasokan-energi-saat-nataru",
+      "why": "2 sumber, CNN Indonesia"
+    },
+    {
+      "group": "tech",
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "why": "1689 poin HN, Hacker News"
+    },
+    {
+      "group": "repo",
+      "title": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "why": "9815 bintang, GitHub"
+    },
+    {
+      "group": "ai",
+      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+      "url": "https://huggingface.co/papers/2612.28290",
+      "why": "12 upvote, HF Daily Papers"
+    }
+  ]
+}
