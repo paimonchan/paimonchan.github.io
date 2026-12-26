@@ -1,0 +1,1579 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T23:31:20+07:00",
+  "total": 75,
+  "sources": [
+    "Al Jazeera",
+    "Antara",
+    "Ars Technica",
+    "Astral Codex Ten",
+    "BBC World",
+    "Bloomberg",
+    "CNN Indonesia",
+    "GitHub",
+    "HF Daily Papers",
+    "HF Trending",
+    "Hacker News",
+    "Krebs on Security",
+    "NASA",
+    "NPR World",
+    "NYT World",
+    "Phys.org",
+    "ScienceDaily",
+    "Simon Willison",
+    "SpaceNews",
+    "TechCrunch",
+    "Tempo",
+    "The Verge",
+    "arXiv"
+  ],
+  "groups": [
+    {
+      "id": "dunia",
+      "label": "Dunia",
+      "note": "Peristiwa internasional dari kantor berita utama.",
+      "count": 12,
+      "items": [
+        {
+          "id": "feed:167479285604",
+          "group": "dunia",
+          "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+          "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+          "sources": [
+            "BBC World"
+          ],
+          "domain": "bbc.co.uk",
+          "time": "2026-12-26T23:14:23+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
+          "extra": {}
+        },
+        {
+          "id": "feed:534042425527",
+          "group": "dunia",
+          "title": "King Charles Warns of A.I. Dangers in Christmas Address",
+          "summary": "The British monarch, in an eight-minute speech, said that technology should never \"eclipse the brightest flame of all, that light of humanity within us.\"",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+          "sources": [
+            "NYT World"
+          ],
+          "domain": "nytimes.com",
+          "time": "2026-12-26T22:53:42+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:834775447388",
+          "group": "dunia",
+          "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
+          "summary": "Under heavy pressure from the Trump administration, Japan committed to a record payment increase over the next five years, despite a heavy debt load.",
+          "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
+          "sources": [
+            "NYT World"
+          ],
+          "domain": "nytimes.com",
+          "time": "2026-12-26T22:50:13+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:277250551701",
+          "group": "dunia",
+          "title": "Al Jazeera responds to Pakistan's closure of its Islamabad bureau",
+          "summary": "Al Jazeera responds to Pakistan's closure of its Islamabad bureau",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+          "sources": [
+            "Al Jazeera",
+            "NYT World"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-26T22:46:05+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "NYT World",
+                "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+                "title": "Pakistan Shuts Down Al Jazeera's Islamabad Bureau"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:213239455826",
+          "group": "dunia",
+          "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+          "summary": "A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar.",
+          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-26T22:43:43+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:164451599746",
+          "group": "dunia",
+          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+          "sources": [
+            "BBC World",
+            "NPR World"
+          ],
+          "domain": "bbc.co.uk",
+          "time": "2026-12-26T22:19:58+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 12,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "NPR World",
+                "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+                "title": "Boko Haram attack kills dozens of Chadian soldiers"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:973482568963",
+          "group": "dunia",
+          "title": "US storm continues to disrupt holiday travel",
+          "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+          "sources": [
+            "BBC World"
+          ],
+          "domain": "bbc.co.uk",
+          "time": "2026-12-26T22:12:08+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
+          "extra": {}
+        },
+        {
+          "id": "feed:651665480486",
+          "group": "dunia",
+          "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
+          "summary": "South African fitness influencer Sbahle Mpisane, known as 'FitnessBunnie' on social media, was found stabbed to death.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
+          "sources": [
+            "Al Jazeera",
+            "BBC World"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-26T20:42:22+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "BBC World",
+                "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+                "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:505938557938",
+          "group": "dunia",
+          "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+          "summary": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+          "sources": [
+            "NYT World",
+            "NPR World"
+          ],
+          "domain": "nytimes.com",
+          "time": "2026-12-26T20:11:02+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 11,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "NPR World",
+                "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+                "title": "Russia hits Kyiv with missiles after Christmas truce ends"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:999505469130",
+          "group": "dunia",
+          "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
+          "summary": "UNESCO has recognized an iconic Jerusalem sesame bread, Ka'ak al-Quds, as a part of world heritage.",
+          "url": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list",
+          "sources": [
+            "NPR World"
+          ],
+          "domain": "npr.org",
+          "time": "2026-12-26T19:38:11+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:892091198208",
+          "group": "dunia",
+          "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+          "summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+          "sources": [
+            "NPR World"
+          ],
+          "domain": "npr.org",
+          "time": "2026-12-25T19:21:37+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:936581095776",
+          "group": "dunia",
+          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+          "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+          "sources": [
+            "NPR World"
+          ],
+          "domain": "npr.org",
+          "time": "2026-12-25T17:56:42+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "indonesia",
+      "label": "Indonesia",
+      "note": "Berita dalam negeri.",
+      "count": 10,
+      "items": [
+        {
+          "id": "feed:649627836541",
+          "group": "indonesia",
+          "title": "Viral RS di Taiwan Bikin Pohon Natal dari 3.000 Batu Empedu Pasien",
+          "summary": "RS di Taiwan viral di media sosial setelah menghias piramida berisi sekitar 3.000 batu empedu dengan lampu warna-warni hingga menyerupai pohon Natal.",
+          "url": "https://www.cnnindonesia.com/internasional/20261223161918-113-1442381/viral-rs-di-taiwan-bikin-pohon-natal-dari-3000-batu-empedu-pasien",
+          "sources": [
+            "CNN Indonesia"
+          ],
+          "domain": "cnnindonesia.com",
+          "time": "2026-12-26T23:30:51+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:918187969731",
+          "group": "indonesia",
+          "title": "VIDEO: Menikmati Libur Nataru di Pantai Anyer",
+          "summary": "Di libur Nataru, suasana Pantai Anyer diramaikan wisatawan.",
+          "url": "https://www.cnnindonesia.com/tv/20261226215533-410-1443225/video-menikmati-libur-nataru-di-pantai-anyer",
+          "sources": [
+            "CNN Indonesia"
+          ],
+          "domain": "cnnindonesia.com",
+          "time": "2026-12-26T23:30:35+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:169910200842",
+          "group": "indonesia",
+          "title": "Pochettino Cari Pemain Kuat Mental Demi Angkat MU dari Zona Degradasi",
+          "summary": "Pelatih Manchester United, Mauricio Pochettino, mencari pemain baru dengan mental kuat untuk mengangkat tim dari zona degradasi.",
+          "url": "https://www.cnnindonesia.com/olahraga/20261226231112-142-1443229/pochettino-cari-pemain-kuat-mental-demi-angkat-mu-dari-zona-degradasi",
+          "sources": [
+            "CNN Indonesia"
+          ],
+          "domain": "cnnindonesia.com",
+          "time": "2026-12-26T23:27:49+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:307137718196",
+          "group": "indonesia",
+          "title": "Astra Tol Cipali siagakan armada layanan antisipasi arus balik Natal",
+          "summary": "Pengelola Jalan Tol Cikopo-Palimanan (Astra Tol Cipali), Jawa Barat, menyiagakan sejumlah armada layanan lalu lintas",
+          "url": "https://www.antaranews.com/berita/5938373/astra-tol-cipali-siagakan-armada-layanan-antisipasi-arus-balik-natal",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-26T23:23:18+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:496891639541",
+          "group": "indonesia",
+          "title": "Pengelola Tol Cipali imbau pengendara tidak berlama-lama di rest area",
+          "summary": "Pengelola Tol Cipali mengimbau agar pengguna Jalan Tol Trans-Jawa memanfaatkan rest area secara bijak, dengan tidak",
+          "url": "https://www.antaranews.com/berita/5938370/pengelola-tol-cipali-imbau-pengendara-tidak-berlama-lama-di-rest-area",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-26T23:23:09+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:583434921812",
+          "group": "indonesia",
+          "title": "14 orang tewas akibat kebakaran panti jompo",
+          "summary": "Sebanyak 14 orang meninggal dunia dan tujuh lainnya dibawa ke rumah sakit akibat kebakaran melanda panti jompo di",
+          "url": "https://www.antaranews.com/berita/5938367/14-orang-tewas-akibat-kebakaran-panti-jompo",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-26T23:11:43+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:978948802894",
+          "group": "indonesia",
+          "title": "Irak tetapkan siaga tertinggi militer usai ancaman Kataib Hezbollah",
+          "summary": "Pemerintah Irak pada Kamis, memerintahkan pasukan militer dan keamanan di seluruh negeri untuk meningkatkan tingkat",
+          "url": "https://www.antaranews.com/berita/5938364/irak-tetapkan-siaga-tertinggi-militer-usai-ancaman-kataib-hezbollah",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-26T23:08:53+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:658193130420",
+          "group": "indonesia",
+          "title": "Tidak kebagian tiket, ribuan ARMY ramaikan konser BTS di luar GBK",
+          "summary": "Antusiasme penggemar BTS atau ARMY mewarnai konser hari pertama BTS di Jakarta, dengan ribuan penggemar berkumpul di",
+          "url": "https://www.antaranews.com/berita/5938361/tidak-kebagian-tiket-ribuan-army-ramaikan-konser-bts-di-luar-gbk",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-26T23:06:57+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:752093377302",
+          "group": "indonesia",
+          "title": "VIDEO: Tim Ganjal Disiagakan di Jalur Tanjakan Ekstrem",
+          "summary": "Tim Ganjal Ban Polres Pasuruan membantu mengganjal dan mendorong kendaraan yang kesulitan melintas di jalur wisata.",
+          "url": "https://www.cnnindonesia.com/tv/20261226215039-410-1443224/video-tim-ganjal-disiagakan-di-jalur-tanjakan-ekstrem",
+          "sources": [
+            "CNN Indonesia"
+          ],
+          "domain": "cnnindonesia.com",
+          "time": "2026-12-26T23:00:39+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:101519393374",
+          "group": "indonesia",
+          "title": "Li Claudia Sampaikan Empati kepada Warga Kampung Aceh, Ajak Masyarakat Bersama Jaga Batam",
+          "summary": "Li Claudia menyampaikan empati kepada warga Kampung Aceh dan mengajak masyarakat menjaga keharmonisan serta iklim positif Batam.",
+          "url": "https://nasional.tempo.co/read/2126318/li-claudia-sampaikan-empati-kepada-warga-kampung-aceh-ajak-masyarakat-bersama-jaga-batam",
+          "sources": [
+            "Tempo"
+          ],
+          "domain": "nasional.tempo.co",
+          "time": "2026-12-25T09:40:30+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "bisnis",
+      "label": "Bisnis & Pasar",
+      "note": "Pasar, perusahaan, ekonomi.",
+      "count": 6,
+      "items": [
+        {
+          "id": "feed:458670902976",
+          "group": "bisnis",
+          "title": "MLB Labor Dispute Threatens 2027 Baseball Season",
+          "summary": "Bloomberg Sports Reporters Randall Williams and Vanessa Perdomo join Bloomberg This Weekend to discuss how Major League Baseball's lockout and dispute over a proposed salary cap could jeopardize the 2027 season while creating opportunities",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-26/mlb-labor-dispute-threatens-2027-baseball-season-video",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-26T21:43:11+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:585592005019",
+          "group": "bisnis",
+          "title": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
+          "summary": "Tankers carrying Russian liquefied natural gas are rushing to make it to the European Union by New Year's Eve, as the region's ban on seaborne supplies from the country looms.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-26T20:49:43+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:520905702223",
+          "group": "bisnis",
+          "title": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
+          "summary": "Petroecuador suspended operations at Ecuador's largest oil refinery on Friday and activated emergency protocol as a result of flooding from El Niño, the company said in a statement on X.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-26T19:50:24+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:173983157693",
+          "group": "bisnis",
+          "title": "EU's Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
+          "summary": "Depletion of Europe's natural gas buffers slowed this month, with inventories - which started winter at a historic low - inching back to 2021 levels.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-26T15:46:02+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:37827634576",
+          "group": "bisnis",
+          "title": "China Plans Controls for Solar, Battery Output Capacity in 2027",
+          "summary": "China plans to regulate production capacity in the solar and lithium-battery industries next year as part of efforts to tackle \"disorderly and irrational competition.\"",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-26T11:13:19+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:64307320091",
+          "group": "bisnis",
+          "title": "Compounding and the Long Game: Masters in Business with Charley Ellis",
+          "summary": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates and author of 'Great American Investments: A History of the Bold Initiatives that Shaped a Nation.' They discuss the payoffs of American's biggest",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-26T05:13:06+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "Bloomberg",
+                "url": "https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video",
+                "title": "Charley Ellis on the Power of Compounding"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "label": "Tech",
+      "note": "Produk, industri, dan diskusi teknis.",
+      "count": 14,
+      "items": [
+        {
+          "id": "feed:651689740359",
+          "group": "tech",
+          "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+          "summary": "Every year, TechCrunch's Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+          "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+          "sources": [
+            "TechCrunch"
+          ],
+          "domain": "techcrunch.com",
+          "time": "2026-12-26T23:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+                "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:666559599583",
+          "group": "tech",
+          "title": "Jensen Huang and the dark side of the founder myth",
+          "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it.",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+          "sources": [
+            "The Verge"
+          ],
+          "domain": "theverge.com",
+          "time": "2026-12-26T09:00:37+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:956559888971",
+          "group": "tech",
+          "title": "A look back at the European unicorns of 2026",
+          "summary": "57 new unicorns were born out of Europe in 2026 - more than one a week.",
+          "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+          "sources": [
+            "TechCrunch"
+          ],
+          "domain": "techcrunch.com",
+          "time": "2026-12-26T06:45:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:627649161758",
+          "group": "tech",
+          "title": "2026 was the year AI pace-quitting became a thing",
+          "summary": "Forget rage-quitting - AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+          "sources": [
+            "TechCrunch"
+          ],
+          "domain": "techcrunch.com",
+          "time": "2026-12-26T06:25:29+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "hn:51054983",
+          "group": "tech",
+          "title": "Evil Attractor States in LLMs",
+          "summary": "",
+          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "lesswrong.com",
+          "time": "2026-12-26T06:17:07+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 234
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 163,
+            "diskusi": "https://news.ycombinator.com/item?id=51054983"
+          }
+        },
+        {
+          "id": "hn:51054158",
+          "group": "tech",
+          "title": "End of an Era",
+          "summary": "",
+          "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "highcaffeinecontent.com",
+          "time": "2026-12-26T04:29:57+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 781
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 661,
+            "diskusi": "https://news.ycombinator.com/item?id=51054158"
+          }
+        },
+        {
+          "id": "hn:51053188",
+          "group": "tech",
+          "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "summary": "",
+          "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "twitter.com",
+          "time": "2026-12-26T02:58:31+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 437
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 276,
+            "diskusi": "https://news.ycombinator.com/item?id=51053188"
+          }
+        },
+        {
+          "id": "hn:51053147",
+          "group": "tech",
+          "title": "Ask HN: What fiction books have you been reading in 2026?",
+          "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading.",
+          "url": "https://news.ycombinator.com/item?id=51053147",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "news.ycombinator.com",
+          "time": "2026-12-26T02:53:20+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 542
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 785,
+            "diskusi": "https://news.ycombinator.com/item?id=51053147"
+          }
+        },
+        {
+          "id": "hn:51052301",
+          "group": "tech",
+          "title": "Challenging projects every programmer should try (2019)",
+          "summary": "",
+          "url": "https://austinhenley.com/blog/challengingprojects.html",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "austinhenley.com",
+          "time": "2026-12-26T01:26:27+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 239
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 112,
+            "diskusi": "https://news.ycombinator.com/item?id=51052301"
+          }
+        },
+        {
+          "id": "hn:51052051",
+          "group": "tech",
+          "title": "Freenet 1.0",
+          "summary": "",
+          "url": "https://freenet.org/about/news/freenet-1-0/",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "freenet.org",
+          "time": "2026-12-26T01:01:56+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 1312
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 472,
+            "diskusi": "https://news.ycombinator.com/item?id=51052051"
+          }
+        },
+        {
+          "id": "feed:166199740505",
+          "group": "tech",
+          "title": "My smoke alarm expired like a carton of milk-your holiday gadgets don't have to",
+          "summary": "This holiday season, give the gift of repairability.",
+          "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2026-12-25T18:00:28+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:41997754640",
+          "group": "tech",
+          "title": "In defense of OpenAI's anti-capitalist poet AI agents",
+          "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "sources": [
+            "TechCrunch"
+          ],
+          "domain": "techcrunch.com",
+          "time": "2026-12-25T05:32:42+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:457831080364",
+          "group": "tech",
+          "title": "I tried Adam Mosseri's $300 Negroni and unfortunately it's very good",
+          "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post.",
+          "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+          "sources": [
+            "The Verge"
+          ],
+          "domain": "theverge.com",
+          "time": "2026-12-25T04:52:25+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:202105288216",
+          "group": "tech",
+          "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+          "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo-a sequel of sorts to last year's Underdogs",
+          "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2026-12-25T01:44:38+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "label": "AI & Riset",
+      "note": "Model, paper, dan riset.",
+      "count": 12,
+      "items": [
+        {
+          "id": "arxiv:2612.41455v1",
+          "group": "ai",
+          "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+          "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates.",
+          "url": "http://arxiv.org/abs/2612.41455v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-25T01:59:54+07:00",
+          "metric": null,
+          "tags": [
+            "cs.CV"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Kiymet Akdemir",
+              "Yusuf Dalva",
+              "Pinar Yanardag"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.41454v1",
+          "group": "ai",
+          "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+          "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data.",
+          "url": "http://arxiv.org/abs/2612.41454v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-25T01:59:52+07:00",
+          "metric": null,
+          "tags": [
+            "cs.RO"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Ying Wu",
+              "Boxuan Dong",
+              "Heshuai Li",
+              "Xuanchen Liu"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.41450v1",
+          "group": "ai",
+          "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+          "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process.",
+          "url": "http://arxiv.org/abs/2612.41450v1",
+          "sources": [
+            "arXiv",
+            "HF Daily Papers"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-25T01:59:37+07:00",
+          "metric": {
+            "label": "upvote",
+            "value": 177
+          },
+          "tags": [
+            "cs.CL"
+          ],
+          "weight": 8,
+          "extra": {
+            "penulis": [
+              "Yuxuan Zhang",
+              "Haoxiang Cao",
+              "Weicheng Gu",
+              "Weichu Xie"
+            ],
+            "lainnya": [
+              {
+                "source": "HF Daily Papers",
+                "url": "https://huggingface.co/papers/2612.41450",
+                "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?"
+              }
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.41447v1",
+          "group": "ai",
+          "title": "Strongly Language-Centric Causal World Models",
+          "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip.",
+          "url": "http://arxiv.org/abs/2612.41447v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-25T01:59:21+07:00",
+          "metric": null,
+          "tags": [
+            "cs.CV"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Shengqu Cai",
+              "Jiuhai Chen",
+              "Zhiyang Xu",
+              "Hansheng Chen"
+            ]
+          }
+        },
+        {
+          "id": "hfm:Qwen/Qwen4-35B-A3B",
+          "group": "ai",
+          "title": "Qwen/Qwen4-35B-A3B",
+          "summary": "",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "sources": [
+            "HF Trending"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "suka",
+            "value": 11779
+          },
+          "tags": [
+            "image-text-to-text"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 552260
+          }
+        },
+        {
+          "id": "hfp:2612.39025",
+          "group": "ai",
+          "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
+          "summary": "Your electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI's reply may reveal which deployment it came from.",
+          "url": "https://huggingface.co/papers/2612.39025",
+          "sources": [
+            "HF Daily Papers"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "upvote",
+            "value": 12
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {
+            "penulis": [
+              "Xilin Xia",
+              "Qianzhen Chen",
+              "Tianfu Wang",
+              "Zhezheng Hao"
+            ]
+          }
+        },
+        {
+          "id": "hfm:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "group": "ai",
+          "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "summary": "",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sources": [
+            "HF Trending"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "suka",
+            "value": 5160
+          },
+          "tags": [
+            "image-text-to-text"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 222338
+          }
+        },
+        {
+          "id": "hfp:2612.38130",
+          "group": "ai",
+          "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+          "summary": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic",
+          "url": "https://huggingface.co/papers/2612.38130",
+          "sources": [
+            "HF Daily Papers"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "upvote",
+            "value": 9
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {
+            "penulis": [
+              "Maxim Divilkovskiy"
+            ]
+          }
+        },
+        {
+          "id": "hfm:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "group": "ai",
+          "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "summary": "",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "sources": [
+            "HF Trending"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "suka",
+            "value": 2806
+          },
+          "tags": [
+            "image-text-to-text"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 49818
+          }
+        },
+        {
+          "id": "hfp:2612.40749",
+          "group": "ai",
+          "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
+          "summary": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback.",
+          "url": "https://huggingface.co/papers/2612.40749",
+          "sources": [
+            "HF Daily Papers"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "upvote",
+            "value": 7
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {
+            "penulis": [
+              "Yongkang Yang",
+              "Zhezheng Hao",
+              "Jiarui Yu",
+              "Hong Wang"
+            ]
+          }
+        },
+        {
+          "id": "hfm:meta-models/Muse-Glimmer-1.5-30B",
+          "group": "ai",
+          "title": "meta-models/Muse-Glimmer-1.5-30B",
+          "summary": "",
+          "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+          "sources": [
+            "HF Trending"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "suka",
+            "value": 1985
+          },
+          "tags": [
+            "image-text-to-text"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 74938
+          }
+        },
+        {
+          "id": "hfp:2612.41229",
+          "group": "ai",
+          "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+          "summary": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work?",
+          "url": "https://huggingface.co/papers/2612.41229",
+          "sources": [
+            "HF Daily Papers"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "upvote",
+            "value": 3
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {
+            "penulis": [
+              "Jie Ying"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "sains",
+      "label": "Sains & Antariksa",
+      "note": "Temuan dan misi.",
+      "count": 9,
+      "items": [
+        {
+          "id": "feed:714031755251",
+          "group": "sains",
+          "title": "APOD: 2026 December 26 - Starry Night by Jean-François Millet",
+          "summary": "APOD Science APOD APOD: 2026 December 26 - Today's APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+          "sources": [
+            "NASA"
+          ],
+          "domain": "science.nasa.gov",
+          "time": "2026-12-26T12:05:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:782176931586",
+          "group": "sains",
+          "title": "APOD: 2026 December 25 - Star Forming Region S106: The Celestial Snow Angel",
+          "summary": "APOD Science APOD APOD: 2026 December 25 - Today's APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+          "sources": [
+            "NASA"
+          ],
+          "domain": "science.nasa.gov",
+          "time": "2026-12-25T12:05:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:193744040160",
+          "group": "sains",
+          "title": "Italian startup Space Industries maps growth plans for new factory",
+          "summary": "ATLANTA - Space Industries S.p.A., a Turin, Italy-based startup, is aiming to bolster manufacturing in Europe through a differentiated 20 million euro ($21.4 million) factory that opened in October.",
+          "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
+          "sources": [
+            "SpaceNews"
+          ],
+          "domain": "spacenews.com",
+          "time": "2026-12-23T00:24:28+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:866777555388",
+          "group": "sains",
+          "title": "Computer simulations challenge the idea that the womb is completely dark",
+          "summary": "The human womb may not be the completely dark environment we once assumed it to be. Given the layers of skin, fat and muscle that light must pass through to reach the womb, it was thought that very little, if any, would make it that far.",
+          "url": "https://phys.org/news/2026-12-simulations-idea-womb-dark.html",
+          "sources": [
+            "Phys.org"
+          ],
+          "domain": "phys.org",
+          "time": null,
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:121066450774",
+          "group": "sains",
+          "title": "Just 5 minutes with AI changed nearly 1 in 3 people's minds",
+          "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "sources": [
+            "ScienceDaily"
+          ],
+          "domain": "sciencedaily.com",
+          "time": null,
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:4689885199",
+          "group": "sains",
+          "title": "Honeybees maintain cooling behavior even when some workers are impaired",
+          "summary": "Honeybees are social, highly organized insects that work together to complete shared tasks. Like other social animals, they need to rapidly adapt to unexpected changes to ensure that the collective needs of their colony are met.",
+          "url": "https://phys.org/news/2026-12-honeybees-cooling-behavior-workers-impaired.html",
+          "sources": [
+            "Phys.org"
+          ],
+          "domain": "phys.org",
+          "time": null,
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:987311733003",
+          "group": "sains",
+          "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+          "summary": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon's ancient atmosphere or preserve chemical traces of the planetary collision that created",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+          "sources": [
+            "ScienceDaily"
+          ],
+          "domain": "sciencedaily.com",
+          "time": null,
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:226897181543",
+          "group": "sains",
+          "title": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
+          "summary": "Deer, pigs, cattle and various other hoofed animals belong to a group of mammals called artiodactyls. While most living artiodactyls are medium-sized or large animals, some of their extinct relatives were exceptionally small.",
+          "url": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html",
+          "sources": [
+            "Phys.org"
+          ],
+          "domain": "phys.org",
+          "time": null,
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:204983413180",
+          "group": "sains",
+          "title": "A bizarre contagious cancer is spreading from fish to fish",
+          "summary": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites.",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+          "sources": [
+            "ScienceDaily"
+          ],
+          "domain": "sciencedaily.com",
+          "time": null,
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "repo",
+      "label": "Repo & Tools",
+      "note": "Proyek yang baru naik.",
+      "count": 7,
+      "items": [
+        {
+          "id": "gh:ThornMinister31/Lossless-Scaling-Desktop",
+          "group": "repo",
+          "title": "ThornMinister31/Lossless-Scaling-Desktop",
+          "summary": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+          "url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-26T08:38:17Z",
+          "metric": {
+            "label": "bintang",
+            "value": 626
+          },
+          "tags": [
+            "HTML"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:Revealer-team/Terminus",
+          "group": "repo",
+          "title": "Revealer-team/Terminus",
+          "summary": "",
+          "url": "https://github.com/Revealer-team/Terminus",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-25T23:54:20Z",
+          "metric": {
+            "label": "bintang",
+            "value": 633
+          },
+          "tags": [
+            "Objective-C"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:context-dot-dev/blood-browser",
+          "group": "repo",
+          "title": "context-dot-dev/blood-browser",
+          "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+          "url": "https://github.com/context-dot-dev/blood-browser",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-25T22:36:33Z",
+          "metric": {
+            "label": "bintang",
+            "value": 1529
+          },
+          "tags": [
+            "JavaScript"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:anomalyco/bloodshot",
+          "group": "repo",
+          "title": "anomalyco/bloodshot",
+          "summary": "A code-first film studio written in Blood",
+          "url": "https://github.com/anomalyco/bloodshot",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-25T22:13:37Z",
+          "metric": {
+            "label": "bintang",
+            "value": 2173
+          },
+          "tags": [
+            "C"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:rysana-os/ftlc",
+          "group": "repo",
+          "title": "rysana-os/ftlc",
+          "summary": "FTLC is a C and C++ compiler",
+          "url": "https://github.com/rysana-os/ftlc",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-25T16:00:50Z",
+          "metric": {
+            "label": "bintang",
+            "value": 526
+          },
+          "tags": [
+            "C++"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:brocketdesign/cat-cursor",
+          "group": "repo",
+          "title": "brocketdesign/cat-cursor",
+          "summary": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+          "url": "https://github.com/brocketdesign/cat-cursor",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-25T02:53:11Z",
+          "metric": {
+            "label": "bintang",
+            "value": 721
+          },
+          "tags": [
+            "Swift"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:Symbolia-Assurance/hybrid-cls-v2",
+          "group": "repo",
+          "title": "Symbolia-Assurance/hybrid-cls-v2",
+          "summary": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+          "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-25T01:54:16Z",
+          "metric": {
+            "label": "bintang",
+            "value": 1022
+          },
+          "tags": [
+            "Python"
+          ],
+          "weight": 7,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "tulisan",
+      "label": "Tulisan",
+      "note": "Esai dan catatan panjang.",
+      "count": 5,
+      "items": [
+        {
+          "id": "feed:616914690477",
+          "group": "tulisan",
+          "title": "Quoting Sholto Douglas, Anthropic",
+          "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but",
+          "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+          "sources": [
+            "Simon Willison"
+          ],
+          "domain": "simonwillison.net",
+          "time": "2026-12-26T12:10:47+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:107996769393",
+          "group": "tulisan",
+          "title": "Pelican brass band Christmas carols",
+          "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.",
+          "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+          "sources": [
+            "Simon Willison"
+          ],
+          "domain": "simonwillison.net",
+          "time": "2026-12-25T22:45:33+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:75604266872",
+          "group": "tulisan",
+          "title": "What Child Is This",
+          "summary": "",
+          "url": "https://www.astralcodexten.com/p/what-child-is-this",
+          "sources": [
+            "Astral Codex Ten"
+          ],
+          "domain": "astralcodexten.com",
+          "time": "2026-12-25T03:48:59+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:347858644283",
+          "group": "tulisan",
+          "title": "The Hard Problem Of Consciousness Doesn't Correlate With Anything",
+          "summary": "",
+          "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+          "sources": [
+            "Astral Codex Ten"
+          ],
+          "domain": "astralcodexten.com",
+          "time": "2026-12-24T04:17:16+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:767074587676",
+          "group": "tulisan",
+          "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+          "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group.",
+          "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+          "sources": [
+            "Krebs on Security"
+          ],
+          "domain": "krebsonsecurity.com",
+          "time": "2026-12-22T06:05:56+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "narrative": [
+    {
+      "body": "Rusia kembali menggempur Kyiv setelah gencatan senjata Natal berakhir, sementara kekerasan menyertai libur di Afrika: Boko Haram menewaskan 56 tentara Chad dan 20 orang tewas di kerumunan Natal kedua Nigeria dalam dua hari."
+    },
+    {
+      "body": "Di Indonesia, arus libur Nataru padat di tol Cipali, 14 orang tewas dalam kebakaran panti jompo, dan ribuan ARMY BTS memadati sekitar GBK karena tidak kebagian tiket konser."
+    },
+    {
+      "body": "Di tech, Hacker News dipuncaki Freenet 1.0 dengan 1312 poin dan GitHub ramai anomalyco/bloodshot dengan 2173 bintang, sementara TechCrunch menyoroti tren AI pace-quitting sepanjang 2026."
+    },
+    {
+      "body": "Di bisnis, LNG Rusia mengebut ke Eropa sebelum larangan impor berlaku dan stok gas Eropa anjlok ke level 2021, selagi China menyiapkan kontrol kapasitas produksi solar dan baterai untuk 2027."
+    }
+  ],
+  "highlights": [
+    {
+      "group": "ai",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "http://arxiv.org/abs/2612.41450v1",
+      "why": "2 sumber, 177 upvote, arXiv"
+    },
+    {
+      "group": "dunia",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "why": "2 sumber, BBC World"
+    },
+    {
+      "group": "dunia",
+      "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+      "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+      "why": "2 sumber, NYT World"
+    },
+    {
+      "group": "tech",
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "why": "1312 poin HN, Hacker News"
+    },
+    {
+      "group": "repo",
+      "title": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "why": "2173 bintang, GitHub"
+    },
+    {
+      "group": "tech",
+      "title": "End of an Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "why": "781 poin HN, Hacker News"
+    }
+  ]
+}
