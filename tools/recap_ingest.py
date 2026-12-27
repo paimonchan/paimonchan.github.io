@@ -23,6 +23,7 @@ import subprocess
 import sys
 import unicodedata
 import urllib.error
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import date, datetime, time, timedelta, timezone
@@ -44,6 +45,7 @@ GROUPS = [
     ("bisnis",    "Bisnis & Pasar",  "Pasar, perusahaan, ekonomi."),
     ("tech",      "Tech",            "Produk, industri, dan diskusi teknis."),
     ("ai",        "AI & Riset",      "Model, paper, dan riset."),
+    ("video",     "Video AI",         "Model, demo, dan paper video generatif."),
     ("sains",     "Sains & Antariksa", "Temuan dan misi."),
     ("repo",      "Repo & Tools",    "Proyek yang baru naik."),
     ("tulisan",   "Tulisan",         "Esai dan catatan panjang."),
@@ -53,7 +55,31 @@ GROUP_LABEL = {g[0]: g[1] for g in GROUPS}
 
 # Batas item per kelompok supaya halaman tetap murah dibaca.
 GROUP_LIMIT = {"dunia": 12, "indonesia": 10, "bisnis": 7, "tech": 14,
-               "ai": 12, "sains": 9, "repo": 7, "tulisan": 5}
+               "ai": 12, "video": 10, "sains": 9, "repo": 7, "tulisan": 5}
+
+# Pipeline tag Hugging Face yang dipakai kelompok Video AI. text-to-video dan
+# image-to-video saja tidak cukup: video-to-video berisi LoRA tukar karakter dan
+# upsampler, video-text-to-text menangkap model pemaham video. video-classification
+# tidak diambil karena isinya classifier lama (VideoMAE, XClip), bukan model
+# generatif. Tag audio-to-video, video-segmentation, video-object-tracking, dan
+# zero-shot-video-classification sudah dicek dan nol model di Hugging Face.
+VIDEO_HF_TAGS = ("text-to-video", "image-to-video", "video-to-video", "video-text-to-text")
+
+# Umur maksimal model video di daftar trending. Tanpa batas ini isinya model
+# lama yang suka-nya sudah menumpuk berbulan-bulan (LTX-Video dari Oktober 2024,
+# HunyuanVideo dari Desember 2024), dan kelompoknya jadi sama tiap hari. Dengan
+# batas 30 hari isinya model yang baru muncul dan sudah ramai.
+VIDEO_HF_AGE = 30
+
+# Kata khas video generatif untuk item dari sumber umum. "video" telanjang tidak
+# dipakai: CNN Indonesia punya banyak judul "VIDEO: ..." yang isinya klip berita
+# biasa, bukan video AI. Saringan ini juga hanya berlaku untuk kelompok tech, ai,
+# dan sains, supaya berita dunia tidak ikut tergeser.
+VIDEO_KW = re.compile(
+    r"video generation|generative video|text-to-video|image-to-video|video-to-video|"
+    r"video diffusion|video model|video llm|\bsora\b|\bveo\b|\bkling\b|seedance|"
+    r"hunyuan|wan\s?2|\bltx\b|cogvideo|\bmochi\b|minimax[\s-]?h3|\brunway\b|"
+    r"pika labs|luma dream|ai video|aivideo", re.I)
 
 # name, url, group, max, bobot (bobot dipakai buat urutan di dalam kelompok)
 # name, url, group, max item, bobot urutan, toleransi mundur (hari)
@@ -399,6 +425,87 @@ def src_hf_trending(day: date) -> list[dict]:
     return out[:8]
 
 
+def src_hf_video(day: date) -> list[dict]:
+    """Model video di Hugging Face dari empat pipeline tag, urut skor trending."""
+    out: list[dict] = []
+    seen: set[str] = set()
+    for tag in VIDEO_HF_TAGS:
+        url = (f"https://huggingface.co/api/models?pipeline_tag={tag}"
+               "&sort=trendingScore&direction=-1&limit=20&full=false")
+        try:
+            rows = fetch_json(url)
+        except Exception as exc:
+            print(f"    HF video {tag:18} gagal: {type(exc).__name__} {exc}", file=sys.stderr)
+            continue
+        for m in rows[:20]:
+            name = m.get("id") or ""
+            if not name or name in seen:
+                continue
+            created = (m.get("createdAt") or "")[:10]
+            try:
+                cday = date.fromisoformat(created)
+            except ValueError:
+                continue
+            if cday > day or (day - cday).days > VIDEO_HF_AGE:
+                continue
+            seen.add(name)
+            out.append(make_event(
+                eid=f"hfvideo:{name}", group="video", title=name,
+                summary=tidy((m.get("cardData") or {}).get("short_description") or "", 200),
+                url=f"https://huggingface.co/{name}", source="HF Video",
+                time=(m.get("createdAt") or None), weight=6, domain="huggingface.co",
+                tags=[tag], metric={"label": "suka", "value": m.get("likes") or 0},
+                extra={"unduhan": m.get("downloads") or 0}))
+    return out
+
+
+def src_arxiv_video(day: date) -> list[dict]:
+    """Paper video generatif di arXiv, dicari lewat kata kunci bukan kategori."""
+    q = 'all:"video generation" OR all:"video diffusion" OR all:"text-to-video"'
+    url = ("https://export.arxiv.org/api/query?search_query=" + urllib.parse.quote(q)
+           + "&sortBy=submittedDate&sortOrder=descending&max_results=40")
+    ns = {"a": "http://www.w3.org/2005/Atom", "arxiv": "http://arxiv.org/schemas/atom"}
+    # arXiv membatasi satu permintaan per tiga detik dan src_arxiv sudah memanggil
+    # sekali sebelumnya. Tanpa jeda ini permintaan kedua kena 429 dan kelompok
+    # Video AI kehilangan seluruh paper-nya.
+    _sleep(3.5)
+    try:
+        root = ET.fromstring(fetch(url, attempts=4))
+    except Exception as exc:
+        print(f"    arXiv video       gagal: {type(exc).__name__} {exc}", file=sys.stderr)
+        return []
+    out: list[dict] = []
+    for e in root.findall("a:entry", ns):
+        pub = e.findtext("a:published", default="", namespaces=ns)
+        dt = parse_date(pub)
+        if dt is None or (day - dt.astimezone(TZ).date()).days > 5:
+            break
+        link = e.findtext("a:id", default="", namespaces=ns)
+        cats = [c.attrib.get("term", "") for c in e.findall("arxiv:primary_category", ns)]
+        out.append(make_event(
+            eid=f"arxiv:{link.rsplit('/', 1)[-1]}", group="video",
+            title=tidy(e.findtext("a:title", default="", namespaces=ns), 200),
+            summary=tidy(e.findtext("a:summary", default="", namespaces=ns), 260),
+            url=link, source="arXiv", time=iso(dt), weight=6, domain="arxiv.org",
+            tags=cats, extra={"penulis": [a.findtext("a:name", default="", namespaces=ns)
+                                          for a in e.findall("a:author", ns)][:4]}))
+        if len(out) >= 12:
+            break
+    return out
+
+
+def reclassify_video(events: list[dict]) -> int:
+    """Item dari sumber umum yang judulnya jelas soal video generatif pindah ke
+    kelompok video. Dijalankan sebelum cluster supaya judul kembar dari sumber
+    berbeda (mis. paper yang sama di HF Daily Papers dan arXiv) tetap menyatu."""
+    n = 0
+    for e in events:
+        if e["group"] in ("tech", "ai", "sains") and VIDEO_KW.search(e["title"] or ""):
+            e["group"] = "video"
+            n += 1
+    return n
+
+
 def src_github(day: date) -> list[dict]:
     since = (day - timedelta(days=1)).isoformat()
     try:
@@ -633,13 +740,17 @@ def build_narrative(groups: list[dict], all_items: list[dict]) -> list[dict]:
 # ------------------------------------------------------------------ susun
 def build(day: date, keep_previous: bool = True) -> dict:
     events: list[dict] = []
-    for fn in (src_feeds, src_hn, src_hf_papers, src_arxiv, src_hf_trending, src_github):
+    for fn in (src_feeds, src_hn, src_hf_papers, src_arxiv, src_hf_trending,
+               src_hf_video, src_arxiv_video, src_github):
         try:
             got = fn(day)
             print(f"  {fn.__name__:16} {len(got):3}", file=sys.stderr)
             events += got
         except Exception as exc:
             print(f"  {fn.__name__:16} GAGAL {type(exc).__name__}: {exc}", file=sys.stderr)
+
+    dipindah = reclassify_video(events)
+    print(f"  {'ke video':16} {dipindah} item dari sumber umum", file=sys.stderr)
 
     merged = cluster(events)
     print(f"  {'cluster':16} {len(events)} -> {len(merged)}", file=sys.stderr)

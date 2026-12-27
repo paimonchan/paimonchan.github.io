@@ -177,6 +177,7 @@ h1, h2, h3, h4 {
   --g-bisnis: #e7ac34;
   --g-tech: #6fd6c3;
   --g-ai: #b79bff;
+  --g-video: #b6e36b;
   --g-sains: #7fc8e8;
   --g-repo: #f0a6c0;
   --g-tulisan: #c9b08a;
@@ -251,6 +252,7 @@ html.recap-page:not(.dark) {
   --g-bisnis: #a97612;
   --g-tech: #1c8a78;
   --g-ai: #6d4fd0;
+  --g-video: #4f6b18;
   --g-sains: #2b7fa6;
   --g-repo: #b8547c;
   --g-tulisan: #7d6540;

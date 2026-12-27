@@ -100,7 +100,7 @@ export const SITES = [
     category: 'Apps',
     tagline: 'Semua kejadian hari ini, satu halaman',
     description:
-      'Rekap otomatis tiap hari: berita dunia, Indonesia, pasar, tech, AI, sains, repo, dan tulisan. Judul yang sama dari beberapa penerbit digabung, lalu dikelompokkan supaya murah dibaca. Arsip tersimpan per tanggal.',
+      'Rekap otomatis tiap hari: berita dunia, Indonesia, pasar, tech, AI, video AI, sains, repo, dan tulisan. Judul yang sama dari beberapa penerbit digabung, lalu dikelompokkan supaya murah dibaca. Arsip tersimpan per tanggal.',
     url: 'https://paimonchan.github.io/recap.html',
     repo: 'https://github.com/paimonchan/paimonchan.github.io',
     status: 'live',

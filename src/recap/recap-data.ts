@@ -83,6 +83,7 @@ export const groups = [
   { id: 'bisnis', label: 'Bisnis & Pasar' },
   { id: 'tech', label: 'Tech' },
   { id: 'ai', label: 'AI & Riset' },
+  { id: 'video', label: 'Video AI' },
   { id: 'sains', label: 'Sains & Antariksa' },
   { id: 'repo', label: 'Repo & Tools' },
   { id: 'tulisan', label: 'Tulisan' },

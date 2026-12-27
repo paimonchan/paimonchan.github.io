@@ -618,7 +618,7 @@ export default function RecapApp() {
               <p className="mt-3 max-w-[68ch] text-[13.5px] leading-relaxed text-ink-300">
                 {doc
                   ? `${doc.total} kejadian dari ${doc.sources.length} sumber, dikelompokkan jadi ${doc.groups.length} bagian. Data dikumpulkan otomatis dari API publik dan RSS.`
-                  : 'Semua kejadian hari ini dari berita dunia, Indonesia, pasar, tech, AI, sains, repo, dan tulisan.'}
+                  : 'Semua kejadian hari ini dari berita dunia, Indonesia, pasar, tech, AI, video, sains, repo, dan tulisan.'}
               </p>
               {doc && rentangJam ? (
                 <p className="mt-2 font-mono text-[11px] text-ink-400">
