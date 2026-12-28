@@ -1,0 +1,1797 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T23:30:48+07:00",
+  "total": 86,
+  "sources": [
+    "Al Jazeera",
+    "Antara",
+    "Ars Technica",
+    "Astral Codex Ten",
+    "BBC World",
+    "Bloomberg",
+    "CNN Indonesia",
+    "GitHub",
+    "HF Trending",
+    "HF Video",
+    "Hacker News",
+    "Jim Nielsen",
+    "Krebs on Security",
+    "NASA",
+    "NPR World",
+    "NYT World",
+    "Phys.org",
+    "ScienceDaily",
+    "Simon Willison",
+    "TechCrunch",
+    "Tempo",
+    "The Verge",
+    "arXiv"
+  ],
+  "groups": [
+    {
+      "id": "dunia",
+      "label": "Dunia",
+      "note": "Peristiwa internasional dari kantor berita utama.",
+      "count": 12,
+      "items": [
+        {
+          "id": "feed:660488762525",
+          "group": "dunia",
+          "title": "Live Updates: Trump Claims Cuba Poses 'Direct' Threat as He Seeks to Justify Attack",
+          "summary": "The U.S. strikes on a Cuban navy base were a dramatic escalation of President Trump's campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.",
+          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+          "sources": [
+            "NYT World"
+          ],
+          "domain": "nytimes.com",
+          "time": "2026-12-28T23:25:50+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:549903241622",
+          "group": "dunia",
+          "title": "Here's What World Leaders Are Saying About the U.S. Strike on Cuba",
+          "summary": "Allies and adversaries largely condemned the attack and urged restraint, with some saying that the strikes violated international law.",
+          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html",
+          "sources": [
+            "NYT World"
+          ],
+          "domain": "nytimes.com",
+          "time": "2026-12-28T23:07:57+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:311813561666",
+          "group": "dunia",
+          "title": "Did Cuba's missiles, drones really pose a threat to the US?",
+          "summary": "Experts note no evidence has been presented to back up US claims that Havana possesses offensive drone capabilities.",
+          "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us?traffic_source=rss",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-28T23:06:56+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:954483647291",
+          "group": "dunia",
+          "title": "What to Know About the U.S. Military Strikes on Cuba",
+          "summary": "American officials had said in recent days that they were ramping up plans for military or covert strikes on the island.",
+          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
+          "sources": [
+            "NYT World",
+            "Al Jazeera"
+          ],
+          "domain": "nytimes.com",
+          "time": "2026-12-28T22:37:59+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 11,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/us-strikes-cuba-what-we-know-so-far?traffic_source=rss",
+                "title": "US strikes Cuba: What we know so far"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:794006938377",
+          "group": "dunia",
+          "title": "From Roosevelt to Trump, what's behind the US' anti-Cuba policy?",
+          "summary": "The US has long maintained an anti-Cuba policy and also sought control over the island.",
+          "url": "https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy?traffic_source=rss",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-28T22:34:24+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:938377466895",
+          "group": "dunia",
+          "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+          "summary": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+          "sources": [
+            "NPR World"
+          ],
+          "domain": "npr.org",
+          "time": "2026-12-28T22:00:24+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:508946378978",
+          "group": "dunia",
+          "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+          "summary": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
+          "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+          "sources": [
+            "BBC World"
+          ],
+          "domain": "bbc.co.uk",
+          "time": "2026-12-28T21:47:15+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
+          "extra": {}
+        },
+        {
+          "id": "feed:700640781788",
+          "group": "dunia",
+          "title": "Cubans in Miami celebrate US strikes on Cuba",
+          "summary": "Cubans in Miami celebrate US strikes on Cuba",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss",
+          "sources": [
+            "Al Jazeera",
+            "Bloomberg"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-28T21:45:39+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "Bloomberg",
+                "url": "https://www.bloomberg.com/news/videos/2026-12-28/miami-s-little-havana-reacts-to-us-strikes-on-cuba-video-my7cfu3p",
+                "title": "Miami's Little Havana Reacts to US Strikes on Cuba"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:851917337313",
+          "group": "dunia",
+          "title": "Why has the US struck Cuba and what do we know so far?",
+          "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+          "sources": [
+            "BBC World"
+          ],
+          "domain": "bbc.co.uk",
+          "time": "2026-12-28T21:23:43+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
+          "extra": {}
+        },
+        {
+          "id": "feed:709382532540",
+          "group": "dunia",
+          "title": "Why has the US launched an attack on Cuba?",
+          "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
+          "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+          "sources": [
+            "BBC World"
+          ],
+          "domain": "bbc.co.uk",
+          "time": "2026-12-28T21:19:07+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
+          "extra": {}
+        },
+        {
+          "id": "feed:507123735236",
+          "group": "dunia",
+          "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+          "summary": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
+          "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+          "sources": [
+            "NPR World"
+          ],
+          "domain": "npr.org",
+          "time": "2026-12-28T19:24:34+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:260068093556",
+          "group": "dunia",
+          "title": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
+          "summary": "Amid the wars, data shows Americans' support for direct intervention in a potential Chinese invasion of Taiwan dropped this year. Though overall support stays high, experts cite conflict fatigue.",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped",
+          "sources": [
+            "NPR World"
+          ],
+          "domain": "npr.org",
+          "time": "2026-12-28T16:49:18+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "indonesia",
+      "label": "Indonesia",
+      "note": "Berita dalam negeri.",
+      "count": 10,
+      "items": [
+        {
+          "id": "feed:124294624967",
+          "group": "indonesia",
+          "title": "China kecam keras serangan militer AS ke Kuba",
+          "summary": "Pemerintah China mengecam serangan militer yang dilakukan oleh Amerika Serikat ke fasilitas militer dan galangan kapal",
+          "url": "https://www.antaranews.com/berita/5940506/china-kecam-keras-serangan-militer-as-ke-kuba",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-28T23:25:32+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:698693513443",
+          "group": "indonesia",
+          "title": "Kemendagri perkuat peran pemda cegah ekstremisme digital anak",
+          "summary": "Kementerian Dalam Negeri (Kemendagri) memperkuat peran strategis pemerintah daerah dalam pencegahan dan penanggulangan",
+          "url": "https://www.antaranews.com/berita/5940503/kemendagri-perkuat-peran-pemda-cegah-ekstremisme-digital-anak",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-28T23:21:23+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:896018989708",
+          "group": "indonesia",
+          "title": "KP2MI: Pencegahan penempatan PMI ilegal jadi capaian paling signifikan",
+          "summary": "Kementerian Pelindungan Pekerja Migran Indonesia (KP2MI) menjelaskan keberhasilan pihaknya dalam mencegah keberangkatan",
+          "url": "https://www.antaranews.com/berita/5940500/kp2mi-pencegahan-penempatan-pmi-ilegal-jadi-capaian-paling-signifikan",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-28T23:20:51+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:485019224780",
+          "group": "indonesia",
+          "title": "Rossi Kena Senjata Makan Tuan Lawan Marquez",
+          "summary": "Mantan pembalap MotoGP asal Italia, Pierfrancesco Chili, menganggap perseteruan Valentino Rossi dan Marc Marquez menghadirkan bumerang untuk The Doctor.",
+          "url": "https://www.cnnindonesia.com/olahraga/20261228224216-156-1443873/rossi-kena-senjata-makan-tuan-lawan-marquez",
+          "sources": [
+            "CNN Indonesia"
+          ],
+          "domain": "cnnindonesia.com",
+          "time": "2026-12-28T23:20:01+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:439225520807",
+          "group": "indonesia",
+          "title": "VIDEO: Pengamanan Jelang Malam Tahun Baru",
+          "summary": "Lebih dari 145 ribu personel gabungan TNI dan Polri disiagakan untuk mengamankan malam pergantian Tahun Baru 2027.",
+          "url": "https://www.cnnindonesia.com/tv/20261228220253-400-1443867/video-pengamanan-jelang-malam-tahun-baru",
+          "sources": [
+            "CNN Indonesia"
+          ],
+          "domain": "cnnindonesia.com",
+          "time": "2026-12-28T23:19:55+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:453999062446",
+          "group": "indonesia",
+          "title": "63.796 Kendaraan lintasi Tol Palembang-Betung, puncak arus belum usai",
+          "summary": "ANTARA - Hutama Karya mencatat 63.796 kendaraan melintasi ruas fungsional Tol Palembang-Betung sejak 15 Desember 2026.",
+          "url": "https://www.antaranews.com/video/5940434/63796-kendaraan-lintasi-tol-palembang-betung-puncak-arus-belum-usai",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-28T23:19:17+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:11240592416",
+          "group": "indonesia",
+          "title": "Gubernur Jateng inisiasi forum legislator lintas partai",
+          "summary": "Gubernur Jawa Tengah (Jateng) Ahmad Luthfi menginisiasi forum yang mempertemukan wakil rakyat lintas partai di",
+          "url": "https://www.antaranews.com/berita/5940497/gubernur-jateng-inisiasi-forum-legislator-lintas-partai",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-28T23:15:26+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:100361052579",
+          "group": "indonesia",
+          "title": "Film Baru Shah Rukh Khan, KING Kena Protes sampai Hapus Adegan",
+          "summary": "Film terbaru Shah Rukh Khan, KING, menuai kontroversi hanya sepekan tayang secara global sampai ada adegannya terpaksa dihapus.",
+          "url": "https://www.cnnindonesia.com/hiburan/20261228162723-220-1443730/film-baru-shah-rukh-khan-king-kena-protes-sampai-hapus-adegan",
+          "sources": [
+            "CNN Indonesia"
+          ],
+          "domain": "cnnindonesia.com",
+          "time": "2026-12-28T23:00:23+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:557428399307",
+          "group": "indonesia",
+          "title": "VIDEO: AS Serang Kuba, Trump Klaim Pangkalan Militer Hancur",
+          "summary": "Amerika Serikat resmi menyerang Kuba pada Senin.",
+          "url": "https://www.cnnindonesia.com/tv/20261228214733-401-1443866/video-as-serang-kuba-trump-klaim-pangkalan-militer-hancur",
+          "sources": [
+            "CNN Indonesia"
+          ],
+          "domain": "cnnindonesia.com",
+          "time": "2026-12-28T22:50:37+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:982101699732",
+          "group": "indonesia",
+          "title": "Survei LSI: 76 Persen Warga Puas dengan Kinerja Pemkot Cilegon di Bawah Kepemimpinan Robinsar",
+          "summary": "Hasil survei LSI menunjukkan 76 persen warga puas terhadap pembangunan Kota Cilegon, sementara masyarakat berharap pemerintah memprioritaskan lapangan kerja, pendidikan, dan infrastruktur.",
+          "url": "https://nasional.tempo.co/read/2126410/survei-lsi-76-persen-warga-puas-dengan-kinerja-pemkot-cilegon-di-bawah-kepemimpinan-robinsar",
+          "sources": [
+            "Tempo"
+          ],
+          "domain": "nasional.tempo.co",
+          "time": "2026-12-27T15:59:54+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "bisnis",
+      "label": "Bisnis & Pasar",
+      "note": "Pasar, perusahaan, ekonomi.",
+      "count": 7,
+      "items": [
+        {
+          "id": "feed:595978625157",
+          "group": "bisnis",
+          "title": "Gauging the Threat of Cuba's Military Capabilities",
+          "summary": "President Donald Trump defended his attack on a Cuban naval shipyard Monday with claims that the government in Havana had been secretly building a weapons program he called a \"direct threat to our homeland.\" Col.",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-28/gauging-the-threat-of-cuba-s-military-capabilities-video",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-28T23:13:58+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:744225562412",
+          "group": "bisnis",
+          "title": "Optimum Faces Preferred Shareholder Suit Over Redemption Takeout",
+          "summary": "Preferred equity shareholder Empyrean Investments, LLC filed a lawsuit against Optimum CSC LLC, saying it should be paid more by the bankrupt telecommunication company in relation to its Chapter 11 filing.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/optimum-faces-preferred-shareholder-suit-over-redemption-takeout",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-28T23:11:51+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:866719791373",
+          "group": "bisnis",
+          "title": "Trump Calls Cuba Strike A Success, Warns Against Retaliation",
+          "summary": "President Donald Trump said the US had destroyed a facility in Havana where the military had been building air and sea attack drones that could threaten the US. He warned of a more severe attack if Cuba retaliates against the US.",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-calls-cuba-a-strike-success-video",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-28T22:52:36+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:523232954124",
+          "group": "bisnis",
+          "title": "Trump Has 'Obligation' to Strike Cuba Over Weapons, Rubio Says",
+          "summary": "Secretary of State Marco Rubio says it is \"unacceptable\" for Cuba to possess \"sophisticated offensive drone capabilities\" as he addresses the United States' airstrike on a Cuban naval shipyard. (Source: Bloomberg)",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-has-obligation-to-hit-cuba-over-weapons-rubio-video",
+          "sources": [
+            "Bloomberg",
+            "NYT World"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-28T22:29:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 11,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "NYT World",
+                "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html",
+                "title": "Trump Says U.S. Strike on Cuba Targeted 'Large Accumulation' of Weapons"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:40552352752",
+          "group": "bisnis",
+          "title": "Viktor Shvets on Investing in a World at War",
+          "summary": "Chaos and fat tails are no longer anomalies but integral parts of the investment landscape.",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-28/viktor-shvets-on-investing-in-a-world-at-war",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-28T22:15:02+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:616268239259",
+          "group": "bisnis",
+          "title": "Tata Trusts Face Jan. 15 Deadline to Resolve Internal Disputes",
+          "summary": "A state charities regulator has asked Tata Trusts to resolve their disputes by Jan. 15, people familiar with the matter said, putting pressure on the largest shareholder of Tata Group's holding company to find a breakthrough in the fierce",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/tata-trusts-face-jan-15-deadline-to-resolve-internal-disputes",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-28T22:06:59+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:132166654368",
+          "group": "bisnis",
+          "title": "Defense Stocks Move on Cuba Strike; Nvidia Falls on Chip Curb News | Stock Movers",
+          "summary": "On this episode of Stock Movers: - Lockheed Martin (LMT) is higher this morning along with other defense stocks amid the US precision strike on Cuba.",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-28/defense-stocks-move-on-cuba-strike-nvidia-falls-video",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-28T21:28:30+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "label": "Tech",
+      "note": "Produk, industri, dan diskusi teknis.",
+      "count": 14,
+      "items": [
+        {
+          "id": "feed:367674180443",
+          "group": "tech",
+          "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+          "summary": "Every year, TechCrunch's Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them",
+          "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+          "sources": [
+            "TechCrunch"
+          ],
+          "domain": "techcrunch.com",
+          "time": "2026-12-28T23:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+                "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield"
+              },
+              {
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+                "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield"
+              },
+              {
+                "source": "TechCrunch",
+                "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+                "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:263555422353",
+          "group": "tech",
+          "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+          "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me",
+          "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+          "sources": [
+            "The Verge"
+          ],
+          "domain": "theverge.com",
+          "time": "2026-12-28T22:22:14+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:256566625783",
+          "group": "tech",
+          "title": "Trump refuses to sign tougher AI export control bill - but will let it become law",
+          "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC.",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "sources": [
+            "The Verge"
+          ],
+          "domain": "theverge.com",
+          "time": "2026-12-28T22:13:10+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:839161540508",
+          "group": "tech",
+          "title": "Big scientific publisher down for five days due to cybersecurity incident",
+          "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+          "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2026-12-28T22:13:05+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:987191802238",
+          "group": "tech",
+          "title": "Energy storage had a big 2026. Its future looks even brighter.",
+          "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy storage technologies could take the changes even further.",
+          "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+          "sources": [
+            "TechCrunch"
+          ],
+          "domain": "techcrunch.com",
+          "time": "2026-12-28T21:04:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:330459130546",
+          "group": "tech",
+          "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+          "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
+          "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2026-12-28T21:00:34+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:282153855705",
+          "group": "tech",
+          "title": "2026 was the year that AI changed security forever",
+          "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2026-12-28T20:00:38+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "hn:51086611",
+          "group": "tech",
+          "title": "Anthropic is stealing researchers' work worldwide-and banning their accounts",
+          "summary": "",
+          "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "twitter.com",
+          "time": "2026-12-28T19:36:17+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 682
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 191,
+            "diskusi": "https://news.ycombinator.com/item?id=51086611"
+          }
+        },
+        {
+          "id": "feed:761602800142",
+          "group": "tech",
+          "title": "TV Technica: Our picks for best 2026 shows",
+          "summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
+          "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2026-12-28T19:00:05+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "hn:51084326",
+          "group": "tech",
+          "title": "U.S. Has Launched Military Strike on Cuba",
+          "summary": "",
+          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "nytimes.com",
+          "time": "2026-12-28T16:09:05+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 684
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 708,
+            "diskusi": "https://news.ycombinator.com/item?id=51084326"
+          }
+        },
+        {
+          "id": "hn:51083345",
+          "group": "tech",
+          "title": "I'm Exhausted",
+          "summary": "I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening.",
+          "url": "https://news.ycombinator.com/item?id=51083345",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "news.ycombinator.com",
+          "time": "2026-12-28T14:38:47+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 1796
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 724,
+            "diskusi": "https://news.ycombinator.com/item?id=51083345"
+          }
+        },
+        {
+          "id": "hn:51080837",
+          "group": "tech",
+          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "summary": "",
+          "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "twitter.com",
+          "time": "2026-12-28T09:32:15+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 2162
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 609,
+            "diskusi": "https://news.ycombinator.com/item?id=51080837"
+          }
+        },
+        {
+          "id": "feed:285545587368",
+          "group": "tech",
+          "title": "Trump warns Republicans that chip export bill would make attack on Taiwan 'inevitable'",
+          "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls \"could end up, literally, in World War III.\"",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "sources": [
+            "TechCrunch"
+          ],
+          "domain": "techcrunch.com",
+          "time": "2026-12-28T05:15:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:870559581938",
+          "group": "tech",
+          "title": "Tired of doomscrolling? Try these apps instead",
+          "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that's engaging and productive.",
+          "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+          "sources": [
+            "TechCrunch"
+          ],
+          "domain": "techcrunch.com",
+          "time": "2026-12-28T05:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "label": "AI & Riset",
+      "note": "Model, paper, dan riset.",
+      "count": 12,
+      "items": [
+        {
+          "id": "arxiv:2612.41455v1",
+          "group": "ai",
+          "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+          "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates.",
+          "url": "http://arxiv.org/abs/2612.41455v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-25T01:59:54+07:00",
+          "metric": null,
+          "tags": [
+            "cs.CV"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Kiymet Akdemir",
+              "Yusuf Dalva",
+              "Pinar Yanardag"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.41454v1",
+          "group": "ai",
+          "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+          "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data.",
+          "url": "http://arxiv.org/abs/2612.41454v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-25T01:59:52+07:00",
+          "metric": null,
+          "tags": [
+            "cs.RO"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Ying Wu",
+              "Boxuan Dong",
+              "Heshuai Li",
+              "Xuanchen Liu"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.41450v1",
+          "group": "ai",
+          "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+          "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process.",
+          "url": "http://arxiv.org/abs/2612.41450v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-25T01:59:37+07:00",
+          "metric": null,
+          "tags": [
+            "cs.CL"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Yuxuan Zhang",
+              "Haoxiang Cao",
+              "Weicheng Gu",
+              "Weichu Xie"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.41447v1",
+          "group": "ai",
+          "title": "Strongly Language-Centric Causal World Models",
+          "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip.",
+          "url": "http://arxiv.org/abs/2612.41447v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-25T01:59:21+07:00",
+          "metric": null,
+          "tags": [
+            "cs.CV"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Shengqu Cai",
+              "Jiuhai Chen",
+              "Zhiyang Xu",
+              "Hansheng Chen"
+            ]
+          }
+        },
+        {
+          "id": "hfm:Qwen/Qwen4-35B-A3B",
+          "group": "ai",
+          "title": "Qwen/Qwen4-35B-A3B",
+          "summary": "",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "sources": [
+            "HF Trending"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "suka",
+            "value": 12072
+          },
+          "tags": [
+            "image-text-to-text"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 582664
+          }
+        },
+        {
+          "id": "hfm:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "group": "ai",
+          "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "summary": "",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "sources": [
+            "HF Trending"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "suka",
+            "value": 3018
+          },
+          "tags": [
+            "image-text-to-text"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 55069
+          }
+        },
+        {
+          "id": "hfm:meta-models/Muse-Glimmer-1.5-30B",
+          "group": "ai",
+          "title": "meta-models/Muse-Glimmer-1.5-30B",
+          "summary": "",
+          "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+          "sources": [
+            "HF Trending"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "suka",
+            "value": 2248
+          },
+          "tags": [
+            "image-text-to-text"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 90848
+          }
+        },
+        {
+          "id": "hfm:OpenEvals/local-llm-leaderboard",
+          "group": "ai",
+          "title": "OpenEvals/local-llm-leaderboard",
+          "summary": "",
+          "url": "https://huggingface.co/OpenEvals/local-llm-leaderboard",
+          "sources": [
+            "HF Trending"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "suka",
+            "value": 1405
+          },
+          "tags": [],
+          "weight": 6,
+          "extra": {
+            "unduhan": 0
+          }
+        },
+        {
+          "id": "hfm:zai-org/GLM-5.4",
+          "group": "ai",
+          "title": "zai-org/GLM-5.4",
+          "summary": "",
+          "url": "https://huggingface.co/zai-org/GLM-5.4",
+          "sources": [
+            "HF Trending"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "suka",
+            "value": 1148
+          },
+          "tags": [
+            "text-generation"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 16497
+          }
+        },
+        {
+          "id": "hfm:TelegramMessenger/TinyASR",
+          "group": "ai",
+          "title": "TelegramMessenger/TinyASR",
+          "summary": "",
+          "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+          "sources": [
+            "HF Trending"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "suka",
+            "value": 950
+          },
+          "tags": [
+            "automatic-speech-recognition"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 0
+          }
+        },
+        {
+          "id": "hfm:aimar00/OpenFrontier-10K",
+          "group": "ai",
+          "title": "aimar00/OpenFrontier-10K",
+          "summary": "",
+          "url": "https://huggingface.co/aimar00/OpenFrontier-10K",
+          "sources": [
+            "HF Trending"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "suka",
+            "value": 682
+          },
+          "tags": [],
+          "weight": 6,
+          "extra": {
+            "unduhan": 4957
+          }
+        },
+        {
+          "id": "hfm:FermionResearch/Neutrino-2",
+          "group": "ai",
+          "title": "FermionResearch/Neutrino-2",
+          "summary": "",
+          "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+          "sources": [
+            "HF Trending"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "suka",
+            "value": 666
+          },
+          "tags": [
+            "text-generation"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 14797
+          }
+        }
+      ]
+    },
+    {
+      "id": "video",
+      "label": "Video AI",
+      "note": "Model, demo, dan paper video generatif.",
+      "count": 10,
+      "items": [
+        {
+          "id": "hfvideo:subash/H3-Vanish-Anything",
+          "group": "video",
+          "title": "subash/H3-Vanish-Anything",
+          "summary": "",
+          "url": "https://huggingface.co/subash/H3-Vanish-Anything",
+          "sources": [
+            "HF Video"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-12-27T09:54:38.000Z",
+          "metric": {
+            "label": "suka",
+            "value": 63
+          },
+          "tags": [
+            "video-to-video"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 1735
+          }
+        },
+        {
+          "id": "arxiv:2612.41448v1",
+          "group": "video",
+          "title": "Motion World Models for Robot Control",
+          "summary": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning.",
+          "url": "http://arxiv.org/abs/2612.41448v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-25T01:59:23+07:00",
+          "metric": null,
+          "tags": [
+            "cs.RO"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Xiang Li",
+              "Yichi Zhang",
+              "Kanchana Ranasinghe",
+              "Ryan Burgert"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.41447v1",
+          "group": "video",
+          "title": "Strongly Language-Centric Causal World Models",
+          "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip.",
+          "url": "http://arxiv.org/abs/2612.41447v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-25T01:59:21+07:00",
+          "metric": null,
+          "tags": [
+            "cs.CV"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Shengqu Cai",
+              "Jiuhai Chen",
+              "Zhiyang Xu",
+              "Hansheng Chen"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.41416v1",
+          "group": "video",
+          "title": "VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?",
+          "summary": "Video generation and editing models now take text, reference images, and source videos as input, yet benchmarks still judge each output in isolation.",
+          "url": "http://arxiv.org/abs/2612.41416v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-25T01:50:09+07:00",
+          "metric": null,
+          "tags": [
+            "cs.CV"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Tafheem Ul Islam Malik",
+              "Iram Naseer",
+              "Tajamul Ashraf",
+              "Janibul Bashir"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.41284v1",
+          "group": "video",
+          "title": "AXEL: Axial Attention with Centered Linear Compensation for Efficient Video Diffusion",
+          "summary": "Sparse attention reduces diffusion latency in long-sequence generation, but existing methods often cannot achieve very high sparsity at practical video sequence lengths, while their computational cost still scales quadratically.",
+          "url": "http://arxiv.org/abs/2612.41284v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-25T00:16:57+07:00",
+          "metric": null,
+          "tags": [
+            "cs.CV"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Junbo Niu",
+              "Zhongyue Shi",
+              "Pengyiang Liu",
+              "Yifei Xia"
+            ]
+          }
+        },
+        {
+          "id": "hfvideo:DataifyResearch/Minimax-h3_Singularity_V3",
+          "group": "video",
+          "title": "DataifyResearch/Minimax-h3_Singularity_V3",
+          "summary": "",
+          "url": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3",
+          "sources": [
+            "HF Video"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-12-19T02:54:32.000Z",
+          "metric": {
+            "label": "suka",
+            "value": 512
+          },
+          "tags": [
+            "image-to-video"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 835533
+          }
+        },
+        {
+          "id": "hfvideo:CCP6/DopeRef",
+          "group": "video",
+          "title": "CCP6/DopeRef",
+          "summary": "",
+          "url": "https://huggingface.co/CCP6/DopeRef",
+          "sources": [
+            "HF Video"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-12-10T07:48:52.000Z",
+          "metric": {
+            "label": "suka",
+            "value": 78
+          },
+          "tags": [
+            "image-to-video"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 70939
+          }
+        },
+        {
+          "id": "hfvideo:BobMcoy/MinimaxH3_Temporal_Upscaler4x",
+          "group": "video",
+          "title": "BobMcoy/MinimaxH3_Temporal_Upscaler4x",
+          "summary": "",
+          "url": "https://huggingface.co/BobMcoy/MinimaxH3_Temporal_Upscaler4x",
+          "sources": [
+            "HF Video"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-12-08T21:06:28.000Z",
+          "metric": {
+            "label": "suka",
+            "value": 70
+          },
+          "tags": [
+            "image-to-video"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 0
+          }
+        },
+        {
+          "id": "hfvideo:GensPI/Vidu-S3",
+          "group": "video",
+          "title": "GensPI/Vidu-S3",
+          "summary": "",
+          "url": "https://huggingface.co/GensPI/Vidu-S3",
+          "sources": [
+            "HF Video"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-12-02T06:08:10.000Z",
+          "metric": {
+            "label": "suka",
+            "value": 836
+          },
+          "tags": [
+            "image-to-video"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 12160
+          }
+        },
+        {
+          "id": "hfvideo:Efficient-Large-Model/SANA-Video_2.5",
+          "group": "video",
+          "title": "Efficient-Large-Model/SANA-Video_2.5",
+          "summary": "",
+          "url": "https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5",
+          "sources": [
+            "HF Video"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-11-30T10:53:11.000Z",
+          "metric": {
+            "label": "suka",
+            "value": 66
+          },
+          "tags": [
+            "text-to-video"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 159769
+          }
+        }
+      ]
+    },
+    {
+      "id": "sains",
+      "label": "Sains & Antariksa",
+      "note": "Temuan dan misi.",
+      "count": 9,
+      "items": [
+        {
+          "id": "feed:91488649095",
+          "group": "sains",
+          "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+          "summary": "CSDA's Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+          "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+          "sources": [
+            "NASA"
+          ],
+          "domain": "science.nasa.gov",
+          "time": "2026-12-28T22:25:51+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:248409984122",
+          "group": "sains",
+          "title": "Webb Telescope Brings Hidden Stars to Light",
+          "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA's James Webb Space Telescope.",
+          "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+          "sources": [
+            "NASA"
+          ],
+          "domain": "nasa.gov",
+          "time": "2026-12-28T22:13:01+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:145551117171",
+          "group": "sains",
+          "title": "APOD: 2026 December 28 - Moon Corona, Halo, and Arcs over Manitoba",
+          "summary": "APOD Science APOD APOD: 2026 December 28 - Today's APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+          "sources": [
+            "NASA"
+          ],
+          "domain": "science.nasa.gov",
+          "time": "2026-12-28T12:05:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:604410822874",
+          "group": "sains",
+          "title": "A lipid in the cell membrane speeds up a receptor that helps quiet nerve cells",
+          "summary": "The brain needs brakes as well as accelerators. GABA, a major inhibitory chemical messenger, helps keep nerve cell activity in check.",
+          "url": "https://phys.org/news/2026-12-lipid-cell-membrane-receptor-quiet.html",
+          "sources": [
+            "Phys.org"
+          ],
+          "domain": "phys.org",
+          "time": null,
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:28775693002",
+          "group": "sains",
+          "title": "Just 5 minutes with AI changed nearly 1 in 3 people's minds",
+          "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "sources": [
+            "ScienceDaily"
+          ],
+          "domain": "sciencedaily.com",
+          "time": null,
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:395543960756",
+          "group": "sains",
+          "title": "Researchers identify protein switch in early human embryonic development",
+          "summary": "A protein called KLF17 helps human embryos activate a network of genes essential for early development, a new study has found.",
+          "url": "https://phys.org/news/2026-12-protein-early-human-embryonic.html",
+          "sources": [
+            "Phys.org"
+          ],
+          "domain": "phys.org",
+          "time": null,
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:492118274475",
+          "group": "sains",
+          "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+          "summary": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon's ancient atmosphere or preserve chemical traces of the planetary collision that created",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+          "sources": [
+            "ScienceDaily"
+          ],
+          "domain": "sciencedaily.com",
+          "time": null,
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:68233753450",
+          "group": "sains",
+          "title": "A guessing game hints at when children's pattern predictions become more adultlike",
+          "summary": "In a guessing game, a smiling star on a screen hops three steps to the right, three down and three to the left. Where will it go next?",
+          "url": "https://phys.org/news/2026-12-game-hints-children-pattern-adultlike.html",
+          "sources": [
+            "Phys.org"
+          ],
+          "domain": "phys.org",
+          "time": null,
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:24471288699",
+          "group": "sains",
+          "title": "A bizarre contagious cancer is spreading from fish to fish",
+          "summary": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites.",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+          "sources": [
+            "ScienceDaily"
+          ],
+          "domain": "sciencedaily.com",
+          "time": null,
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "repo",
+      "label": "Repo & Tools",
+      "note": "Proyek yang baru naik.",
+      "count": 7,
+      "items": [
+        {
+          "id": "gh:Lavenderbytreat/Lossless-Scaling-Desktop",
+          "group": "repo",
+          "title": "Lavenderbytreat/Lossless-Scaling-Desktop",
+          "summary": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+          "url": "https://github.com/Lavenderbytreat/Lossless-Scaling-Desktop",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-28T16:09:11Z",
+          "metric": {
+            "label": "bintang",
+            "value": 670
+          },
+          "tags": [
+            "HTML"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:farrashaykar/not-just-x",
+          "group": "repo",
+          "title": "farrashaykar/not-just-x",
+          "summary": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.",
+          "url": "https://github.com/farrashaykar/not-just-x",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-28T07:09:24Z",
+          "metric": {
+            "label": "bintang",
+            "value": 631
+          },
+          "tags": [
+            "JavaScript"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:zhinea/tinydroid",
+          "group": "repo",
+          "title": "zhinea/tinydroid",
+          "summary": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+          "url": "https://github.com/zhinea/tinydroid",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-28T04:20:34Z",
+          "metric": {
+            "label": "bintang",
+            "value": 282
+          },
+          "tags": [
+            "C"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:AlbionDevTeam/albion-security-disclosure",
+          "group": "repo",
+          "title": "AlbionDevTeam/albion-security-disclosure",
+          "summary": "Security vulnerability reporting guidelines for Albion Online, including responsible disclosure, technical documentation, AI-assisted research transparency and submission requirements.",
+          "url": "https://github.com/AlbionDevTeam/albion-security-disclosure",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-28T00:05:46Z",
+          "metric": {
+            "label": "bintang",
+            "value": 338
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:EddizEge/nobody",
+          "group": "repo",
+          "title": "EddizEge/nobody",
+          "summary": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+          "url": "https://github.com/EddizEge/nobody",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-27T20:51:38Z",
+          "metric": {
+            "label": "bintang",
+            "value": 512
+          },
+          "tags": [
+            "TypeScript"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:ashhart/Orbit",
+          "group": "repo",
+          "title": "ashhart/Orbit",
+          "summary": "iOS app for controlling your fleet.",
+          "url": "https://github.com/ashhart/Orbit",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-27T14:16:30Z",
+          "metric": {
+            "label": "bintang",
+            "value": 375
+          },
+          "tags": [
+            "Swift"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:SawellApp/Daily-H1B-Sponsorship-Positions-2027",
+          "group": "repo",
+          "title": "SawellApp/Daily-H1B-Sponsorship-Positions-2027",
+          "summary": "US H-1B jobs - 113 postings mention sponsorship and 285 list employer history only. December 27, 2026 snapshot.",
+          "url": "https://github.com/SawellApp/Daily-H1B-Sponsorship-Positions-2027",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-27T09:28:02Z",
+          "metric": {
+            "label": "bintang",
+            "value": 275
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "tulisan",
+      "label": "Tulisan",
+      "note": "Esai dan catatan panjang.",
+      "count": 5,
+      "items": [
+        {
+          "id": "feed:373174601895",
+          "group": "tulisan",
+          "title": "Making Things vs. Saying Things",
+          "summary": "Here's Sean Voisen on his \"Now\" page (as of Dec. 27, 2026): This past year, however, I spent the bulk of what would have been my dedicated writing hours on experiments in building personal software using AI [ ] I built a lot [ ] but I",
+          "url": "https://blog.jim-nielsen.com/2026/making-vs-saying/",
+          "sources": [
+            "Jim Nielsen"
+          ],
+          "domain": "blog.jim-nielsen.com",
+          "time": "2026-12-28T02:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:29375703646",
+          "group": "tulisan",
+          "title": "Publishing Git repos with a static site generator",
+          "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a",
+          "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+          "sources": [
+            "Simon Willison"
+          ],
+          "domain": "simonwillison.net",
+          "time": "2026-12-27T19:25:25+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:330049520343",
+          "group": "tulisan",
+          "title": "Endings and Beginnings",
+          "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.",
+          "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+          "sources": [
+            "Simon Willison"
+          ],
+          "domain": "simonwillison.net",
+          "time": "2026-12-27T18:54:04+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:662791501320",
+          "group": "tulisan",
+          "title": "What Child Is This",
+          "summary": "",
+          "url": "https://www.astralcodexten.com/p/what-child-is-this",
+          "sources": [
+            "Astral Codex Ten"
+          ],
+          "domain": "astralcodexten.com",
+          "time": "2026-12-25T03:48:59+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:134346412439",
+          "group": "tulisan",
+          "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+          "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group.",
+          "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+          "sources": [
+            "Krebs on Security"
+          ],
+          "domain": "krebsonsecurity.com",
+          "time": "2026-12-22T06:05:56+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "narrative": [
+    {
+      "body": "Serangan militer AS ke Kuba mendominasi hari ini: muncul di kelompok Dunia, Bisnis, dan Indonesia lewat kecaman China, juga di Tech lewat diskusi HN, dari klaim ancaman langsung Trump sampai reaksi pemimpin dunia yang mayoritas mengecam."
+    },
+    {
+      "body": "Di dalam negeri, perhatian terbelah antara arus lalu lintas akhir tahun dengan 63.796 kendaraan melintasi Tol Palembang-Betung dan pengamanan jelang Malam Tahun Baru."
+    },
+    {
+      "body": "Tech dan AI ramai soal Anthropic: tudingan trojan di Claude Desktop dapat 2162 poin HN, disusul I'm Exhausted dengan 1796 poin, plus banyak peneliti yang akunnya dibanned."
+    },
+    {
+      "body": "Angka menonjol: Qwen4-35B-A3B di HF Trending mengumpulkan 12.072 suka."
+    }
+  ],
+  "highlights": [
+    {
+      "group": "dunia",
+      "title": "What to Know About the U.S. Military Strikes on Cuba",
+      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
+      "why": "2 sumber, NYT World"
+    },
+    {
+      "group": "bisnis",
+      "title": "Trump Has 'Obligation' to Strike Cuba Over Weapons, Rubio Says",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-has-obligation-to-hit-cuba-over-weapons-rubio-video",
+      "why": "2 sumber, Bloomberg"
+    },
+    {
+      "group": "dunia",
+      "title": "Cubans in Miami celebrate US strikes on Cuba",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss",
+      "why": "2 sumber, Al Jazeera"
+    },
+    {
+      "group": "tech",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "why": "2162 poin HN, Hacker News"
+    },
+    {
+      "group": "tech",
+      "title": "I'm Exhausted",
+      "url": "https://news.ycombinator.com/item?id=51083345",
+      "why": "1796 poin HN, Hacker News"
+    },
+    {
+      "group": "repo",
+      "title": "Lavenderbytreat/Lossless-Scaling-Desktop",
+      "url": "https://github.com/Lavenderbytreat/Lossless-Scaling-Desktop",
+      "why": "670 bintang, GitHub"
+    }
+  ]
+}
