@@ -1,0 +1,1833 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T23:30:54+07:00",
+  "total": 86,
+  "sources": [
+    "Al Jazeera",
+    "Antara",
+    "Ars Technica",
+    "Astral Codex Ten",
+    "BBC World",
+    "Bloomberg",
+    "CNN Indonesia",
+    "GitHub",
+    "HF Daily Papers",
+    "HF Trending",
+    "HF Video",
+    "Hacker News",
+    "Jim Nielsen",
+    "Krebs on Security",
+    "NASA",
+    "NPR World",
+    "NYT World",
+    "Phys.org",
+    "ScienceDaily",
+    "Simon Willison",
+    "TechCrunch",
+    "Tempo",
+    "The Verge",
+    "arXiv"
+  ],
+  "groups": [
+    {
+      "id": "dunia",
+      "label": "Dunia",
+      "note": "Peristiwa internasional dari kantor berita utama.",
+      "count": 12,
+      "items": [
+        {
+          "id": "feed:453201979031",
+          "group": "dunia",
+          "title": "New Year's 2027: Celebrations Around the World",
+          "summary": "See how people across the globe ushered in the new year.",
+          "url": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
+          "sources": [
+            "NYT World"
+          ],
+          "domain": "nytimes.com",
+          "time": "2026-12-31T23:23:29+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:779679728729",
+          "group": "dunia",
+          "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+          "summary": "Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
+          "sources": [
+            "Al Jazeera",
+            "BBC World"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-31T23:12:15+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "BBC World",
+                "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+                "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:374040707082",
+          "group": "dunia",
+          "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+          "summary": "Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.",
+          "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-31T23:05:31+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
+                "title": "700 prisoners freed in final Russia-Ukraine exchange of 2026"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:969057154498",
+          "group": "dunia",
+          "title": "Chancellor Friedrich Merz of Germany Delivers New Year's Speech",
+          "summary": "A politically weakened Chancellor Friedrich Merz used his New Year's speech to call for patience and national pride.",
+          "url": "https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html",
+          "sources": [
+            "NYT World"
+          ],
+          "domain": "nytimes.com",
+          "time": "2026-12-31T22:57:43+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:815755567828",
+          "group": "dunia",
+          "title": "Inside Ukraine's Largest Counteroffensive of the Year",
+          "summary": "Operation Whale shows that momentum on the battlefield is no longer going Russia's way.",
+          "url": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
+          "sources": [
+            "NYT World"
+          ],
+          "domain": "nytimes.com",
+          "time": "2026-12-31T22:44:07+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:916196044007",
+          "group": "dunia",
+          "title": "Why has the US banned Chinese cars?",
+          "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+          "sources": [
+            "BBC World"
+          ],
+          "domain": "bbc.co.uk",
+          "time": "2026-12-31T22:16:36+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
+          "extra": {}
+        },
+        {
+          "id": "feed:141695931338",
+          "group": "dunia",
+          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+          "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "sources": [
+            "BBC World",
+            "NPR World"
+          ],
+          "domain": "bbc.co.uk",
+          "time": "2026-12-31T21:55:56+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 12,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "NPR World",
+                "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+                "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:57557262352",
+          "group": "dunia",
+          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+          "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+          "sources": [
+            "BBC World",
+            "Al Jazeera"
+          ],
+          "domain": "bbc.co.uk",
+          "time": "2026-12-31T20:29:33+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 12,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
+                "title": "Dozens killed after avalanche buries village in Kashmir"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:831435376006",
+          "group": "dunia",
+          "title": "'I just want it to end': Cubans reflect on the US strikes in Havana",
+          "summary": "Residents in Havana's Casablanca neighbourhood say they were terrified by Monday's US bombing campaign at a nearby site.",
+          "url": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss",
+          "sources": [
+            "Al Jazeera",
+            "BBC World"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2026-12-31T20:19:06+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "BBC World",
+                "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+                "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:885829050202",
+          "group": "dunia",
+          "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+          "summary": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
+          "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+          "sources": [
+            "NPR World"
+          ],
+          "domain": "npr.org",
+          "time": "2026-12-31T19:23:21+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:301071552787",
+          "group": "dunia",
+          "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+          "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+          "sources": [
+            "NPR World"
+          ],
+          "domain": "npr.org",
+          "time": "2026-12-31T18:13:35+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:947450605078",
+          "group": "dunia",
+          "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+          "summary": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
+          "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+          "sources": [
+            "NPR World"
+          ],
+          "domain": "npr.org",
+          "time": "2026-12-31T00:31:40+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "indonesia",
+      "label": "Indonesia",
+      "note": "Berita dalam negeri.",
+      "count": 10,
+      "items": [
+        {
+          "id": "feed:60467045537",
+          "group": "indonesia",
+          "title": "Menikmati pemandangan kota jadi pilihan menunggu tahun baru 2027",
+          "summary": "Menikmati pemandangan gemerlap lampu gedung pencakar langit atau city light dari atas gedung tertinggi di Jakarta",
+          "url": "https://www.antaranews.com/berita/5945491/menikmati-pemandangan-kota-jadi-pilihan-menunggu-tahun-baru-2027",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-31T23:29:24+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:842116163930",
+          "group": "indonesia",
+          "title": "Begini keseruan sambut pergantian tahun di gedung tertinggi Jakarta",
+          "summary": "Pengunjung berfoto dengan latar belakang pemandangan lanskap kota Jakarta saat menunggu pergantian tahun di Sky Garden",
+          "url": "https://www.antaranews.com/foto/5945483/begini-keseruan-sambut-pergantian-tahun-di-gedung-tertinggi-jakarta",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-31T23:27:23+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:744695377745",
+          "group": "indonesia",
+          "title": "60.241 kendaraan menuju Puncak, arus tetap lancar tanpa CFN",
+          "summary": "Arus lalu lintas di jalur Puncak, Kabupaten Bogor, Jawa Barat, tetap lancar tanpa pemberlakuan malam bebas kendaraan",
+          "url": "https://www.antaranews.com/berita/5945479/60241-kendaraan-menuju-puncak-arus-tetap-lancar-tanpa-cfn",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-31T23:26:01+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:989377591585",
+          "group": "indonesia",
+          "title": "Lu Martinez, Talenta Muda Barcelona yang Siap Menyihir di 2027",
+          "summary": "Lu Martinez Juncadella, 17 tahun, didikan La Masia, siap bersinar di 2027. Pelatih Barcelona tertarik dengan bakatnya yang unik dan kompetitif.",
+          "url": "https://www.cnnindonesia.com/olahraga/20261231230930-142-1445080/lu-martinez-talenta-muda-barcelona-yang-siap-menyihir-di-2027",
+          "sources": [
+            "CNN Indonesia"
+          ],
+          "domain": "cnnindonesia.com",
+          "time": "2026-12-31T23:25:58+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:747255494137",
+          "group": "indonesia",
+          "title": "Kebocoran data akibat serangan siber di Belanda 2026 melonjak",
+          "summary": "Jumlah kasus kebocoran data akibat serangan siber di Belanda meningkat lebih dari dua kali lipat sepanjang",
+          "url": "https://www.antaranews.com/berita/5945475/kebocoran-data-akibat-serangan-siber-di-belanda-2026-melonjak",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2026-12-31T23:23:18+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:42849230487",
+          "group": "indonesia",
+          "title": "Bundaran HI Makin Padat di Malam Tahun Baru, Banyak Warga Pingsan",
+          "summary": "Masyarakat memadati Bundaran HI menjelang Tahun Baru 2027. Sejumlah warga berdesak-desakan hingga pingsan.",
+          "url": "https://www.cnnindonesia.com/nasional/20261231225613-20-1445079/bundaran-hi-makin-padat-di-malam-tahun-baru-banyak-warga-pingsan",
+          "sources": [
+            "CNN Indonesia"
+          ],
+          "domain": "cnnindonesia.com",
+          "time": "2026-12-31T23:08:32+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "CNN Indonesia",
+                "url": "https://www.cnnindonesia.com/nasional/20261231215841-20-1445072/cerita-warga-luar-dki-ramaikan-bundaran-hi-rayakan-malam-tahun-baru",
+                "title": "Cerita Warga Luar DKI Ramaikan Bundaran HI Rayakan Malam Tahun Baru"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:179661274684",
+          "group": "indonesia",
+          "title": "KARD dan DSP Media Akhiri Kontrak setelah 10 Tahun Bersama",
+          "summary": "Grup K-pop KARD mengakhiri kerja sama dengan agensi DSP Media setelah 10 tahun bersama.",
+          "url": "https://www.cnnindonesia.com/hiburan/20261231173142-227-1444981/kard-dan-dsp-media-akhiri-kontrak-setelah-10-tahun-bersama",
+          "sources": [
+            "CNN Indonesia"
+          ],
+          "domain": "cnnindonesia.com",
+          "time": "2026-12-31T23:00:23+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:173921069059",
+          "group": "indonesia",
+          "title": "Elnusa Petrofin Realisasikan 1.019 Program CSR",
+          "summary": "Elnusa Petrofin merealisasikan 1.019 kegiatan CSR sepanjang 2026 melalui program sosial, pendidikan, kesehatan, dan lingkungan.",
+          "url": "https://nasional.tempo.co/read/2126673/elnusa-petrofin-realisasikan-1-019-program-csr",
+          "sources": [
+            "Tempo"
+          ],
+          "domain": "nasional.tempo.co",
+          "time": "2026-12-31T12:55:03+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:773642239386",
+          "group": "indonesia",
+          "title": "Bea Cukai Malang Amankan 5.276 Batang Rokok Ilegal",
+          "summary": "Bea Cukai Malang bersama Pemkab Malang mengamankan 5.276 batang rokok ilegal dari sejumlah toko di Kecamatan Pakis dan Tumpang.",
+          "url": "https://nasional.tempo.co/read/2126672/bea-cukai-malang-amankan-5-276-batang-rokok-ilegal",
+          "sources": [
+            "Tempo"
+          ],
+          "domain": "nasional.tempo.co",
+          "time": "2026-12-31T12:54:22+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:890486057081",
+          "group": "indonesia",
+          "title": "Prajogo Pangestu Rampungkan Pembelian Saham PT Chandra Asri Pacific Tbk",
+          "summary": "Prajogo Pangestu merampungkan pembelian 12,97 miliar saham Chandra Asri senilai US$900 juta dari anak usaha Thai Oil.",
+          "url": "https://nasional.tempo.co/read/2126653/prajogo-pangestu-rampungkan-pembelian-saham-pt-chandra-asri-pacific-tbk",
+          "sources": [
+            "Tempo"
+          ],
+          "domain": "nasional.tempo.co",
+          "time": "2026-12-31T08:20:33+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "bisnis",
+      "label": "Bisnis & Pasar",
+      "note": "Pasar, perusahaan, ekonomi.",
+      "count": 7,
+      "items": [
+        {
+          "id": "feed:269662180296",
+          "group": "bisnis",
+          "title": "S&P 500 Sinks Toward Key Options Level as Expiration Approaches",
+          "summary": "The drop in stocks Thursday has the S&P 500 approaching a large options position that expires at the end of the session, potentially adding volatility to an already thin year-end session.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-31T22:57:01+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:175400617546",
+          "group": "bisnis",
+          "title": "The AI Story Is Getting Weird",
+          "summary": "A new host of risks.",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/the-ai-story-is-getting-weird",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-31T22:54:05+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:836487134687",
+          "group": "bisnis",
+          "title": "BP and ConocoPhillips to Rejoin Oil-Lobbying Group in US West",
+          "summary": "BP Plc and ConocoPhillips are set to rejoin a major oil lobbying group in the US West, where the industry faces some of the stiffest anti-fossil fuel policies in the nation.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/bp-and-conocophillips-to-rejoin-oil-lobbying-group-in-us-west",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-31T22:28:03+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:901213521865",
+          "group": "bisnis",
+          "title": "US Private School Borrowing Hits Near-Record $620 Million in 2026",
+          "summary": "US private schools are on a borrowing spree to upgrade campuses with perks such innovation labs, classrooms for subjects like fashion and design, and even golf simulators, all part of a race to win over a dwindling pool of wealthy students.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-private-school-borrowing-hits-near-record-620-million-in-2026",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-31T22:09:46+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:3574688176",
+          "group": "bisnis",
+          "title": "Ethiopia, Sudan Trade Barbs Amid Concerns of Wider Instability",
+          "summary": "Ethiopia and Sudan exchanged accusations over cross-border attacks, escalating tension between the two neighbors amid mounting concern over spillovers from Sudan's ongoing civil war and wider regional instability.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/ethiopia-sudan-trade-barbs-amid-concerns-of-wider-instability",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-31T22:08:49+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:202091751969",
+          "group": "bisnis",
+          "title": "MS&AD Seeks 30-Fold Increase in Japan Private Credit Investment",
+          "summary": "MS&AD Insurance Group Holdings Inc. plans to increase its investment in Japanese private credit to ¥300 billion ($1.8 billion) by around fiscal 2030, a roughly 30-fold increase from its current level, as it seeks longer-dated",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/ms-ad-seeks-30-fold-increase-in-japan-private-credit-investment",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-31T22:00:01+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:145636873188",
+          "group": "bisnis",
+          "title": "Trump Signs 15-Year Ban on Chinese Cars in US Market",
+          "summary": "President Donald Trump signed the Connected Vehicle Security Act on Wednesday prohibiting Chinese automobiles from being imported, sold and manufactured in the US for 15 years, according to people familiar with the matter.",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-signs-15-year-ban-on-chinese-cars-in-us-market-video",
+          "sources": [
+            "Bloomberg",
+            "BBC World"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2026-12-31T20:50:23+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 11,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "BBC World",
+                "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+                "title": "Trump signs legislation to ban Chinese cars from US market"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "label": "Tech",
+      "note": "Produk, industri, dan diskusi teknis.",
+      "count": 14,
+      "items": [
+        {
+          "id": "feed:534835076460",
+          "group": "tech",
+          "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+          "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+          "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+          "sources": [
+            "TechCrunch"
+          ],
+          "domain": "techcrunch.com",
+          "time": "2026-12-31T23:10:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:417310446241",
+          "group": "tech",
+          "title": "Nearly 190 new unicorns were minted in 2026 - here they are",
+          "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+          "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+          "sources": [
+            "TechCrunch"
+          ],
+          "domain": "techcrunch.com",
+          "time": "2026-12-31T23:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:694805841348",
+          "group": "tech",
+          "title": "Amazon's \"indigenous breads,\" thought to be a fungus, were actually bread",
+          "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+          "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2026-12-31T20:00:55+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:362315585242",
+          "group": "tech",
+          "title": "The best cars Ars Technica drove in 2026",
+          "summary": "Here are the vehicles that pushed our buttons this year-in a good way.",
+          "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2026-12-31T19:00:03+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "hn:51130170",
+          "group": "tech",
+          "title": "Claude Sift Beacon Evidence",
+          "summary": "",
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-31T15:50:46+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 1025
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 378,
+            "diskusi": "https://news.ycombinator.com/item?id=51130170"
+          }
+        },
+        {
+          "id": "feed:226801451028",
+          "group": "tech",
+          "title": "The EPA won't pull the plug on its online archive just yet",
+          "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now.",
+          "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+          "sources": [
+            "The Verge"
+          ],
+          "domain": "theverge.com",
+          "time": "2026-12-31T11:54:14+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "hn:51127182",
+          "group": "tech",
+          "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+          "summary": "",
+          "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "reddit.com",
+          "time": "2026-12-31T08:14:32+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 579
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 145,
+            "diskusi": "https://news.ycombinator.com/item?id=51127182"
+          }
+        },
+        {
+          "id": "hn:51125724",
+          "group": "tech",
+          "title": "Cryptographic Algorithm Transitions",
+          "summary": "https://www.reuters.com/business/finance/after-weeks-specula",
+          "url": "https://csrc.nist.gov/projects/crypto-transitions",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "csrc.nist.gov",
+          "time": "2026-12-31T05:47:32+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 655
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 413,
+            "diskusi": "https://news.ycombinator.com/item?id=51125724"
+          }
+        },
+        {
+          "id": "feed:674703819568",
+          "group": "tech",
+          "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+          "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+          "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2026-12-31T04:07:58+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:336315799187",
+          "group": "tech",
+          "title": "The Trump Administration doesn't have a science policy; it has four",
+          "summary": "The administration's approach to science is even more confused than it needs to be.",
+          "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2026-12-31T03:12:33+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:257257948011",
+          "group": "tech",
+          "title": "Is Kalshi stacked against the little guy?",
+          "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+          "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+          "sources": [
+            "TechCrunch"
+          ],
+          "domain": "techcrunch.com",
+          "time": "2026-12-31T01:49:46+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:628976207563",
+          "group": "tech",
+          "title": "Trump signs ban on prediction market gambling involving war and death",
+          "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer.",
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "sources": [
+            "The Verge"
+          ],
+          "domain": "theverge.com",
+          "time": "2026-12-31T01:25:25+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "hn:51121955",
+          "group": "tech",
+          "title": "SpaceX used Anthropic AI to train Grok",
+          "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai- https://www.reuters.com/business/media-telecom/spacex-covert",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "nytimes.com",
+          "time": "2026-12-31T01:09:34+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 548
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 437,
+            "diskusi": "https://news.ycombinator.com/item?id=51121955"
+          }
+        },
+        {
+          "id": "feed:700613541483",
+          "group": "tech",
+          "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+          "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US.",
+          "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+          "sources": [
+            "The Verge"
+          ],
+          "domain": "theverge.com",
+          "time": "2026-12-31T00:04:09+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "label": "AI & Riset",
+      "note": "Model, paper, dan riset.",
+      "count": 12,
+      "items": [
+        {
+          "id": "arxiv:2612.49157v1",
+          "group": "ai",
+          "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+          "summary": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion.",
+          "url": "http://arxiv.org/abs/2612.49157v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-31T01:59:49+07:00",
+          "metric": null,
+          "tags": [
+            "cs.RO"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Xuchuan Chen",
+              "Zekun Qi",
+              "Yintianrun Zhang",
+              "Ruixi Yu"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.49156v1",
+          "group": "ai",
+          "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+          "summary": "Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time.",
+          "url": "http://arxiv.org/abs/2612.49156v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-31T01:59:37+07:00",
+          "metric": null,
+          "tags": [
+            "q-bio.NC"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Mu Nan",
+              "Changmin Chen",
+              "Chenghan Xie",
+              "Yujie Sun"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.49152v1",
+          "group": "ai",
+          "title": "Threat Protection Configuration for AI-Assisted Programming",
+          "summary": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves.",
+          "url": "http://arxiv.org/abs/2612.49152v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-31T01:58:26+07:00",
+          "metric": null,
+          "tags": [
+            "cs.HC"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Chao Zhang",
+              "Abe Davis"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.49149v1",
+          "group": "ai",
+          "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
+          "summary": "We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stores axis-aligned feature planes (mipmaps) that preserve",
+          "url": "http://arxiv.org/abs/2612.49149v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-31T01:58:13+07:00",
+          "metric": null,
+          "tags": [
+            "cs.CV"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Azeez Abdikarim",
+              "Simon Matern",
+              "Olaf Hellwich"
+            ]
+          }
+        },
+        {
+          "id": "hfp:2612.46057",
+          "group": "ai",
+          "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
+          "summary": "Omni-modal understanding requires jointly modeling modality-specific information and cross-modal relationships. While existing models typically rely on separate modality encoders, how to capture fine-grained temporal and semantic relationships within a native",
+          "url": "https://huggingface.co/papers/2612.46057",
+          "sources": [
+            "HF Daily Papers"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "upvote",
+            "value": 8
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {
+            "penulis": [
+              "Ningning Wang",
+              "Zhiyuan Han",
+              "Wenwen Tong",
+              "Hewei Guo"
+            ]
+          }
+        },
+        {
+          "id": "hfm:Qwen/Qwen4-35B-A3B",
+          "group": "ai",
+          "title": "Qwen/Qwen4-35B-A3B",
+          "summary": "",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "sources": [
+            "HF Trending"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "suka",
+            "value": 12620
+          },
+          "tags": [
+            "image-text-to-text"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 620206
+          }
+        },
+        {
+          "id": "hfp:2612.47762",
+          "group": "ai",
+          "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
+          "summary": "Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive.",
+          "url": "https://huggingface.co/papers/2612.47762",
+          "sources": [
+            "HF Daily Papers"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "upvote",
+            "value": 6
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {
+            "penulis": [
+              "Xulu Zhang",
+              "Yuanhang Li",
+              "Taiheng Zhang",
+              "Shujie Luo"
+            ]
+          }
+        },
+        {
+          "id": "hfm:TelegramMessenger/TinyASR",
+          "group": "ai",
+          "title": "TelegramMessenger/TinyASR",
+          "summary": "",
+          "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+          "sources": [
+            "HF Trending"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "suka",
+            "value": 3587
+          },
+          "tags": [
+            "automatic-speech-recognition"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 0
+          }
+        },
+        {
+          "id": "hfp:2612.47699",
+          "group": "ai",
+          "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
+          "summary": "A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame. This survey compares speech, audio-visual and embodied data for pretraining and mid-training by asking what each sample retains",
+          "url": "https://huggingface.co/papers/2612.47699",
+          "sources": [
+            "HF Daily Papers"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "upvote",
+            "value": 3
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {
+            "penulis": [
+              "Di Yin",
+              "Junru Lu",
+              "Xinyi Dai",
+              "Lingfeng Qiao"
+            ]
+          }
+        },
+        {
+          "id": "hfm:nvidia/simready-assets",
+          "group": "ai",
+          "title": "nvidia/simready-assets",
+          "summary": "",
+          "url": "https://huggingface.co/nvidia/simready-assets",
+          "sources": [
+            "HF Trending"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "suka",
+            "value": 3357
+          },
+          "tags": [],
+          "weight": 6,
+          "extra": {
+            "unduhan": 3654687
+          }
+        },
+        {
+          "id": "hfp:2612.46643",
+          "group": "ai",
+          "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+          "summary": "Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during prolonged exploration and repeated revisits.",
+          "url": "https://huggingface.co/papers/2612.46643",
+          "sources": [
+            "HF Daily Papers"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "upvote",
+            "value": 2
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {
+            "penulis": [
+              "Zhengyuan Lin",
+              "Xiaojie Xu",
+              "Zhen Li",
+              "Yufei Zheng"
+            ]
+          }
+        },
+        {
+          "id": "hfm:meta-models/Muse-Glimmer-1.5-30B",
+          "group": "ai",
+          "title": "meta-models/Muse-Glimmer-1.5-30B",
+          "summary": "",
+          "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+          "sources": [
+            "HF Trending"
+          ],
+          "domain": "huggingface.co",
+          "time": null,
+          "metric": {
+            "label": "suka",
+            "value": 2597
+          },
+          "tags": [
+            "image-text-to-text"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 106653
+          }
+        }
+      ]
+    },
+    {
+      "id": "video",
+      "label": "Video AI",
+      "note": "Model, demo, dan paper video generatif.",
+      "count": 10,
+      "items": [
+        {
+          "id": "arxiv:2612.48955v1",
+          "group": "video",
+          "title": "ResAR: Efficient Residual-Centric Inference for Spacetime Autoregressive Video Generation",
+          "summary": "Spacetime autoregressive video models combine multiscale spatial generation within each clip with temporal autoregression across clips, avoiding repeated full-resolution denoising while enabling previously generated visual states to be reused as context.",
+          "url": "http://arxiv.org/abs/2612.48955v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-31T00:42:32+07:00",
+          "metric": null,
+          "tags": [
+            "cs.CV"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Minghe Li",
+              "Yang Sui",
+              "Xiao Jin",
+              "Yu Cheng"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.48805v1",
+          "group": "video",
+          "title": "Towards Consistent Joint Visual-Trajectory Prediction for Surgical World Modeling",
+          "summary": "Effective surgical motion planning requires jointly anticipating future visual states and instrument trajectories, together with an explicit causal relationship between the predicted motion plan and the generated visual future.",
+          "url": "http://arxiv.org/abs/2612.48805v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-30T23:36:20+07:00",
+          "metric": null,
+          "tags": [
+            "cs.RO"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Weiliang Huang",
+              "Huanrong Liu",
+              "Chengqin Wu",
+              "Bob Zhang"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.48447v1",
+          "group": "video",
+          "title": "CamDoctor: Benchmarking, Diagnosing, and Correcting Failures in Camera-Controlled Video Generation",
+          "summary": "Camera-controlled video generation enables viewpoint control through prescribed camera trajectories, yet existing models remain susceptible to three typical failure modes: camera under-following (UF), background geometry drift (BG), and subject collapse (SC).",
+          "url": "http://arxiv.org/abs/2612.48447v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-30T20:34:20+07:00",
+          "metric": null,
+          "tags": [
+            "cs.CV"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Haoyu Tang",
+              "Lisheng Wen",
+              "Lei Zhang"
+            ]
+          }
+        },
+        {
+          "id": "arxiv:2612.48284v1",
+          "group": "video",
+          "title": "SLA-IF: Low-Precision Sparse-Linear Attention for Video Generation",
+          "summary": "In low-precision video generation, preparing sparse attention inputs and rearranging intermediate results can offset the gains from faster matrix multiplication. \\mbox{SLA-IF} targets modern GPUs with native MXFP8 support.",
+          "url": "http://arxiv.org/abs/2612.48284v1",
+          "sources": [
+            "arXiv"
+          ],
+          "domain": "arxiv.org",
+          "time": "2026-12-30T18:40:01+07:00",
+          "metric": null,
+          "tags": [
+            "cs.DC"
+          ],
+          "weight": 6,
+          "extra": {
+            "penulis": [
+              "Debo Shi",
+              "Hongyu Yang",
+              "Hailong Li",
+              "Xiaotian Yu"
+            ]
+          }
+        },
+        {
+          "id": "hfvideo:AtomicChat/MAGI-2-W3A8",
+          "group": "video",
+          "title": "AtomicChat/MAGI-2-W3A8",
+          "summary": "",
+          "url": "https://huggingface.co/AtomicChat/MAGI-2-W3A8",
+          "sources": [
+            "HF Video"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-12-29T14:44:10.000Z",
+          "metric": {
+            "label": "suka",
+            "value": 107
+          },
+          "tags": [
+            "text-to-video"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 42
+          }
+        },
+        {
+          "id": "hfvideo:Alissonerdx/MAGI-2-ComfyUI",
+          "group": "video",
+          "title": "Alissonerdx/MAGI-2-ComfyUI",
+          "summary": "",
+          "url": "https://huggingface.co/Alissonerdx/MAGI-2-ComfyUI",
+          "sources": [
+            "HF Video"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-12-28T16:49:27.000Z",
+          "metric": {
+            "label": "suka",
+            "value": 233
+          },
+          "tags": [
+            "text-to-video"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 0
+          }
+        },
+        {
+          "id": "hfvideo:subash/H3-Vanish-Anything",
+          "group": "video",
+          "title": "subash/H3-Vanish-Anything",
+          "summary": "",
+          "url": "https://huggingface.co/subash/H3-Vanish-Anything",
+          "sources": [
+            "HF Video"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-12-27T09:54:38.000Z",
+          "metric": {
+            "label": "suka",
+            "value": 248
+          },
+          "tags": [
+            "video-to-video"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 3596
+          }
+        },
+        {
+          "id": "hfvideo:sand-ai/MAGI-2",
+          "group": "video",
+          "title": "sand-ai/MAGI-2",
+          "summary": "",
+          "url": "https://huggingface.co/sand-ai/MAGI-2",
+          "sources": [
+            "HF Video"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-12-20T10:55:29.000Z",
+          "metric": {
+            "label": "suka",
+            "value": 667
+          },
+          "tags": [
+            "text-to-video"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 1113
+          }
+        },
+        {
+          "id": "hfvideo:DataifyResearch/Minimax-h3_Singularity_V3",
+          "group": "video",
+          "title": "DataifyResearch/Minimax-h3_Singularity_V3",
+          "summary": "",
+          "url": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3",
+          "sources": [
+            "HF Video"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-12-19T02:54:32.000Z",
+          "metric": {
+            "label": "suka",
+            "value": 615
+          },
+          "tags": [
+            "image-to-video"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 981028
+          }
+        },
+        {
+          "id": "hfvideo:GensPI/Vidu-S3",
+          "group": "video",
+          "title": "GensPI/Vidu-S3",
+          "summary": "",
+          "url": "https://huggingface.co/GensPI/Vidu-S3",
+          "sources": [
+            "HF Video"
+          ],
+          "domain": "huggingface.co",
+          "time": "2026-12-02T06:08:10.000Z",
+          "metric": {
+            "label": "suka",
+            "value": 842
+          },
+          "tags": [
+            "image-to-video"
+          ],
+          "weight": 6,
+          "extra": {
+            "unduhan": 12534
+          }
+        }
+      ]
+    },
+    {
+      "id": "sains",
+      "label": "Sains & Antariksa",
+      "note": "Temuan dan misi.",
+      "count": 9,
+      "items": [
+        {
+          "id": "feed:897981415099",
+          "group": "sains",
+          "title": "Artemis III SLS Short Stack Rolls Out",
+          "summary": "NASA's Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA's Kennedy Space Center in Florida.",
+          "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+          "sources": [
+            "NASA"
+          ],
+          "domain": "nasa.gov",
+          "time": "2026-12-31T22:38:20+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "NASA",
+                "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+                "title": "NASA's Artemis III Short Stack Tanking Test Countdown Explained"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:436194714069",
+          "group": "sains",
+          "title": "APOD: 2026 December 31 - A Year of Launches",
+          "summary": "APOD Science APOD APOD: 2026 December 31 - A Today's APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+          "sources": [
+            "NASA"
+          ],
+          "domain": "science.nasa.gov",
+          "time": "2026-12-31T12:05:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:400681024169",
+          "group": "sains",
+          "title": "Counting Down to 2027: One",
+          "summary": "A long lenticular cloud over New Zealand's South Island stretches into the shape of a \"1.\"",
+          "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+          "sources": [
+            "NASA"
+          ],
+          "domain": "science.nasa.gov",
+          "time": "2026-12-31T12:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:513376930181",
+          "group": "sains",
+          "title": "Molecular map reveals how a West African plant hijacks the biology of sweet taste",
+          "summary": "Sweetness isn't just for sugars. Proteins can have a sugary taste as well, including thaumatin, a sweet protein made by a West African fruit. Molecule for molecule, it's more than 100,000 times sweeter than common table sugar.",
+          "url": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html",
+          "sources": [
+            "Phys.org"
+          ],
+          "domain": "phys.org",
+          "time": null,
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:968692210075",
+          "group": "sains",
+          "title": "Do New Year's resolutions really work? Scientists have a surprising answer",
+          "summary": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year's resolutions, challenging the popular belief that most inevitably fail.",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+          "sources": [
+            "ScienceDaily"
+          ],
+          "domain": "sciencedaily.com",
+          "time": null,
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:473312037218",
+          "group": "sains",
+          "title": "Experiment finds first evidence of solar neutrino absorption on argon",
+          "summary": "Neutrinos are elementary particles with no electric charge that interact very weakly with other matter. While the fusion reactions in the sun produce a vast number of neutrinos, detecting their interactions with other matter can be",
+          "url": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html",
+          "sources": [
+            "Phys.org"
+          ],
+          "domain": "phys.org",
+          "time": null,
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:321776875406",
+          "group": "sains",
+          "title": "Life on Mars could be hiding just millimeters beneath the surface",
+          "summary": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year.",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+          "sources": [
+            "ScienceDaily"
+          ],
+          "domain": "sciencedaily.com",
+          "time": null,
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:89044625011",
+          "group": "sains",
+          "title": "How deep can it go? New model follows 'bottomless' grooves in freezing materials",
+          "summary": "When a molten alloy freezes, the boundary between solid and liquid does not always stay flat. It can break up into rows of tiny \"fingers\" with narrow, liquid-filled grooves between them.",
+          "url": "https://phys.org/news/2026-12-deep-bottomless-grooves-materials.html",
+          "sources": [
+            "Phys.org"
+          ],
+          "domain": "phys.org",
+          "time": null,
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "feed:727669037928",
+          "group": "sains",
+          "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson's",
+          "summary": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson's disease.",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+          "sources": [
+            "ScienceDaily"
+          ],
+          "domain": "sciencedaily.com",
+          "time": null,
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "repo",
+      "label": "Repo & Tools",
+      "note": "Proyek yang baru naik.",
+      "count": 7,
+      "items": [
+        {
+          "id": "gh:Spynovastaple/Lossless-Scaling-Desktop",
+          "group": "repo",
+          "title": "Spynovastaple/Lossless-Scaling-Desktop",
+          "summary": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+          "url": "https://github.com/Spynovastaple/Lossless-Scaling-Desktop",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-30T18:40:25Z",
+          "metric": {
+            "label": "bintang",
+            "value": 1155
+          },
+          "tags": [
+            "HTML"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:DeadInternetStudios/wet-pixels",
+          "group": "repo",
+          "title": "DeadInternetStudios/wet-pixels",
+          "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+          "url": "https://github.com/DeadInternetStudios/wet-pixels",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-30T17:21:59Z",
+          "metric": {
+            "label": "bintang",
+            "value": 3582
+          },
+          "tags": [
+            "Python"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:xraymemory/shrooms.md",
+          "group": "repo",
+          "title": "xraymemory/shrooms.md",
+          "summary": "LOG IN, TURN ON, FREAK OUT",
+          "url": "https://github.com/xraymemory/shrooms.md",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-30T15:46:02Z",
+          "metric": {
+            "label": "bintang",
+            "value": 980
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:34306/jinsb",
+          "group": "repo",
+          "title": "34306/jinsb",
+          "summary": "a random injection tool for sb and apps",
+          "url": "https://github.com/34306/jinsb",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-30T14:23:02Z",
+          "metric": {
+            "label": "bintang",
+            "value": 821
+          },
+          "tags": [
+            "Assembly"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:AffPapa/Kaban",
+          "group": "repo",
+          "title": "AffPapa/Kaban",
+          "summary": "Kaban: Browser & Workspace - a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.",
+          "url": "https://github.com/AffPapa/Kaban",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-30T10:28:40Z",
+          "metric": {
+            "label": "bintang",
+            "value": 1022
+          },
+          "tags": [
+            "Swift"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:Zefan-Cai/LastKV",
+          "group": "repo",
+          "title": "Zefan-Cai/LastKV",
+          "summary": "",
+          "url": "https://github.com/Zefan-Cai/LastKV",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-30T04:50:30Z",
+          "metric": {
+            "label": "bintang",
+            "value": 582
+          },
+          "tags": [
+            "Python"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:luisMDev/game-mechanics-skill",
+          "group": "repo",
+          "title": "luisMDev/game-mechanics-skill",
+          "summary": "Claude Code skill with 20 game design mechanics that make games fun, transcribed from a post by @gognaa",
+          "url": "https://github.com/luisMDev/game-mechanics-skill",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2026-12-30T01:21:27Z",
+          "metric": {
+            "label": "bintang",
+            "value": 596
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        }
+      ]
+    },
+    {
+      "id": "tulisan",
+      "label": "Tulisan",
+      "note": "Esai dan catatan panjang.",
+      "count": 5,
+      "items": [
+        {
+          "id": "feed:223425918805",
+          "group": "tulisan",
+          "title": "Vox Populi 68% Vox Dei",
+          "summary": "",
+          "url": "https://www.astralcodexten.com/p/vox-populi-68-vox-dei",
+          "sources": [
+            "Astral Codex Ten"
+          ],
+          "domain": "astralcodexten.com",
+          "time": "2026-12-31T09:08:07+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:158386510556",
+          "group": "tulisan",
+          "title": "LLM vs. MP3 Player",
+          "summary": "We've bought various little MP3 players for our kids over the years, which means I'm in charge of tech support - which means I've learned more than I want to know about MP3 file organization and metadata.",
+          "url": "https://blog.jim-nielsen.com/2026/llm-vs-mp3-player/",
+          "sources": [
+            "Jim Nielsen"
+          ],
+          "domain": "blog.jim-nielsen.com",
+          "time": "2026-12-31T02:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 6,
+          "extra": {}
+        },
+        {
+          "id": "feed:257426264543",
+          "group": "tulisan",
+          "title": "Quoting Helen Toner",
+          "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a",
+          "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+          "sources": [
+            "Simon Willison"
+          ],
+          "domain": "simonwillison.net",
+          "time": "2026-12-30T19:44:22+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:778310101846",
+          "group": "tulisan",
+          "title": "Jarvis",
+          "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had.",
+          "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+          "sources": [
+            "Simon Willison"
+          ],
+          "domain": "simonwillison.net",
+          "time": "2026-12-30T08:28:11+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:775953171340",
+          "group": "tulisan",
+          "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+          "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security.",
+          "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+          "sources": [
+            "Krebs on Security"
+          ],
+          "domain": "krebsonsecurity.com",
+          "time": "2026-12-30T06:17:21+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        }
+      ]
+    }
+  ],
+  "narrative": [
+    {
+      "body": "Pergantian tahun 2027 jadi kabar paling ramai: perayaan di banyak kota, Bundaran HI yang makin padat sampai banyak warga pingsan, dan 60.241 kendaraan menuju Puncak dengan arus yang tetap lancar tanpa CFN."
+    },
+    {
+      "body": "Dari luar negeri, Rusia dan Ukraina bertukar 700 tahanan di bawah gencatan senjata tahun baru yang saling dituduh dilanggar, sementara longsor salju di Kashmir menewaskan sedikitnya 31 orang dan puluhan masih hilang."
+    },
+    {
+      "body": "Kebijakan AS muncul berulang di Dunia dan Bisnis: Trump meneken larangan 15 tahun mobil China di pasar AS, ditambah larangan taruhan pasar prediksi soal perang dan kematian."
+    },
+    {
+      "body": "Hacker News ramai soal Anthropic: Claude Sift Beacon Evidence 1025 poin, disusul tudingan spyware Glistening Summit 579 poin dan klaim SpaceX memakai AI Anthropic untuk melatih Grok 548 poin."
+    }
+  ],
+  "highlights": [
+    {
+      "group": "dunia",
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "why": "2 sumber, BBC World"
+    },
+    {
+      "group": "dunia",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "why": "2 sumber, BBC World"
+    },
+    {
+      "group": "bisnis",
+      "title": "Trump Signs 15-Year Ban on Chinese Cars in US Market",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-signs-15-year-ban-on-chinese-cars-in-us-market-video",
+      "why": "2 sumber, Bloomberg"
+    },
+    {
+      "group": "tech",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "why": "1025 poin HN, Hacker News"
+    },
+    {
+      "group": "repo",
+      "title": "DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "why": "3582 bintang, GitHub"
+    },
+    {
+      "group": "ai",
+      "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
+      "url": "https://huggingface.co/papers/2612.46057",
+      "why": "8 upvote, HF Daily Papers"
+    }
+  ]
+}
