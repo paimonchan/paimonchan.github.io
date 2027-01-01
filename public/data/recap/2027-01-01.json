@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T17:31:39+07:00",
+  "generated_at": "2027-01-01T23:30:43+07:00",
   "total": 86,
   "sources": [
     "Al Jazeera",
@@ -37,169 +37,193 @@
       "count": 12,
       "items": [
         {
-          "id": "feed:68910127942",
+          "id": "feed:513138474436",
           "group": "dunia",
-          "title": "Attacks Bring War Home to Saudi Arabia's Capital, Stirring Fear and Resolve",
-          "summary": "Missile and drone attacks by the Houthi militia of Yemen have killed and wounded dozens of people in Riyadh, and left scars on towers. Life, by necessity, goes on.",
-          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
-          "sources": [
-            "NYT World"
-          ],
-          "domain": "nytimes.com",
-          "time": "2027-01-01T17:08:46+07:00",
-          "metric": null,
-          "tags": [],
-          "weight": 9,
-          "extra": {}
-        },
-        {
-          "id": "feed:614857093038",
-          "group": "dunia",
-          "title": "US working to get stranded Americans out of Cuba, Trump says",
-          "summary": "Meanwhile, former president Raúl Castro has said Cuba can overcome all obstacles, in his first statement since the US strikes.",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+          "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+          "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
           "sources": [
             "BBC World"
           ],
           "domain": "bbc.co.uk",
-          "time": "2027-01-01T17:08:20+07:00",
+          "time": "2027-01-01T23:22:45+07:00",
           "metric": null,
           "tags": [],
           "weight": 10,
           "extra": {}
         },
         {
-          "id": "feed:415987183651",
+          "id": "feed:188264764935",
           "group": "dunia",
-          "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
-          "summary": "Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. \"Cuba doesn't bow to much of anything,\" one said.",
-          "url": "https://www.nytimes.com/2027/01/01/world/americas/despite-us-strike-many-cubans-doubt-their-leaders-will-give-in-to-trump.html",
+          "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
+          "summary": "The Lebanese army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.",
+          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
           "sources": [
             "NYT World"
           ],
           "domain": "nytimes.com",
-          "time": "2027-01-01T17:02:05+07:00",
+          "time": "2027-01-01T23:09:08+07:00",
           "metric": null,
           "tags": [],
           "weight": 9,
           "extra": {}
         },
         {
-          "id": "feed:143095980122",
+          "id": "feed:603840501062",
           "group": "dunia",
-          "title": "New Year protests erupt in Berlin over house evictions",
-          "summary": "Protests erupted in Berlin, Germany on New Year's Eve over the eviction of people from a long-running squatter site.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
+          "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+          "summary": "Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.",
+          "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
           "sources": [
-            "Al Jazeera"
-          ],
-          "domain": "aljazeera.com",
-          "time": "2027-01-01T16:57:56+07:00",
-          "metric": null,
-          "tags": [],
-          "weight": 8,
-          "extra": {}
-        },
-        {
-          "id": "feed:784587094283",
-          "group": "dunia",
-          "title": "Groundbreaking law to create 'smoke-free' generation in the UK comes into force",
-          "summary": "It is now illegal to sell tobacco products in the UK to anyone born on or after 1 January 2009.",
-          "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
-          "sources": [
-            "Al Jazeera"
-          ],
-          "domain": "aljazeera.com",
-          "time": "2027-01-01T16:41:06+07:00",
-          "metric": null,
-          "tags": [],
-          "weight": 8,
-          "extra": {}
-        },
-        {
-          "id": "feed:53637919731",
-          "group": "dunia",
-          "title": "New Year's 2027: Celebrations Around the World",
-          "summary": "See how people across the globe ushered in the new year.",
-          "url": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
-          "sources": [
-            "NYT World",
-            "BBC World"
+            "NYT World"
           ],
           "domain": "nytimes.com",
-          "time": "2027-01-01T15:55:18+07:00",
+          "time": "2027-01-01T23:06:53+07:00",
           "metric": null,
           "tags": [],
-          "weight": 11,
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:387397834989",
+          "group": "dunia",
+          "title": "Franklin expedition wreck dives paused: What it means for the mystery",
+          "summary": "Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks.",
+          "url": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2027-01-01T23:00:13+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:822076270832",
+          "group": "dunia",
+          "title": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
+          "summary": "Al Jazeera examines what to expect in the year ahead as the US girds for a new era in politics and looks ahead to 2028.",
+          "url": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss",
+          "sources": [
+            "Al Jazeera"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2027-01-01T22:48:31+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:980083615356",
+          "group": "dunia",
+          "title": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
+          "summary": "The death toll was one of the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.",
+          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+          "sources": [
+            "NYT World"
+          ],
+          "domain": "nytimes.com",
+          "time": "2027-01-01T21:23:49+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:150951168147",
+          "group": "dunia",
+          "title": "Trump raises Canada car tariffs: Why it's a major escalation of trade war",
+          "summary": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada's struggling car plants.",
+          "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+          "sources": [
+            "Al Jazeera",
+            "BBC World"
+          ],
+          "domain": "aljazeera.com",
+          "time": "2027-01-01T21:16:47+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 10,
           "extra": {
             "lainnya": [
               {
                 "source": "BBC World",
-                "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
-                "title": "Fireworks, drones and bell tolling at new year celebrations across the world"
+                "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+                "title": "Trump raises US auto tariffs on Canada in trade war escalation"
               }
             ]
           }
         },
         {
-          "id": "feed:680562556224",
+          "id": "feed:165897117882",
           "group": "dunia",
-          "title": "'Snow graves': Families mourn relatives killed in deadly Kashmir avalanche",
-          "summary": "As rescue efforts continue, residents accuse the government of a slow response and abandoning people in remote areas.",
-          "url": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss",
-          "sources": [
-            "Al Jazeera"
-          ],
-          "domain": "aljazeera.com",
-          "time": "2027-01-01T15:43:39+07:00",
-          "metric": null,
-          "tags": [],
-          "weight": 8,
-          "extra": {}
-        },
-        {
-          "id": "feed:643086912007",
-          "group": "dunia",
-          "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-          "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-          "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-          "sources": [
-            "BBC World",
-            "Bloomberg"
-          ],
-          "domain": "bbc.co.uk",
-          "time": "2027-01-01T13:13:43+07:00",
-          "metric": null,
-          "tags": [],
-          "weight": 12,
-          "extra": {
-            "lainnya": [
-              {
-                "source": "Bloomberg",
-                "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video",
-                "title": "Trump Weighs Additional Iran Strikes"
-              }
-            ]
-          }
-        },
-        {
-          "id": "feed:864548175103",
-          "group": "dunia",
-          "title": "The year ahead: What the world can expect in 2027",
-          "summary": "2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba.",
-          "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+          "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+          "summary": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
+          "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
           "sources": [
             "NPR World"
           ],
           "domain": "npr.org",
-          "time": "2027-01-01T12:00:00+07:00",
+          "time": "2027-01-01T19:23:19+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 7,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "NPR World",
+                "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+                "title": "The year ahead: What the world can expect in 2027"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:165427219320",
+          "group": "dunia",
+          "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+          "summary": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
+          "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+          "sources": [
+            "NPR World"
+          ],
+          "domain": "npr.org",
+          "time": "2027-01-01T18:50:49+07:00",
           "metric": null,
           "tags": [],
           "weight": 7,
           "extra": {}
         },
         {
-          "id": "feed:509182170114",
+          "id": "feed:529884672609",
+          "group": "dunia",
+          "title": "In pictures: World rings in new year with spectacular celebrations",
+          "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+          "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+          "sources": [
+            "BBC World",
+            "NYT World"
+          ],
+          "domain": "bbc.co.uk",
+          "time": "2027-01-01T18:47:07+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 12,
+          "extra": {
+            "lainnya": [
+              {
+                "source": "NYT World",
+                "url": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
+                "title": "New Year's 2027: Celebrations Around the World"
+              }
+            ]
+          }
+        },
+        {
+          "id": "feed:998855504833",
           "group": "dunia",
           "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
           "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
@@ -224,7 +248,7 @@
           }
         },
         {
-          "id": "feed:13419298661",
+          "id": "feed:693959523735",
           "group": "dunia",
           "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
           "summary": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
@@ -234,22 +258,6 @@
           ],
           "domain": "npr.org",
           "time": "2027-01-01T00:24:51+07:00",
-          "metric": null,
-          "tags": [],
-          "weight": 7,
-          "extra": {}
-        },
-        {
-          "id": "feed:676217201865",
-          "group": "dunia",
-          "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
-          "summary": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
-          "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
-          "sources": [
-            "NPR World"
-          ],
-          "domain": "npr.org",
-          "time": "2026-12-31T19:23:21+07:00",
           "metric": null,
           "tags": [],
           "weight": 7,
@@ -264,119 +272,119 @@
       "count": 10,
       "items": [
         {
-          "id": "feed:749152314543",
+          "id": "feed:88472881599",
           "group": "indonesia",
-          "title": "VIDEO: Angka Kecelakaan Nataru Turun 5,41 Persen Dibanding Tahun Lalu",
-          "summary": "Korlantas Polri mencatat angka kecelakaan pada periode Nataru tahun ini mengalami penurunan 5,41 persen dibandingkan periode yang sama",
-          "url": "https://www.cnnindonesia.com/tv/20270101164322-407-1445249/video-angka-kecelakaan-nataru-turun-541-persen-dibanding-tahun-lalu",
+          "title": "Usai Larang Impor Mobil China, Trump Naikkan Tarif Mobil Kanada",
+          "summary": "Presiden Trump naikkan tarif impor mobil Kanada dari menjadi 35 persen. PM Kanada kritik kebijakan ini, menyebutnya merugikan industri otomotif Amerika Utara.",
+          "url": "https://www.cnnindonesia.com/internasional/20270101190612-134-1445281/usai-larang-impor-mobil-china-trump-naikkan-tarif-mobil-kanada",
           "sources": [
             "CNN Indonesia"
           ],
           "domain": "cnnindonesia.com",
-          "time": "2027-01-01T17:30:30+07:00",
+          "time": "2027-01-01T23:25:25+07:00",
           "metric": null,
           "tags": [],
           "weight": 8,
           "extra": {}
         },
         {
-          "id": "feed:981273688841",
+          "id": "feed:154907656855",
           "group": "indonesia",
-          "title": "Polres Garut siapkan rekayasa lalu lintas saat libur Tahun Baru",
-          "summary": "Kepolisian Resor Garut menyiapkan cara bertindak dengan merekayasa arus lalu lintas kendaraan untuk menjaga kelancaran",
-          "url": "https://www.antaranews.com/berita/5946323/polres-garut-siapkan-rekayasa-lalu-lintas-saat-libur-tahun-baru",
+          "title": "Jadwal Liga Italia: Inter hadapi Jay Idzes dkk, Lazio diuji Fiorentina",
+          "summary": "Persaingan papan atas Liga Italia musim 2026/2027 berlanjut pada pekan ke-17 ketika pemuncak klasemen Lazio bertandang",
+          "url": "https://www.antaranews.com/berita/5946695/jadwal-liga-italia-inter-hadapi-jay-idzes-dkk-lazio-diuji-fiorentina",
           "sources": [
             "Antara"
           ],
           "domain": "antaranews.com",
-          "time": "2027-01-01T17:29:53+07:00",
+          "time": "2027-01-01T23:24:56+07:00",
           "metric": null,
           "tags": [],
           "weight": 9,
           "extra": {}
         },
         {
-          "id": "feed:499296062742",
+          "id": "feed:568517376424",
           "group": "indonesia",
-          "title": "Pemakaman Thareq Kemal Habibie di TPU Tanah Kusir",
-          "summary": "Keluarga berdoa di makam Almarhum Thareq Kemal Habibie usai prosesi pemakamkan di TPU Tanah Kusir, Jakarta, Jumat",
-          "url": "https://www.antaranews.com/foto/5946319/pemakaman-thareq-kemal-habibie-di-tpu-tanah-kusir",
+          "title": "TNI ungkap hasil operasi Papua, amankan 113 Senpi KEB sepanjang 2026",
+          "summary": "ANTARA - Komando Gabungan Wilayah Pertahanan III mengungkap hasil operasi keamanan sepanjang 2026 di Papua. Dari",
+          "url": "https://www.antaranews.com/video/5946659/tni-ungkap-hasil-operasi-papua-amankan-113-senpi-keb-sepanjang-2026",
           "sources": [
             "Antara"
           ],
           "domain": "antaranews.com",
-          "time": "2027-01-01T17:26:24+07:00",
+          "time": "2027-01-01T23:23:09+07:00",
           "metric": null,
           "tags": [],
           "weight": 9,
           "extra": {}
         },
         {
-          "id": "feed:563444932121",
+          "id": "feed:342278674029",
           "group": "indonesia",
-          "title": "Elon Musk Kembali Jadi Manusia Terkaya Tutup 2026, Harta Rp17.600 T",
-          "summary": "Elon Musk mempertahankan posisinya sebagai orang terkaya dunia selama dua tahun berturut-turut dengan total kekayaan mencapai US$953,2 miliar pada akhir 2026.",
-          "url": "https://www.cnnindonesia.com/ekonomi/20270101170341-92-1445253/elon-musk-kembali-jadi-manusia-terkaya-tutup-2026-harta-rp17600-t",
+          "title": "Pelarian tiga bulan napi Lapas Dompu berakhir di Kabupaten Sumbawa",
+          "summary": "Pelarian seorang narapidana kasus pencurian berinisial M (34) dari Lembaga Pemasyarakatan (Lapas) Kelas IIB Dompu, Nusa",
+          "url": "https://www.antaranews.com/berita/5946691/pelarian-tiga-bulan-napi-lapas-dompu-berakhir-di-kabupaten-sumbawa",
+          "sources": [
+            "Antara"
+          ],
+          "domain": "antaranews.com",
+          "time": "2027-01-01T23:14:36+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:651724904223",
+          "group": "indonesia",
+          "title": "Woody Allen Buka Suara soal Tuduhan Menikahi Anak Angkat Sendiri",
+          "summary": "Sutradara Woody Allen akhirnya buka suara soal tuduhan menikahi anak angkatnya sendiri, Soon-Yi Previn.",
+          "url": "https://www.cnnindonesia.com/hiburan/20270101144634-234-1445210/woody-allen-buka-suara-soal-tuduhan-menikahi-anak-angkat-sendiri",
           "sources": [
             "CNN Indonesia"
           ],
           "domain": "cnnindonesia.com",
-          "time": "2027-01-01T17:25:19+07:00",
+          "time": "2027-01-01T23:10:37+07:00",
           "metric": null,
           "tags": [],
           "weight": 8,
           "extra": {}
         },
         {
-          "id": "feed:815659476422",
+          "id": "feed:884970866447",
           "group": "indonesia",
-          "title": "Kota-kota dunia sambut Tahun Baru 2027 dengan kembang api",
-          "summary": "Sejumlah kota di dunia menyambut Tahun Baru 2027 dengan pertunjukan kembang api dan berbagai perayaan yang menarik",
-          "url": "https://www.antaranews.com/berita/5946315/kota-kota-dunia-sambut-tahun-baru-2027-dengan-kembang-api",
+          "title": "DLH Kota Jambi sebut volume sampah meningkat saat malam Tahun Baru",
+          "summary": "Dinas Lingkungan Hidup (DLH) Kota Jambi menyebut volume sampah selama malam pergantian Tahun Baru 2027 diperkirakan",
+          "url": "https://www.antaranews.com/berita/5946687/dlh-kota-jambi-sebut-volume-sampah-meningkat-saat-malam-tahun-baru",
           "sources": [
             "Antara"
           ],
           "domain": "antaranews.com",
-          "time": "2027-01-01T17:21:42+07:00",
+          "time": "2027-01-01T23:08:21+07:00",
           "metric": null,
           "tags": [],
           "weight": 9,
           "extra": {}
         },
         {
-          "id": "feed:293182331665",
+          "id": "feed:7480114508",
           "group": "indonesia",
-          "title": "Bea Cukai sebut kehadiran NADI perkuat pengawasan ekspor",
-          "summary": "Direktur Teknis Kepabeanan Kantor Pusat Direktorat Jenderal Bea dan Cukai (DJBC) Imik Eko Putro mengatakan bahwa",
-          "url": "https://www.antaranews.com/berita/5946311/bea-cukai-sebut-kehadiran-nadi-perkuat-pengawasan-ekspor",
-          "sources": [
-            "Antara"
-          ],
-          "domain": "antaranews.com",
-          "time": "2027-01-01T17:19:42+07:00",
-          "metric": null,
-          "tags": [],
-          "weight": 9,
-          "extra": {}
-        },
-        {
-          "id": "feed:479855866657",
-          "group": "indonesia",
-          "title": "VIDEO: Pascagempa Trenggalek, Puluhan Rumah di Blitar Alami Kerusakan",
-          "summary": "Untuk mengetahui kondisi terkini pascagempa, sudah bergabung Jurnalis Trans Media, Yosibio Novianto, dari Blitar, Jawa Timur.",
-          "url": "https://www.cnnindonesia.com/tv/20270101164214-407-1445248/video-pascagempa-trenggalek-puluhan-rumah-di-blitar-alami-kerusakan",
+          "title": "Hector Souto Masuk Nominasi Pelatih Terbaik Tim Nasional 2026",
+          "summary": "Pelatih Timnas Futsal Indonesia, Hector Souto, masuk nominasi pelatih terbaik 2026 versi Planet Futsal.",
+          "url": "https://www.cnnindonesia.com/olahraga/20270101223209-142-1445319/hector-souto-masuk-nominasi-pelatih-terbaik-tim-nasional-2026",
           "sources": [
             "CNN Indonesia"
           ],
           "domain": "cnnindonesia.com",
-          "time": "2027-01-01T17:15:45+07:00",
+          "time": "2027-01-01T22:55:09+07:00",
           "metric": null,
           "tags": [],
           "weight": 8,
           "extra": {}
         },
         {
-          "id": "feed:767678105837",
+          "id": "feed:907347741380",
           "group": "indonesia",
           "title": "Ditjen AHU Selesaikan 99,78 Persen Permohonan Layanan Sepanjang 2026",
           "summary": "Ditjen AHU menuntaskan 18,31 juta permohonan layanan sepanjang 2026 dengan realisasi PNBP mencapai Rp1,44 triliun.",
@@ -392,7 +400,7 @@
           "extra": {}
         },
         {
-          "id": "feed:82824379495",
+          "id": "feed:445969087014",
           "group": "indonesia",
           "title": "PAD Pekanbaru 2026 Tembus Rp1,285 Triliun",
           "summary": "PAD Pekanbaru mencapai Rp1,285 triliun sepanjang 2026, meningkat Rp112 miliar di tengah kebijakan keringanan pajak bagi masyarakat.",
@@ -408,7 +416,7 @@
           "extra": {}
         },
         {
-          "id": "feed:483831350066",
+          "id": "feed:409001653355",
           "group": "indonesia",
           "title": "Elnusa Petrofin Realisasikan 1.019 Program CSR",
           "summary": "Elnusa Petrofin merealisasikan 1.019 kegiatan CSR sepanjang 2026 melalui program sosial, pendidikan, kesehatan, dan lingkungan.",
@@ -432,7 +440,87 @@
       "count": 7,
       "items": [
         {
-          "id": "feed:748682880497",
+          "id": "feed:77154457529",
+          "group": "bisnis",
+          "title": "D.E. Shaw's Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
+          "summary": "Multistrategy hedge fund giant D.E. Shaw & Co. notched one of its best annual gains last year while many of its peers were whipsawed by volatile bond markets and growing doubts over the boom in artificial intelligence stocks.",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2027-01-01T22:16:47+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:884421864530",
+          "group": "bisnis",
+          "title": "Odd Lots: What's One Topic That Needs A Deep Dive?",
+          "summary": "On this episode of Odd Lots, fans got to submit questions to Tracy Alloway and Joe Weisenthal. First up: What's one topic Joe and Tracy would love to cover but don't have the time during the ongoing news cycle?",
+          "url": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-what-s-one-topic-that-needs-a-deep-dive",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2027-01-01T21:00:17+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:832283461444",
+          "group": "bisnis",
+          "title": "Ghana Picks Chinese Firm to Build $3 Billion Expressway",
+          "summary": "Ghana awarded contracts to China Railway No. 5 Engineering Group Co. to build a $3 billion expressway linking its two largest cities, as the West African nation steps up investment in infrastructure to spur economic growth.",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2027-01-01T20:44:10+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:16215419200",
+          "group": "bisnis",
+          "title": "Indian Companies Raise $33.9 Billion Under RBI's Swap Window",
+          "summary": "Indian state-run companies and banks have raised $33.9 billion over seven months through a special central bank facility that reduced hedging costs on their overseas borrowings, helping fuel a record surge in offshore debt sales.",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2027-01-01T19:04:56+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:563823276269",
+          "group": "bisnis",
+          "title": "India Deploys Rescue Helicopters in Kashmir Avalanche",
+          "summary": "The Indian Air Force assists with rescue efforts, as the death toll rises from the Kashmir avalanche. (Source: Bloomberg)",
+          "url": "https://www.bloomberg.com/news/videos/2027-01-01/india-deploys-rescue-helicopters-in-kashmir-avalanche-video",
+          "sources": [
+            "Bloomberg"
+          ],
+          "domain": "bloomberg.com",
+          "time": "2027-01-01T18:32:47+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 9,
+          "extra": {}
+        },
+        {
+          "id": "feed:814354209163",
           "group": "bisnis",
           "title": "Indonesia Launches New Export System to Boost Trade Oversight",
           "summary": "Indonesia launched a new monitoring system for shipments of palm oil, coal and ferroalloys on Friday as it seeks to strengthen oversight of key commodity exports and capture more revenue.",
@@ -448,7 +536,7 @@
           "extra": {}
         },
         {
-          "id": "feed:489164567799",
+          "id": "feed:780788764232",
           "group": "bisnis",
           "title": "The Odd Lots 2026 AMA Episode",
           "summary": "Joe and Tracy answer listener questions.",
@@ -458,86 +546,6 @@
           ],
           "domain": "bloomberg.com",
           "time": "2027-01-01T16:00:17+07:00",
-          "metric": null,
-          "tags": [],
-          "weight": 9,
-          "extra": {}
-        },
-        {
-          "id": "feed:967983684180",
-          "group": "bisnis",
-          "title": "Wall Street's 2027 Risks to Watch Span AI Chaos to Debt Crisis",
-          "summary": "Wall Street has plenty of predictions for 2027. It's the scenarios missing from those forecasts that may prove the most consequential.",
-          "url": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
-          "sources": [
-            "Bloomberg"
-          ],
-          "domain": "bloomberg.com",
-          "time": "2027-01-01T13:15:00+07:00",
-          "metric": null,
-          "tags": [],
-          "weight": 9,
-          "extra": {}
-        },
-        {
-          "id": "feed:292537457646",
-          "group": "bisnis",
-          "title": "Chinese Court Declares Evergrande's Main Onshore Unit Bankrupt",
-          "summary": "A Chinese court declared China Evergrande Group's main onshore property unit bankrupt, marking another step in the dismantling of what was once one of the country's largest real estate developers.",
-          "url": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
-          "sources": [
-            "Bloomberg"
-          ],
-          "domain": "bloomberg.com",
-          "time": "2027-01-01T11:35:14+07:00",
-          "metric": null,
-          "tags": [],
-          "weight": 9,
-          "extra": {}
-        },
-        {
-          "id": "feed:105472411309",
-          "group": "bisnis",
-          "title": "How the Stock Market Crash in '87 Led to a Marriage Proposal",
-          "summary": "Chief economist Lou Crandall recalls the day he saw the stock market crash in 1987 and how that led him to propose to his wife. Listen to his full conversation on this episode of Odd Lots with Tracy Alloway and Joe Wiesenthal.",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal",
-          "sources": [
-            "Bloomberg"
-          ],
-          "domain": "bloomberg.com",
-          "time": "2027-01-01T06:00:05+07:00",
-          "metric": null,
-          "tags": [],
-          "weight": 9,
-          "extra": {}
-        },
-        {
-          "id": "feed:787792952933",
-          "group": "bisnis",
-          "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
-          "summary": "The \"bear market in diversification\" continues to live up to its name.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year",
-          "sources": [
-            "Bloomberg"
-          ],
-          "domain": "bloomberg.com",
-          "time": "2027-01-01T04:44:04+07:00",
-          "metric": null,
-          "tags": [],
-          "weight": 9,
-          "extra": {}
-        },
-        {
-          "id": "feed:655373958900",
-          "group": "bisnis",
-          "title": "Stocks Slide as Oil Surges on Fresh War Worries",
-          "summary": "US stocks and Treasuries tumbled as crude oil climbed on the last day of the year, with tensions in the Middle East, doubts over the technology sector and potential Federal Reserve interest-rate hikes clouding the outlook for 2027.",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video",
-          "sources": [
-            "Bloomberg"
-          ],
-          "domain": "bloomberg.com",
-          "time": "2027-01-01T04:42:53+07:00",
           "metric": null,
           "tags": [],
           "weight": 9,
@@ -552,7 +560,109 @@
       "count": 14,
       "items": [
         {
-          "id": "feed:316577677343",
+          "id": "feed:8414654392",
+          "group": "tech",
+          "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+          "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+          "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2027-01-01T23:21:15+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:924503575667",
+          "group": "tech",
+          "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+          "summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+          "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2027-01-01T21:11:07+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:536483097406",
+          "group": "tech",
+          "title": "What to expect at CES 2027",
+          "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops.",
+          "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+          "sources": [
+            "The Verge"
+          ],
+          "domain": "theverge.com",
+          "time": "2027-01-01T20:25:37+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:302755194603",
+          "group": "tech",
+          "title": "Strange prehistoric squid was the chunkiest of its kind",
+          "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+          "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2027-01-01T20:00:00+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "feed:423496401703",
+          "group": "tech",
+          "title": "Physical AI's big year came with warning signs of a possible slowdown",
+          "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+          "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+          "sources": [
+            "Ars Technica"
+          ],
+          "domain": "arstechnica.com",
+          "time": "2027-01-01T19:00:59+07:00",
+          "metric": null,
+          "tags": [],
+          "weight": 8,
+          "extra": {}
+        },
+        {
+          "id": "hn:51143884",
+          "group": "tech",
+          "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+          "summary": "",
+          "url": "https://github.com/openai/codex/issues/71902",
+          "sources": [
+            "Hacker News"
+          ],
+          "domain": "github.com",
+          "time": "2027-01-01T14:21:10+07:00",
+          "metric": {
+            "label": "poin HN",
+            "value": 881
+          },
+          "tags": [],
+          "weight": 9,
+          "extra": {
+            "komentar": 215,
+            "diskusi": "https://news.ycombinator.com/item?id=51143884"
+          }
+        },
+        {
+          "id": "feed:999906763745",
           "group": "tech",
           "title": "The government squeezes in one more startup stake before 2027",
           "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
@@ -568,7 +678,7 @@
           "extra": {}
         },
         {
-          "id": "feed:943386706526",
+          "id": "feed:393118998055",
           "group": "tech",
           "title": "2026's biggest power play",
           "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses.",
@@ -584,28 +694,6 @@
           "extra": {}
         },
         {
-          "id": "hn:51139671",
-          "group": "tech",
-          "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-          "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.",
-          "url": "https://news.ycombinator.com/item?id=51139671",
-          "sources": [
-            "Hacker News"
-          ],
-          "domain": "news.ycombinator.com",
-          "time": "2027-01-01T05:33:02+07:00",
-          "metric": {
-            "label": "poin HN",
-            "value": 620
-          },
-          "tags": [],
-          "weight": 9,
-          "extra": {
-            "komentar": 454,
-            "diskusi": "https://news.ycombinator.com/item?id=51139671"
-          }
-        },
-        {
           "id": "hn:51138528",
           "group": "tech",
           "title": "Grok 5",
@@ -618,17 +706,17 @@
           "time": "2027-01-01T03:43:39+07:00",
           "metric": {
             "label": "poin HN",
-            "value": 1003
+            "value": 1150
           },
           "tags": [],
           "weight": 9,
           "extra": {
-            "komentar": 694,
+            "komentar": 798,
             "diskusi": "https://news.ycombinator.com/item?id=51138528"
           }
         },
         {
-          "id": "feed:733211527422",
+          "id": "feed:248429912276",
           "group": "tech",
           "title": "AI is coming up with math that even experts find strange",
           "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
@@ -644,7 +732,7 @@
           "extra": {}
         },
         {
-          "id": "feed:880036479147",
+          "id": "feed:631610026482",
           "group": "tech",
           "title": "What made California storms bad enough to postpone the Rose Parade",
           "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash",
@@ -672,12 +760,12 @@
           "time": "2027-01-01T02:19:02+07:00",
           "metric": {
             "label": "poin HN",
-            "value": 535
+            "value": 881
           },
           "tags": [],
           "weight": 9,
           "extra": {
-            "komentar": 105,
+            "komentar": 192,
             "diskusi": "https://news.ycombinator.com/item?id=51137492"
           }
         },
@@ -694,17 +782,17 @@
           "time": "2027-01-01T01:35:42+07:00",
           "metric": {
             "label": "poin HN",
-            "value": 868
+            "value": 986
           },
           "tags": [],
           "weight": 9,
           "extra": {
-            "komentar": 219,
+            "komentar": 250,
             "diskusi": "https://news.ycombinator.com/item?id=51136885"
           }
         },
         {
-          "id": "feed:654986002503",
+          "id": "feed:392575280314",
           "group": "tech",
           "title": "The AI graveyard: a running list of projects and startups that didn't make it",
           "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
@@ -717,86 +805,6 @@
           "metric": null,
           "tags": [],
           "weight": 7,
-          "extra": {}
-        },
-        {
-          "id": "feed:893735393731",
-          "group": "tech",
-          "title": "Amazon's \"indigenous breads,\" thought to be a fungus, were actually bread",
-          "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
-          "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
-          "sources": [
-            "Ars Technica"
-          ],
-          "domain": "arstechnica.com",
-          "time": "2026-12-31T20:00:55+07:00",
-          "metric": null,
-          "tags": [],
-          "weight": 8,
-          "extra": {}
-        },
-        {
-          "id": "feed:723079358946",
-          "group": "tech",
-          "title": "The best cars Ars Technica drove in 2026",
-          "summary": "Here are the vehicles that pushed our buttons this year-in a good way.",
-          "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
-          "sources": [
-            "Ars Technica"
-          ],
-          "domain": "arstechnica.com",
-          "time": "2026-12-31T19:00:03+07:00",
-          "metric": null,
-          "tags": [],
-          "weight": 8,
-          "extra": {}
-        },
-        {
-          "id": "feed:662178261068",
-          "group": "tech",
-          "title": "The EPA won't pull the plug on its online archive just yet",
-          "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now.",
-          "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-          "sources": [
-            "The Verge"
-          ],
-          "domain": "theverge.com",
-          "time": "2026-12-31T11:54:14+07:00",
-          "metric": null,
-          "tags": [],
-          "weight": 8,
-          "extra": {}
-        },
-        {
-          "id": "feed:535239787442",
-          "group": "tech",
-          "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
-          "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
-          "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
-          "sources": [
-            "Ars Technica"
-          ],
-          "domain": "arstechnica.com",
-          "time": "2026-12-31T04:07:58+07:00",
-          "metric": null,
-          "tags": [],
-          "weight": 8,
-          "extra": {}
-        },
-        {
-          "id": "feed:783341370541",
-          "group": "tech",
-          "title": "Trump signs ban on prediction market gambling involving war and death",
-          "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer.",
-          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-          "sources": [
-            "The Verge"
-          ],
-          "domain": "theverge.com",
-          "time": "2026-12-31T01:25:25+07:00",
-          "metric": null,
-          "tags": [],
-          "weight": 8,
           "extra": {}
         }
       ]
@@ -882,7 +890,7 @@
           }
         },
         {
-          "id": "feed:981666930923",
+          "id": "feed:94210856174",
           "group": "ai",
           "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
           "summary": "",
@@ -910,7 +918,7 @@
           "time": null,
           "metric": {
             "label": "upvote",
-            "value": 23
+            "value": 25
           },
           "tags": [],
           "weight": 7,
@@ -936,22 +944,22 @@
           "time": null,
           "metric": {
             "label": "suka",
-            "value": 12727
+            "value": 12769
           },
           "tags": [
             "image-text-to-text"
           ],
           "weight": 6,
           "extra": {
-            "unduhan": 639930
+            "unduhan": 657885
           }
         },
         {
-          "id": "hfp:2612.44359",
+          "id": "hfp:2612.51119",
           "group": "ai",
-          "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
-          "summary": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge.",
-          "url": "https://huggingface.co/papers/2612.44359",
+          "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+          "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points.",
+          "url": "https://huggingface.co/papers/2612.51119",
           "sources": [
             "HF Daily Papers"
           ],
@@ -959,16 +967,16 @@
           "time": null,
           "metric": {
             "label": "upvote",
-            "value": 16
+            "value": 19
           },
           "tags": [],
           "weight": 7,
           "extra": {
             "penulis": [
-              "Xuanwang Zhang",
-              "Yuteng Han",
-              "Xinyu Liu",
-              "Junze Zhu"
+              "Zengyi Wo",
+              "Yukang Cao",
+              "Shiyu Zhang",
+              "Zeyu Lou"
             ]
           }
         },
@@ -985,22 +993,22 @@
           "time": null,
           "metric": {
             "label": "suka",
-            "value": 3885
+            "value": 4034
           },
           "tags": [
             "automatic-speech-recognition"
           ],
           "weight": 6,
           "extra": {
-            "unduhan": 0
+            "unduhan": 284439
           }
         },
         {
-          "id": "hfp:2612.47935",
+          "id": "hfp:2612.47860",
           "group": "ai",
-          "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
-          "summary": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly.",
-          "url": "https://huggingface.co/papers/2612.47935",
+          "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+          "summary": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly.",
+          "url": "https://huggingface.co/papers/2612.47860",
           "sources": [
             "HF Daily Papers"
           ],
@@ -1008,16 +1016,16 @@
           "time": null,
           "metric": {
             "label": "upvote",
-            "value": 10
+            "value": 2
           },
           "tags": [],
           "weight": 7,
           "extra": {
             "penulis": [
-              "Weifeng Lin",
-              "Xuecheng Wu",
-              "Ruiqi Yan",
-              "Chaojun Ni"
+              "Yan Jiang",
+              "Yanran Tang",
+              "Ruihong Qiu",
+              "Zi Huang"
             ]
           }
         },
@@ -1034,20 +1042,20 @@
           "time": null,
           "metric": {
             "label": "suka",
-            "value": 3373
+            "value": 3384
           },
           "tags": [],
           "weight": 6,
           "extra": {
-            "unduhan": 4042876
+            "unduhan": 3838030
           }
         },
         {
-          "id": "hfp:2612.48314",
+          "id": "hfp:2612.50249",
           "group": "ai",
-          "title": "Compiling Omni-Modality via Unified Programmatic Representation",
-          "summary": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities.",
-          "url": "https://huggingface.co/papers/2612.48314",
+          "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+          "summary": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct.",
+          "url": "https://huggingface.co/papers/2612.50249",
           "sources": [
             "HF Daily Papers"
           ],
@@ -1055,16 +1063,14 @@
           "time": null,
           "metric": {
             "label": "upvote",
-            "value": 5
+            "value": 2
           },
           "tags": [],
           "weight": 7,
           "extra": {
             "penulis": [
-              "Yanlin Li",
-              "Hongzhan Lin",
-              "Meng Luo",
-              "Mong-Li Lee"
+              "Qing Xu",
+              "Zhen Chen"
             ]
           }
         },
@@ -1081,14 +1087,14 @@
           "time": null,
           "metric": {
             "label": "suka",
-            "value": 2617
+            "value": 2628
           },
           "tags": [
             "image-text-to-text"
           ],
           "weight": 6,
           "extra": {
-            "unduhan": 115570
+            "unduhan": 120281
           }
         }
       ]
@@ -1175,38 +1181,27 @@
           }
         },
         {
-          "id": "arxiv:2612.49296v1",
+          "id": "arxiv:2612.50313v1",
           "group": "video",
-          "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
-          "summary": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions.",
-          "url": "http://arxiv.org/abs/2612.49296v1",
+          "title": "ShadowFiend: HDR Lighting Tokens for Shadow-Consistent Vehicle Insertion in Driving Videos",
+          "summary": "Inserting vehicles into real driving videos offers a controllable way to create test scenarios, yet an inserted vehicle looks real only if it is lit like its surroundings and casts a shadow that agrees with the scene.",
+          "url": "http://arxiv.org/abs/2612.50313v1",
           "sources": [
-            "arXiv",
-            "HF Daily Papers"
+            "arXiv"
           ],
           "domain": "arxiv.org",
-          "time": "2026-12-31T03:06:40+07:00",
-          "metric": {
-            "label": "upvote",
-            "value": 7
-          },
+          "time": "2026-12-31T18:56:09+07:00",
+          "metric": null,
           "tags": [
             "cs.CV"
           ],
-          "weight": 8,
+          "weight": 6,
           "extra": {
             "penulis": [
-              "Zanwei Zhou",
-              "Yizhen Zhang",
-              "Xijun Wang",
-              "Xiaobo Shu"
-            ],
-            "lainnya": [
-              {
-                "source": "HF Daily Papers",
-                "url": "https://huggingface.co/papers/2612.49296",
-                "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation"
-              }
+              "Yuhan Ai",
+              "Rui Huang",
+              "Yaqi Chen",
+              "Xizhe Zhang"
             ]
           }
         },
@@ -1223,14 +1218,14 @@
           "time": "2026-12-29T14:44:10.000Z",
           "metric": {
             "label": "suka",
-            "value": 110
+            "value": 112
           },
           "tags": [
             "text-to-video"
           ],
           "weight": 6,
           "extra": {
-            "unduhan": 435
+            "unduhan": 666
           }
         },
         {
@@ -1246,7 +1241,7 @@
           "time": "2026-12-28T16:49:27.000Z",
           "metric": {
             "label": "suka",
-            "value": 248
+            "value": 253
           },
           "tags": [
             "text-to-video"
@@ -1269,14 +1264,14 @@
           "time": "2026-12-27T09:54:38.000Z",
           "metric": {
             "label": "suka",
-            "value": 253
+            "value": 254
           },
           "tags": [
             "video-to-video"
           ],
           "weight": 6,
           "extra": {
-            "unduhan": 4106
+            "unduhan": 4352
           }
         },
         {
@@ -1292,14 +1287,14 @@
           "time": "2026-12-20T10:55:29.000Z",
           "metric": {
             "label": "suka",
-            "value": 699
+            "value": 713
           },
           "tags": [
             "text-to-video"
           ],
           "weight": 6,
           "extra": {
-            "unduhan": 1919
+            "unduhan": 3198
           }
         },
         {
@@ -1322,7 +1317,7 @@
           ],
           "weight": 6,
           "extra": {
-            "unduhan": 1033116
+            "unduhan": 1064461
           }
         },
         {
@@ -1338,14 +1333,14 @@
           "time": "2026-12-02T06:08:10.000Z",
           "metric": {
             "label": "suka",
-            "value": 844
+            "value": 845
           },
           "tags": [
             "image-to-video"
           ],
           "weight": 6,
           "extra": {
-            "unduhan": 12735
+            "unduhan": 12819
           }
         }
       ]
@@ -1357,7 +1352,7 @@
       "count": 9,
       "items": [
         {
-          "id": "feed:208263154402",
+          "id": "feed:244053919397",
           "group": "sains",
           "title": "APOD - 2027 January 1: An Atlas of the Southern Summer Sky",
           "summary": "APOD Science APOD APOD - 2027 January 1: An Today's APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
@@ -1373,7 +1368,7 @@
           "extra": {}
         },
         {
-          "id": "feed:545142800361",
+          "id": "feed:930283402670",
           "group": "sains",
           "title": "2027 and Still Counting",
           "summary": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
@@ -1389,7 +1384,7 @@
           "extra": {}
         },
         {
-          "id": "feed:157921790825",
+          "id": "feed:697520269819",
           "group": "sains",
           "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
           "summary": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027.",
@@ -1405,11 +1400,11 @@
           "extra": {}
         },
         {
-          "id": "feed:178542218045",
+          "id": "feed:2037215572",
           "group": "sains",
-          "title": "Turning plants into efficient biofactories",
-          "summary": "One major advantage of chloroplast genetic engineering is the ability to introduce several synthetic genes into chloroplasts at once as a single piece of DNA.",
-          "url": "https://phys.org/news/2026-12-efficient-biofactories.html",
+          "title": "Early farmers in Spain baked stone to make blades 7,400 years ago",
+          "summary": "Early farmers in northeastern Spain had access to plenty of stone for making blades. Their problem was getting it to break where they wanted it to.",
+          "url": "https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html",
           "sources": [
             "Phys.org"
           ],
@@ -1421,7 +1416,7 @@
           "extra": {}
         },
         {
-          "id": "feed:168754340707",
+          "id": "feed:659841723868",
           "group": "sains",
           "title": "Do New Year's resolutions really work? Scientists have a surprising answer",
           "summary": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year's resolutions, challenging the popular belief that most inevitably fail.",
@@ -1437,11 +1432,11 @@
           "extra": {}
         },
         {
-          "id": "feed:578112287567",
+          "id": "feed:410660209835",
           "group": "sains",
-          "title": "California storms force Rose Parade delay as worst yet to come",
-          "summary": "Heavy rains and blinding mountain blizzards were slamming wide swaths of California on Wednesday, storms that threatened to dampen the New Year's holiday as organizers postponed the state's iconic Rose Parade.",
-          "url": "https://phys.org/news/2026-12-california-storms-rose-parade-delay.html",
+          "title": "Rethinking AC electrosynthesis: Direct current can be just as selective and more efficient",
+          "summary": "For more than a century, chemists who use electricity to drive chemical reactions have relied primarily on direct current (DC), in which electricity flows in one direction and each electrode maintains a fixed role.",
+          "url": "https://phys.org/news/2026-12-rethinking-ac-electrosynthesis-current-efficient.html",
           "sources": [
             "Phys.org"
           ],
@@ -1453,7 +1448,7 @@
           "extra": {}
         },
         {
-          "id": "feed:304423179930",
+          "id": "feed:762164010442",
           "group": "sains",
           "title": "Life on Mars could be hiding just millimeters beneath the surface",
           "summary": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year.",
@@ -1469,11 +1464,11 @@
           "extra": {}
         },
         {
-          "id": "feed:706062192702",
+          "id": "feed:689502811195",
           "group": "sains",
-          "title": "Eggs survive a 4-story drop with less than half an inch of gel-soaked sponge",
-          "summary": "Impact protection is important for things like packaging for fragile goods, sports equipment, workwear and many industrial applications. And although these materials have improved over the years, hard-enough impacts still cause damage.",
-          "url": "https://phys.org/news/2026-12-eggs-survive-story-inch-gel.html",
+          "title": "Turning plants into efficient biofactories",
+          "summary": "One major advantage of chloroplast genetic engineering is the ability to introduce several synthetic genes into chloroplasts at once as a single piece of DNA.",
+          "url": "https://phys.org/news/2026-12-efficient-biofactories.html",
           "sources": [
             "Phys.org"
           ],
@@ -1485,7 +1480,7 @@
           "extra": {}
         },
         {
-          "id": "feed:709760060262",
+          "id": "feed:483598173842",
           "group": "sains",
           "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson's",
           "summary": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson's disease.",
@@ -1508,6 +1503,46 @@
       "note": "Proyek yang baru naik.",
       "count": 7,
       "items": [
+        {
+          "id": "gh:codeknightrivet/GTA-6-KytyPS5-GTA6-GTAVI",
+          "group": "repo",
+          "title": "codeknightrivet/GTA-6-KytyPS5-GTA6-GTAVI",
+          "summary": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS5",
+          "url": "https://github.com/codeknightrivet/GTA-6-KytyPS5-GTA6-GTAVI",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2027-01-01T13:28:37Z",
+          "metric": {
+            "label": "bintang",
+            "value": 564
+          },
+          "tags": [],
+          "weight": 7,
+          "extra": {}
+        },
+        {
+          "id": "gh:achimala/superdream",
+          "group": "repo",
+          "title": "achimala/superdream",
+          "summary": "An iOS emulator that gives classic games modern graphics.",
+          "url": "https://github.com/achimala/superdream",
+          "sources": [
+            "GitHub"
+          ],
+          "domain": "github.com",
+          "time": "2027-01-01T05:02:37Z",
+          "metric": {
+            "label": "bintang",
+            "value": 547
+          },
+          "tags": [
+            "Swift"
+          ],
+          "weight": 7,
+          "extra": {}
+        },
         {
           "id": "gh:destacalestari56/wan-motion-review",
           "group": "repo",
@@ -1540,31 +1575,10 @@
           "time": "2026-12-31T20:44:38Z",
           "metric": {
             "label": "bintang",
-            "value": 863
+            "value": 861
           },
           "tags": [
             "HTML"
-          ],
-          "weight": 7,
-          "extra": {}
-        },
-        {
-          "id": "gh:di404/lvdou-tts",
-          "group": "repo",
-          "title": "di404/lvdou-tts",
-          "summary": "绿豆 TTS - 89 KB 的中文神经网络语音合成,在浏览器里离线运行",
-          "url": "https://github.com/di404/lvdou-tts",
-          "sources": [
-            "GitHub"
-          ],
-          "domain": "github.com",
-          "time": "2026-12-31T07:13:12Z",
-          "metric": {
-            "label": "bintang",
-            "value": 305
-          },
-          "tags": [
-            "Python"
           ],
           "weight": 7,
           "extra": {}
@@ -1582,7 +1596,7 @@
           "time": "2026-12-31T07:01:02Z",
           "metric": {
             "label": "bintang",
-            "value": 433
+            "value": 844
           },
           "tags": [
             "CSS"
@@ -1603,7 +1617,7 @@
           "time": "2026-12-31T04:38:19Z",
           "metric": {
             "label": "bintang",
-            "value": 556
+            "value": 590
           },
           "tags": [],
           "weight": 7,
@@ -1622,31 +1636,10 @@
           "time": "2026-12-31T04:28:19Z",
           "metric": {
             "label": "bintang",
-            "value": 371
+            "value": 426
           },
           "tags": [
             "Swift"
-          ],
-          "weight": 7,
-          "extra": {}
-        },
-        {
-          "id": "gh:ogentoai/bloodstat",
-          "group": "repo",
-          "title": "ogentoai/bloodstat",
-          "summary": "The PostHog alternative that is one program and a 2 MB download. Keep your PostHog SDK, change 2 lines. Written in Blood.",
-          "url": "https://github.com/ogentoai/bloodstat",
-          "sources": [
-            "GitHub"
-          ],
-          "domain": "github.com",
-          "time": "2026-12-31T01:14:06Z",
-          "metric": {
-            "label": "bintang",
-            "value": 296
-          },
-          "tags": [
-            "JavaScript"
           ],
           "weight": 7,
           "extra": {}
@@ -1660,7 +1653,7 @@
       "count": 5,
       "items": [
         {
-          "id": "feed:134035094090",
+          "id": "feed:445470750925",
           "group": "tulisan",
           "title": "Quoting Ben Collins",
           "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it",
@@ -1676,7 +1669,7 @@
           "extra": {}
         },
         {
-          "id": "feed:784252649230",
+          "id": "feed:146418845919",
           "group": "tulisan",
           "title": "unkernel",
           "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS .",
@@ -1692,7 +1685,7 @@
           "extra": {}
         },
         {
-          "id": "feed:240818811145",
+          "id": "feed:199666508088",
           "group": "tulisan",
           "title": "Vox Populi 68% Vox Dei",
           "summary": "",
@@ -1708,7 +1701,7 @@
           "extra": {}
         },
         {
-          "id": "feed:729333391763",
+          "id": "feed:198965218787",
           "group": "tulisan",
           "title": "LLM vs. MP3 Player",
           "summary": "We've bought various little MP3 players for our kids over the years, which means I'm in charge of tech support - which means I've learned more than I want to know about MP3 file organization and metadata.",
@@ -1724,7 +1717,7 @@
           "extra": {}
         },
         {
-          "id": "feed:937050446068",
+          "id": "feed:80715950291",
           "group": "tulisan",
           "title": "Happy 17th Birthday to KrebsOnSecurity.com",
           "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security.",
@@ -1744,23 +1737,23 @@
   ],
   "narrative": [
     {
-      "body": "Tahun Baru 2027 mendominasi pemberitaan: kota-kota dunia berpesta kembang api, tetapi konflik ikut membayangi lewat serangan Houthi ke Riyadh dan pernyataan Trump bahwa serangan ke Iran belum dekat."
+      "body": "Tahun Baru 2027 dirayakan di banyak kota, sementara perang dagang memanas lagi setelah Trump menaikkan tarif mobil Kanada."
     },
     {
-      "body": "Tema yang berulang adalah gencatan dan diplomasi tahun baru: Rusia dan Ukraina bertukar tahanan dengan gencatan yang bertahan meski ada tuduhan pelanggaran, ditambah longsor Kashmir dan protes eviksi di Berlin."
+      "body": "Gaza dan Lebanon masih jadi titik panas dunia, dan gencatan Tahun Baru Rusia Ukraina bertahan walau kedua pihak saling tuduh pelanggaran sambil bertukar tahanan."
     },
     {
-      "body": "Dari Indonesia, kecelakaan Natal dan Tahun Baru turun 5,41 persen, pemakaman Thareq Kemal Habibie, dan Elon Musk kembali jadi orang terkaya 2026 dengan harta Rp17.600 triliun; unit utama Evergrande dinyatakan pailit."
+      "body": "Perhatian teknologi tertuju ke Grok 5 dengan 1150 poin HN dan 798 komentar, disusul model terbuka River-1-Base 2.66T parameter dengan 986 poin."
     },
     {
-      "body": "Tech didominasi model AI raksasa: Grok 5 mencatat 1003 poin di Hacker News, River-1-Base hadir dengan 2,66 triliun parameter, dan 86 kejadian hari ini dirangkum dari 25 sumber."
+      "body": "Indonesia meluncurkan sistem ekspor baru untuk sawit, batubara, dan ferroalloy, sementara operasi di Papua mengamankan 113 senjata sepanjang 2026."
     }
   ],
   "highlights": [
     {
       "group": "dunia",
-      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
       "why": "2 sumber, BBC World"
     },
     {
@@ -1770,28 +1763,28 @@
       "why": "2 sumber, BBC World"
     },
     {
-      "group": "video",
-      "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
-      "url": "http://arxiv.org/abs/2612.49296v1",
-      "why": "2 sumber, 7 upvote, arXiv"
-    },
-    {
       "group": "tech",
       "title": "Grok 5",
       "url": "https://spacexsi.com/news/grok-5",
-      "why": "1003 poin HN, Hacker News"
+      "why": "1150 poin HN, Hacker News"
     },
     {
       "group": "tech",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://river.ai/river-1-base",
-      "why": "868 poin HN, Hacker News"
+      "why": "986 poin HN, Hacker News"
     },
     {
       "group": "repo",
       "title": "destacalestari56/wan-motion-review",
       "url": "https://github.com/destacalestari56/wan-motion-review",
       "why": "996 bintang, GitHub"
+    },
+    {
+      "group": "ai",
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "url": "https://huggingface.co/papers/2612.51192",
+      "why": "25 upvote, HF Daily Papers"
     }
   ]
 }
