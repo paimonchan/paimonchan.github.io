@@ -166,7 +166,7 @@ h1, h2, h3, h4 {
 
 /*
  * Satu warna aksen per kelompok kejadian. Ini satu-satunya tempat di proyek
- * yang menambah warna di luar ink/honey: halaman rekap memuat delapan kelompok
+ * yang menambah warna di luar ink/honey: halaman rekap memuat sembilan kelompok
  * berdampingan, dan tanpa warna tiap judul kelompok jadi dinding abu-abu yang
  * sulit dipindai. Nada warnanya sengaja diredupkan supaya tidak beradu dengan
  * aksen honey di brand.
@@ -182,19 +182,23 @@ h1, h2, h3, h4 {
   --g-repo: #f0a6c0;
   --g-tulisan: #c9b08a;
 
-  /* Sebaran bayangan tambahan khusus halaman rekap; token --shadow-card milik
-     tema dipakai apa adanya supaya kartu gateway tidak ikut berubah. */
+  /* Permukaan panel dan garis halaman rekap. */
+  --recap-surface: #1c1815;
+  --recap-edge: #342d25;
+  --recap-hairline: #2a241e;
+  --recap-toplight: rgba(255, 255, 255, 0.05);
   --recap-ambient: rgba(0, 0, 0, 0.55);
-
-  /*
-   * Permukaan kartu halaman rekap sengaja satu tingkat lebih terang dari token
-   * ink-900. Dengan latar berbutir, kartu yang memakai ink-900/40 tenggelam ke
-   * latar dan halaman terbaca rata. Token ini milik halaman rekap saja.
-   */
-  --recap-surface: #191613;
-  --recap-surface-hover: #1f1b18;
-  --recap-edge: #2c2721;
 }
+
+/*
+ * Kontras tema gelap, dihitung dari nilai token (bukan dari tangkapan layar):
+ *   permukaan #1c1815 di atas latar #0c0b09 ....... 1.12 : 1
+ *   judul ink-50 di atas permukaan ................ 16.2 : 1
+ *   ringkasan ink-200 ............................. 11.7 : 1
+ *   meta ink-400 (12.5px) ......................... 4.55 : 1  (AA)
+ *   label ink-300 ................................. 7.97 : 1
+ *   ink-500 (2.48 : 1) hanya untuk teks yang sudah dibaca dan tombol mati.
+ */
 
 /*
  * Mode terang halaman rekap.
@@ -203,14 +207,14 @@ h1, h2, h3, h4 {
  * tidak punya pasangan terang, jadi tombol Light di gateway hanya mengganti
  * kelas tanpa mengubah apa pun. Di halaman rekap ramp-nya dibalik di sini,
  * dibatasi pada `html.recap-page` supaya halaman gateway tidak ikut berubah.
- * Semua kombinasi teks sudah dihitung terhadap latar terangnya: judul 17.2:1,
- * ringkasan 9.0:1, jam dan label 5.5:1, chip 8.7:1 (ambang AA 4.5:1).
+ * Permukaan putih di atas #f1ece3 = 1.18 : 1; judul 19 : 1, ringkasan 15 : 1,
+ * meta 6.85 : 1, label 10.7 : 1 (ambang AA 4.5 : 1).
  */
 html.recap-page:not(.dark) {
   color-scheme: light;
-  background-color: #f4f1ec;
+  background-color: #f1ece3;
 
-  --color-ink-950: #f4f1ec;
+  --color-ink-950: #f1ece3;
   --color-ink-900: #ffffff;
   --color-ink-800: #e6dfd3;
   --color-ink-700: #d3cabb;
@@ -232,21 +236,15 @@ html.recap-page:not(.dark) {
   --color-honey-800: #6a420e;
   --color-honey-900: #57360c;
 
-  /* Bayangan versi terang: garis cahaya atas jadi putih penuh, sebarannya
-     memakai cokelat netral tipis, bukan hitam pekat yang bikin kotor. */
   --shadow-card: 0 1px 0 0 rgba(255, 255, 255, 0.9) inset, 0 1px 2px rgba(80, 62, 38, 0.1);
   --shadow-card-hover: 0 1px 0 0 rgba(255, 255, 255, 1) inset, 0 12px 28px -12px rgba(80, 62, 38, 0.26);
-  --recap-ambient: rgba(80, 62, 38, 0.16);
+
   --recap-surface: #ffffff;
-  --recap-surface-hover: #ffffff;
-  --recap-edge: #e4dccf;
-}
+  --recap-edge: #e3dacc;
+  --recap-hairline: #ece4d7;
+  --recap-toplight: rgba(255, 255, 255, 0.9);
+  --recap-ambient: rgba(80, 62, 38, 0.16);
 
-html.recap-page:not(.dark) body {
-  background-color: #f4f1ec;
-}
-
-html.recap-page:not(.dark) {
   --g-dunia: #4f63c8;
   --g-indonesia: #c2622f;
   --g-bisnis: #a97612;
@@ -256,6 +254,10 @@ html.recap-page:not(.dark) {
   --g-sains: #2b7fa6;
   --g-repo: #b8547c;
   --g-tulisan: #7d6540;
+}
+
+html.recap-page:not(.dark) body {
+  background-color: #f1ece3;
 }
 
 /* Dua baris ringkasan cukup; sisanya dibaca di sumbernya. */
@@ -285,7 +287,7 @@ html.recap-page:not(.dark) {
   top: 0.5rem;
 }
 
-/* --- Kedalaman halaman rekap ------------------------------------------- */
+/* --- Kedalaman halaman rekap --- */
 
 /*
  * Butiran halus sebagai lapisan latar halaman. Latar satu warna rata terbaca
@@ -295,63 +297,71 @@ html.recap-page:not(.dark) {
  * gelap (menerangkan sedikit) maupun terang (menggelapkan sedikit).
  */
 .recap-canvas {
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
   background-repeat: repeat;
 }
 
-/* Kartu kejadian: garis aksen berwarna di tepi kiri plus bayangan berlapis,
-   pakai token --shadow-card yang sudah ada supaya tidak ada bayangan keras. */
+/* Panel: satu tingkat di atas latar plus bayangan berlapis (garis cahaya atas
+   dan sebaran lembut). Tanpa glow, tanpa gradien dekoratif. */
 .recap-card {
-  position: relative;
   background-color: var(--recap-surface);
   border-color: var(--recap-edge);
-  box-shadow: var(--shadow-card), 0 8px 20px -14px var(--recap-ambient);
-  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.2s ease,
-    background-color 0.2s ease;
-  animation: recap-in 0.38s cubic-bezier(0.2, 0.7, 0.3, 1) backwards;
-  animation-delay: calc(var(--i, 0) * 12ms);
-}
-.recap-card::before {
-  content: '';
-  position: absolute;
-  left: 0;
-  top: 0;
-  bottom: 0;
-  width: 3px;
-  border-radius: 9999px 0 0 9999px;
-  background-image: linear-gradient(
-    to bottom,
-    color-mix(in srgb, var(--accent, var(--color-honey-400)) 85%, transparent),
-    color-mix(in srgb, var(--accent, var(--color-honey-400)) 18%, transparent)
-  );
-}
-.recap-card:hover {
-  transform: translateY(-1px);
-  background-color: var(--recap-surface-hover);
-  box-shadow: var(--shadow-card-hover);
-}
-.recap-card[data-read='1']::before {
-  opacity: 0.35;
+  box-shadow: 0 1px 0 0 var(--recap-toplight) inset, 0 14px 34px -24px var(--recap-ambient);
 }
 
-@keyframes recap-in {
-  from {
-    opacity: 0;
-    transform: translateY(7px);
-  }
+/* Baris kejadian dipisah rambut tipis, bukan kartu sendiri-sendiri. */
+.recap-row + .recap-row { border-top: 1px solid var(--recap-hairline); }
+.recap-row { transition: background-color 0.16s ease; }
+.recap-row:hover { background-color: color-mix(in srgb, var(--accent, var(--color-honey-400)) 9%, transparent); }
+.recap-row h3 { transition: color 0.16s ease; }
+.recap-row[data-read='1'] h3 { color: var(--color-ink-400); }
+.recap-row[data-read='1'] .recap-sum { color: var(--color-ink-400); }
+.recap-row[data-read='1']:hover h3 { color: var(--color-ink-100); }
+
+/* Daftar berambut tipis (sorotan, arsip). */
+.recap-hair > * + * { border-top: 1px solid var(--recap-hairline); }
+
+/* Sorotan hasil pencarian. */
+.recap-mark {
+  border-radius: 3px;
+  background-color: color-mix(in srgb, var(--color-honey-400) 32%, transparent);
+  color: inherit;
+  padding: 0 1px;
 }
 
-/* Judul kelompok: pita tipis berwarna kelompok, menempel di bawah header saat
-   digulir supaya posisi baca selalu jelas. */
+/* Pita judul kelompok: warna aksen kelompok dilunturkan ke kanan supaya
+   kelompok berikutnya bisa dibedakan tanpa membaca namanya. */
 .recap-band {
   background-image: linear-gradient(
     to right,
-    color-mix(in srgb, var(--accent) 13%, transparent),
-    color-mix(in srgb, var(--accent) 4%, transparent) 45%,
-    transparent 80%
+    color-mix(in srgb, var(--accent) 17%, transparent),
+    color-mix(in srgb, var(--accent) 6%, transparent) 46%,
+    transparent 78%
   );
-  border-bottom: 1px solid color-mix(in srgb, var(--accent) 22%, transparent);
+  border-bottom: 1px solid color-mix(in srgb, var(--accent) 26%, transparent);
 }
+
+/* Item navigasi kelompok: yang aktif memakai warna kelompoknya sendiri. */
+.recap-navitem.is-active {
+  background-color: color-mix(in srgb, var(--accent) 16%, transparent);
+  box-shadow: inset 2px 0 0 var(--accent);
+}
+
+/* Chip kelompok di ponsel. */
+.recap-chip.is-active {
+  background-color: color-mix(in srgb, var(--accent) 15%, transparent);
+  border-color: color-mix(in srgb, var(--accent) 50%, transparent);
+  color: var(--color-ink-50);
+}
+
+/* Baris chip bisa digeser tanpa memunculkan batang gulir. */
+.recap-hscroll {
+  scrollbar-width: none;
+  /* Tepi kanan memudar: isyarat bahwa barisnya masih bisa digeser. */
+  -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
+  mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
+}
+.recap-hscroll::-webkit-scrollbar { display: none; }
 
 /* Bilah komposisi hari ini: satu batang bertumpuk warna kelompok. */
 .recap-spectrum > span {
@@ -361,10 +371,20 @@ html.recap-page:not(.dark) {
   filter: brightness(1.25);
 }
 
-/* Subtle dotted grid for empty regions (unused for now, kept for parity). */
-.bg-dotgrid {
-  background-image: radial-gradient(circle, var(--color-ink-700) 1px, transparent 1px);
-  background-size: 16px 16px;
+/* Di ponsel dan tablet tiap poin ringkasan hero dilipat dua baris supaya daftar
+   kejadian tetap dekat; di layar lebar teksnya utuh. */
+@media (max-width: 1023px) {
+  .recap-lead-clamp {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
+
+/* Ekor pudar di rail yang isinya masih bisa digulir. */
+.recap-fade-bottom {
+  background-image: linear-gradient(to top, var(--recap-surface) 55%, transparent);
 }
 
 @media (prefers-reduced-motion: reduce) {
