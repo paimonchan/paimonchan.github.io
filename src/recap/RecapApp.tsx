@@ -268,7 +268,7 @@ function ItemRow({
         className="group/row flex gap-3 px-4 py-3 focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-honey-500 sm:gap-4 sm:px-5 sm:py-3.5"
       >
         <div className="w-10 shrink-0 pt-1 text-right sm:w-12">
-          <span className="font-mono text-[12px] text-ink-400">{time}</span>
+          <span className="font-mono text-[12.5px] text-ink-300">{time}</span>
           {fresh ? (
             <span className="mt-1 flex justify-end" title="Terbit beberapa jam terakhir">
               <span className="block h-1.5 w-1.5 rounded-full bg-honey-400" />
@@ -276,7 +276,7 @@ function ItemRow({
           ) : null}
         </div>
         <div className="min-w-0 flex-1">
-          <h3 className="text-pretty text-[17.5px] font-600 leading-[1.35] text-ink-50 sm:text-[19px]">
+          <h3 className="text-pretty font-serif text-[19px] font-600 leading-[1.27] text-ink-50 sm:text-[21px]">
             <span className="inline-flex items-baseline gap-1.5">
               <span>
                 <Highlight text={item.title} q={q} />
@@ -288,13 +288,13 @@ function ItemRow({
             </span>
           </h3>
           {item.summary && !ringkas ? (
-            <p className="recap-sum clamp-2 mt-1.5 text-pretty text-[15px] leading-[1.65] text-ink-200 sm:text-[15.5px]">
+            <p className="recap-sum clamp-2 mt-1.5 text-pretty text-[15px] leading-[1.62] text-ink-200">
               <Highlight text={item.summary} q={q} />
             </p>
           ) : null}
-          <div className="mt-2 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[12.5px] leading-relaxed text-ink-400">
+          <div className="mt-2 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[13px] leading-relaxed text-ink-300">
             {fresh ? <span className="font-500 text-honey-200 sm:hidden">baru</span> : null}
-            <span className="font-500 text-ink-300">{item.sources[0]}</span>
+            <span className="font-600 text-ink-100">{item.sources[0]}</span>
             {extraSources > 0 ? (
               <span className="text-honey-300" title={`Juga dari ${sourceTitle}`}>
                 +{extraSources} sumber
@@ -322,6 +322,7 @@ function ItemRow({
 
 function GroupSection({
   g,
+  no,
   date,
   ringkas,
   readSet,
@@ -332,6 +333,8 @@ function GroupSection({
   toggleClosed,
 }: {
   g: RecapGroup
+  /** Nomor urut bagian, 1 based, dari urutan dokumen. */
+  no: number
   date: string
   ringkas: boolean
   readSet: Set<string>
@@ -343,45 +346,51 @@ function GroupSection({
 }) {
   const sisa = g.items.filter((it) => !readSet.has(it.id)).length
   return (
-    <section id={`g-${g.id}`} data-group-section={g.id} className="scroll-mt-[156px] lg:scroll-mt-[100px]">
+    <section
+      id={`g-${g.id}`}
+      data-group-section={g.id}
+      style={{ '--accent': groupVar(g.id) } as CSSProperties}
+      className="scroll-mt-[156px] lg:scroll-mt-[100px]"
+    >
       {/*
         Pita kelompok menempel di bawah header saat digulir, jadi posisi baca
         selalu kelihatan walau daftarnya panjang. Yang sticky adalah h2-nya,
         bukan tombol di dalamnya: elemen sticky hanya bergerak di dalam kotak
         induknya, dan induk tombol ini cuma setinggi tombolnya sendiri.
       */}
-      <h2
-        style={{ '--accent': groupVar(g.id) } as CSSProperties}
-        className="recap-band sticky top-[109px] z-20 mb-2 rounded-xl bg-ink-950/90 backdrop-blur-md lg:top-14"
-      >
+      <h2 className="recap-band sticky top-[109px] z-20 mb-2.5 overflow-hidden rounded-2xl lg:top-14">
         <button
           type="button"
           onClick={toggleClosed}
           aria-expanded={!closed}
           aria-controls={`list-${g.id}`}
-          className="flex w-full flex-wrap items-center gap-x-2.5 gap-y-0.5 px-3 py-2.5 text-left"
+          className="flex w-full items-center gap-2.5 px-4 py-2.5 text-left sm:gap-3"
         >
           <span
-            className="h-4 w-1 shrink-0 rounded-full"
-            style={{ backgroundColor: groupVar(g.id) }}
+            className="font-serif text-[22px] font-600 leading-none sm:text-[26px]"
+            style={{ color: groupVar(g.id) }}
             aria-hidden="true"
-          />
-          <span className="font-display text-[16px] font-600 leading-tight text-ink-50">{g.label}</span>
-          <span className="font-mono text-[12px] text-ink-300">{g.items.length}</span>
+          >
+            {String(no).padStart(2, '0')}
+          </span>
+          <span className="font-serif text-[19px] font-600 leading-tight text-ink-50 sm:text-[22px]">{g.label}</span>
+          <span className="rounded-full bg-ink-950/50 px-2 py-0.5 font-mono text-[12px] font-600 leading-tight text-ink-50">
+            {g.items.length}
+          </span>
           {sisa > 0 && sisa < g.items.length ? (
-            <span className="text-[12px] text-honey-300">{sisa} belum dibaca</span>
+            <span className="text-[12px] font-500 text-ink-50/90">{sisa} belum dibaca</span>
           ) : null}
           <span className="ml-auto flex min-w-0 items-center gap-2">
-            <span className="hidden truncate text-[12.5px] text-ink-400 md:inline">{g.note}</span>
+            <span className="hidden truncate text-[12.5px] text-ink-100/85 md:inline">{g.note}</span>
             <ChevronDown
-              className={`h-4 w-4 shrink-0 text-ink-400 transition-transform ${closed ? '-rotate-90' : ''}`}
+              className={`h-4 w-4 shrink-0 text-ink-50/80 transition-transform ${closed ? '-rotate-90' : ''}`}
               aria-hidden="true"
             />
           </span>
         </button>
       </h2>
       {!closed ? (
-        <div id={`list-${g.id}`} className="recap-card overflow-hidden rounded-2xl border">
+        <div id={`list-${g.id}`} className="recap-card recap-panel-group overflow-hidden rounded-2xl border">
           {g.items.map((it, n) => (
             <ItemRow
               key={it.id}
@@ -405,29 +414,32 @@ function Highlights({ items, q }: { items: RecapHighlight[]; q: string }) {
   if (!items.length) return null
   return (
     <section className="recap-card mt-4 overflow-hidden rounded-2xl border px-4 py-4 sm:px-5 sm:py-4">
-      <h2 className="mb-1.5 flex items-baseline gap-2 text-[13px] font-600 text-ink-300">
-        Sorotan hari ini
-        <span className="font-mono text-[12px] font-400 text-ink-400">{items.length}</span>
+      <h2 className="mb-1.5 flex items-baseline gap-2">
+        <span className="font-serif text-[18px] font-600 leading-tight text-ink-50">Sorotan hari ini</span>
+        <span className="font-mono text-[12px] text-ink-400">{items.length}</span>
       </h2>
       <ol className="recap-hair">
         {items.map((h, i) => (
           <li key={h.url + i}>
-            <a href={h.url} target="_blank" rel="noopener noreferrer" className="group/hl flex gap-3 py-2.5">
+            <a href={h.url} target="_blank" rel="noopener noreferrer" className="group/hl flex gap-3 py-2">
               <span
                 className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-lg font-mono text-[11.5px] font-500"
                 style={{
-                  color: groupVar(h.group),
-                  backgroundColor: `color-mix(in srgb, ${groupVar(h.group)} 15%, transparent)`,
-                  boxShadow: `inset 0 0 0 1px color-mix(in srgb, ${groupVar(h.group)} 28%, transparent)`,
+                  // 80% warna kelompok dicampur ke warna teks utama: di gelap
+                  // jadi lebih terang, di terang jadi lebih pekat, jadi angka
+                  // tetap terbaca di kedua tema.
+                  color: `color-mix(in srgb, ${groupVar(h.group)} 80%, var(--color-ink-50))`,
+                  backgroundColor: `color-mix(in srgb, ${groupVar(h.group)} 16%, transparent)`,
+                  boxShadow: `inset 0 0 0 1px color-mix(in srgb, ${groupVar(h.group)} 30%, transparent)`,
                 }}
               >
                 {String(i + 1).padStart(2, '0')}
               </span>
               <span className="min-w-0">
-                <span className="block text-pretty text-[14.5px] font-500 leading-snug text-ink-100 transition-colors group-hover/hl:text-honey-200">
+                <span className="block text-pretty font-serif text-[15.5px] font-500 leading-[1.3] text-ink-100 transition-colors group-hover/hl:text-honey-200">
                   <Highlight text={h.title} q={q} />
                 </span>
-                <span className="mt-0.5 block text-pretty text-[12.5px] leading-[1.55] text-ink-400">{h.why}</span>
+                <span className="mt-0.5 block text-pretty text-[12px] leading-[1.5] text-ink-400">{h.why}</span>
               </span>
             </a>
           </li>
@@ -770,7 +782,7 @@ export default function RecapApp() {
             <NavBlock title="Tanggal">
               <DateStepper index={index} date={date} step={step} />
               {doc ? (
-                <p className="mt-2.5 font-mono text-[12px] text-ink-400">diperbarui {clockTime(doc.generated_at)} WIB</p>
+                <p className="mt-2.5 font-mono text-[12px] text-ink-300">diperbarui {clockTime(doc.generated_at)} WIB</p>
               ) : null}
             </NavBlock>
 
@@ -880,7 +892,7 @@ export default function RecapApp() {
               {index ? <ArchiveList entries={index.entries} date={date} go={go} /> : null}
             </details>
 
-            <p className="mt-auto border-t border-ink-800/70 px-4 py-2.5 text-[11.5px] leading-snug text-ink-400">
+            <p className="mt-auto border-t border-ink-800/70 px-4 py-2.5 text-[11.5px] leading-snug text-ink-300">
               Tekan / untuk cari, panah kiri kanan ganti hari.
             </p>
 
@@ -894,84 +906,119 @@ export default function RecapApp() {
 
           {/* ------------------------------------------------------------ kolom baca */}
           <div className="min-w-0">
-            <section className="recap-card overflow-hidden rounded-2xl border p-5 sm:p-7">
-              <div className="lg:hidden">
-                <DateStepper index={index} date={date} step={step} />
-              </div>
-              <p className="mt-4 text-[13px] leading-none text-ink-400 lg:mt-0">Rekap harian, catatan satu hari</p>
-              <h1 className="mt-2.5 font-display text-[32px] font-700 leading-[1.05] tracking-tight text-ink-50 sm:text-[42px]">
-                {doc ? longDate(doc.date) : loading ? 'Memuat rekap' : 'Rekap tidak tersedia'}
-              </h1>
-              {doc ? (
-                <p className="mt-3 max-w-[66ch] text-[14px] leading-[1.6] text-ink-300">
-                  {total} kejadian dari {doc.sources.length} sumber, {doc.groups.length} kelompok
-                  {rentangJam ? `, jendela waktu ${rentangJam} WIB` : ''}
-                  {lateCount ? (
-                    <span title="Kejadian dari sumber yang mengumumkan dengan jeda, misalnya batch arXiv atau blog mingguan.">
-                      , {lateCount} terbit lebih awal
+            <section className="recap-card overflow-hidden rounded-3xl border">
+              {doc && komposisi.length ? (
+                <div
+                  className="recap-spectrum flex h-1.5 w-full gap-px"
+                  role="img"
+                  aria-label={`Komposisi kejadian per kelompok: ${komposisi
+                    .map((k) => `${k.label} ${k.count}`)
+                    .join(', ')}`}
+                >
+                  {komposisi.map((k) => (
+                    <span
+                      key={k.id}
+                      title={`${k.label}: ${k.count} kejadian`}
+                      style={{ backgroundColor: groupVar(k.id), flexGrow: k.count, flexBasis: 0 }}
+                      className="h-full min-w-[3px]"
+                    />
+                  ))}
+                </div>
+              ) : null}
+              <div className="p-5 sm:p-7">
+                <div className="lg:hidden">
+                  <DateStepper index={index} date={date} step={step} />
+                </div>
+                <p className="mt-4 font-mono text-[11px] uppercase tracking-[0.18em] text-ink-300 lg:mt-0">
+                  Rekap harian
+                </p>
+                <h1 className="mt-2 text-balance font-serif text-[36px] font-600 leading-[1.02] tracking-[-0.012em] text-ink-50 sm:text-[50px]">
+                  {doc ? longDate(doc.date) : loading ? 'Memuat rekap' : 'Rekap tidak tersedia'}
+                </h1>
+                {doc ? (
+                  <div className="mt-3">
+                    <p className="text-[14px] leading-[1.55] text-ink-200">
+                      {total} kejadian dari {doc.sources.length} sumber, {doc.groups.length} kelompok.
+                    </p>
+                    {rentangJam || lateCount ? (
+                      <p className="mt-1 font-mono text-[12px] leading-[1.6] text-ink-300">
+                        {rentangJam ? `jendela ${rentangJam} WIB` : ''}
+                        {rentangJam && lateCount ? ', ' : ''}
+                        {lateCount ? (
+                          <span title="Kejadian dari sumber yang mengumumkan dengan jeda, misalnya batch arXiv atau blog mingguan.">
+                            {lateCount} terbit lebih awal
+                          </span>
+                        ) : null}
+                      </p>
+                    ) : null}
+                  </div>
+                ) : (
+                  <p className="mt-3 max-w-[66ch] text-[13.5px] leading-[1.6] text-ink-300">
+                    Semua kejadian hari ini dari berita dunia, Indonesia, pasar, tech, AI, video, sains, repo, dan
+                    tulisan.
+                  </p>
+                )}
+                {doc ? (
+                  <div className="mt-4 space-y-[3px]" aria-hidden="true">
+                    <div className="h-[2px] w-full rounded-full bg-ink-700/80" />
+                    <div className="h-px w-full bg-ink-800/80" />
+                  </div>
+                ) : null}
+                {doc && doc.narrative.length ? (
+                  <div className="mt-4">
+                    <ol className="space-y-3">
+                      {doc.narrative.map((n, idx) => (
+                        <li key={idx} className="flex gap-3">
+                          <span
+                            className="mt-[11px] h-1.5 w-1.5 shrink-0 rounded-full bg-honey-400"
+                            aria-hidden="true"
+                          />
+                          <p
+                            className={`max-w-[62ch] text-pretty font-serif text-[16px] font-400 leading-[1.52] text-ink-100 sm:text-[17.5px] sm:leading-[1.55] ${
+                              leadOpen ? '' : 'recap-lead-clamp'
+                            }`}
+                          >
+                            {n.title ? <b className="font-600 text-ink-50">{n.title} </b> : null}
+                            {n.body}
+                          </p>
+                        </li>
+                      ))}
+                    </ol>
+                    <button
+                      type="button"
+                      onClick={() => setLeadOpen((v) => !v)}
+                      aria-expanded={leadOpen}
+                      className="mt-2.5 text-[12.5px] font-500 text-honey-300 hover:text-honey-200 lg:hidden"
+                    >
+                      {leadOpen ? 'Ringkas lagi' : 'Baca ringkasan lengkap'}
+                    </button>
+                  </div>
+                ) : null}
+                {doc && komposisi.length ? (
+                  <div className="mt-5 hidden flex-wrap items-center gap-2 lg:flex">
+                    <span className="mr-1 font-mono text-[11px] uppercase tracking-[0.16em] text-ink-300">
+                      Indeks
                     </span>
-                  ) : null}
-                  .
-                </p>
-              ) : (
-                <p className="mt-3 max-w-[66ch] text-[14px] leading-[1.6] text-ink-300">
-                  Semua kejadian hari ini dari berita dunia, Indonesia, pasar, tech, AI, video, sains, repo, dan
-                  tulisan.
-                </p>
-              )}
-              {doc && doc.narrative.length ? (
-                <div className="mt-5 border-t border-ink-800/70 pt-4">
-                  <ol className="space-y-3">
-                    {doc.narrative.map((n, idx) => (
-                      <li key={idx} className="flex gap-3">
+                    {komposisi.map((k) => (
+                      <button
+                        key={k.id}
+                        type="button"
+                        onClick={() => jump(k.id)}
+                        style={{ '--accent': groupVar(k.id) } as CSSProperties}
+                        className="recap-indexchip flex h-7 items-center gap-1.5 rounded-lg border border-ink-700 bg-ink-950/40 px-2 text-[12px] text-ink-100"
+                      >
                         <span
-                          className="mt-[10px] h-1.5 w-1.5 shrink-0 rounded-full bg-honey-400/90"
+                          className="h-2.5 w-2.5 shrink-0 rounded-[3px]"
+                          style={{ backgroundColor: groupVar(k.id) }}
                           aria-hidden="true"
                         />
-                        <p
-                          className={`text-pretty text-[15px] leading-[1.66] text-ink-100 sm:text-[16px] sm:leading-[1.72] ${
-                            leadOpen ? '' : 'recap-lead-clamp'
-                          }`}
-                        >
-                          {n.title ? <b className="font-600 text-ink-50">{n.title} </b> : null}
-                          {n.body}
-                        </p>
-                      </li>
-                    ))}
-                  </ol>
-                  <button
-                    type="button"
-                    onClick={() => setLeadOpen((v) => !v)}
-                    aria-expanded={leadOpen}
-                    className="mt-2.5 text-[12.5px] font-500 text-honey-300 hover:text-honey-200 lg:hidden"
-                  >
-                    {leadOpen ? 'Ringkas lagi' : 'Baca ringkasan lengkap'}
-                  </button>
-                </div>
-              ) : null}
-              {doc && komposisi.length ? (
-                <div className="mt-5">
-                  <div
-                    className="recap-spectrum flex h-[7px] w-full gap-[2px] overflow-hidden rounded-full bg-ink-800/80"
-                    role="img"
-                    aria-label={`Komposisi kejadian per kelompok: ${komposisi
-                      .map((k) => `${k.label} ${k.count}`)
-                      .join(', ')}`}
-                  >
-                    {komposisi.map((k) => (
-                      <span
-                        key={k.id}
-                        title={`${k.label}: ${k.count} kejadian`}
-                        style={{ backgroundColor: groupVar(k.id), width: `${k.pct}%` }}
-                        className="h-full rounded-[2px]"
-                      />
+                        {k.label}
+                        <span className="font-mono text-[11px] text-ink-300">{k.count}</span>
+                      </button>
                     ))}
                   </div>
-                  <p className="mt-1.5 text-[11.5px] leading-snug text-ink-400">
-                    Komposisi kejadian per kelompok, warnanya mengikuti daftar kelompok.
-                  </p>
-                </div>
-              ) : null}
+                ) : null}
+              </div>
             </section>
 
             {/* Ponsel: pencarian, chip kelompok yang menempel, progres baca. */}
@@ -1066,6 +1113,7 @@ export default function RecapApp() {
                 <GroupSection
                   key={g.id}
                   g={g}
+                  no={(doc?.groups.findIndex((dg) => dg.id === g.id) ?? -1) + 1}
                   date={doc?.date ?? date}
                   ringkas={ringkas}
                   readSet={readSet}

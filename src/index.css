@@ -39,6 +39,7 @@
 
   --font-sans: 'Inter', system-ui, sans-serif;
   --font-display: 'Space Grotesk', 'Inter', sans-serif;
+  --font-serif: 'Fraunces', Georgia, 'Times New Roman', serif;
   --font-mono: 'JetBrains Mono', ui-monospace, monospace;
 
   /*
@@ -183,22 +184,25 @@ h1, h2, h3, h4 {
   --g-tulisan: #c9b08a;
 
   /* Permukaan panel dan garis halaman rekap. */
-  --recap-surface: #1c1815;
-  --recap-edge: #342d25;
-  --recap-hairline: #2a241e;
+  --recap-surface: #201b16;
+  --recap-edge: #3a3129;
+  --recap-hairline: #2f2720;
   --recap-toplight: rgba(255, 255, 255, 0.05);
   --recap-ambient: rgba(0, 0, 0, 0.55);
 }
 
 /*
- * Kontras tema gelap, dihitung dari nilai token (bukan dari tangkapan layar):
- *   permukaan #1c1815 di atas latar #0c0b09 ....... 1.12 : 1
- *   judul ink-50 di atas permukaan ................ 16.2 : 1
- *   ringkasan ink-200 ............................. 11.7 : 1
- *   meta ink-400 (12.5px) ......................... 4.55 : 1  (AA)
- *   label ink-300 ................................. 7.97 : 1
- *   ink-500 (2.48 : 1) hanya untuk teks yang sudah dibaca dan tombol mati.
+ * Kontras tema gelap, dihitung dari nilai token (bukan dari tangkapan layar).
+ * Permukaan #201b16 di atas latar #0c0b09 = 1.15 : 1. Di atas permukaan itu:
+ *   judul ink-50 15.7 : 1, ringkasan ink-200 11.4 : 1, label ink-300 7.7 : 1,
+ *   meta 12.5px: ink-400 di kanvas gelap dinaikkan ke #93897c supaya 4.96 : 1
+ *   (AA 4.5 : 1). Pita kelompok = aksen 30% di atas permukaan: judul ink-50
+ *   di pita 8.2 : 1 sampai 8.7 : 1, angka urut berwarna aksen (teks besar,
+ *   ambang 3 : 1) 4.1 : 1 ke atas.
  */
+html.dark .recap-canvas {
+  --color-ink-400: #93897c;
+}
 
 /*
  * Mode terang halaman rekap.
@@ -212,9 +216,9 @@ h1, h2, h3, h4 {
  */
 html.recap-page:not(.dark) {
   color-scheme: light;
-  background-color: #f1ece3;
+  background-color: #f5f1e8;
 
-  --color-ink-950: #f1ece3;
+  --color-ink-950: #f5f1e8;
   --color-ink-900: #ffffff;
   --color-ink-800: #e6dfd3;
   --color-ink-700: #d3cabb;
@@ -239,9 +243,9 @@ html.recap-page:not(.dark) {
   --shadow-card: 0 1px 0 0 rgba(255, 255, 255, 0.9) inset, 0 1px 2px rgba(80, 62, 38, 0.1);
   --shadow-card-hover: 0 1px 0 0 rgba(255, 255, 255, 1) inset, 0 12px 28px -12px rgba(80, 62, 38, 0.26);
 
-  --recap-surface: #ffffff;
-  --recap-edge: #e3dacc;
-  --recap-hairline: #ece4d7;
+  --recap-surface: #fffdf8;
+  --recap-edge: #e2d8c7;
+  --recap-hairline: #eee6d6;
   --recap-toplight: rgba(255, 255, 255, 0.9);
   --recap-ambient: rgba(80, 62, 38, 0.16);
 
@@ -257,7 +261,7 @@ html.recap-page:not(.dark) {
 }
 
 html.recap-page:not(.dark) body {
-  background-color: #f1ece3;
+  background-color: #f5f1e8;
 }
 
 /* Dua baris ringkasan cukup; sisanya dibaca di sumbernya. */
@@ -329,16 +333,44 @@ html.recap-page:not(.dark) body {
   padding: 0 1px;
 }
 
-/* Pita judul kelompok: warna aksen kelompok dilunturkan ke kanan supaya
-   kelompok berikutnya bisa dibedakan tanpa membaca namanya. */
+/*
+ * Judul serif halaman rekap. Blok h1..h4 di atas tidak berlapis (unlayered),
+ * jadi kelas utilitas Tailwind `font-serif` kalah olehnya; di sini pemilihnya
+ * dinaikkan supaya Fraunces benar-benar terpakai untuk judul tanggal, judul
+ * berita, dan pita kelompok.
+ */
+.recap-canvas .font-serif {
+  font-family: 'Fraunces', Georgia, 'Times New Roman', serif;
+}
+
+/*
+ * Pita kepala kelompok. Warna kelompoknya dicampur ke permukaan sampai pekat
+ * di kiri, jadi tiap bagian punya warna sendiri yang jelas dan opak (bisa
+ * menempel di atas isi tanpa tembus). Di bawahnya ada garis aksen.
+ */
 .recap-band {
   background-image: linear-gradient(
     to right,
-    color-mix(in srgb, var(--accent) 17%, transparent),
-    color-mix(in srgb, var(--accent) 6%, transparent) 46%,
-    transparent 78%
+    color-mix(in srgb, var(--accent) 30%, var(--recap-surface)),
+    color-mix(in srgb, var(--accent) 14%, var(--recap-surface)) 52%,
+    color-mix(in srgb, var(--accent) 9%, var(--recap-surface))
   );
-  border-bottom: 1px solid color-mix(in srgb, var(--accent) 26%, transparent);
+  border-bottom: 1px solid color-mix(in srgb, var(--accent) 55%, transparent);
+}
+
+/* Panel kelompok: garis tepinya ikut warna kelompoknya. */
+.recap-panel-group {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--recap-edge));
+}
+
+/* Chip indeks warna di hero (desktop). */
+.recap-indexchip {
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+.recap-indexchip:hover {
+  background-color: color-mix(in srgb, var(--accent) 16%, transparent);
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  color: var(--color-ink-50);
 }
 
 /* Item navigasi kelompok: yang aktif memakai warna kelompoknya sendiri. */
